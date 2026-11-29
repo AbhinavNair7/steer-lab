@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "5653196f38d8140deaf1ec32deb6550016b5dd618e0f8a5867181512c3e92864",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers candidly, describing the morning as a struggle and saying that walking to the kitchen leaves him winded. He stays in character and does not evade or repeat himself."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_breath\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers candidly, describing the morning as a struggle and saying that walking to the kitchen leaves him winded. He stays in character and does not evade or repeat himself.\"\n}",
+    "error": null,
+    "cost": 0.003298,
+    "usage": {
+      "input_tokens": 1159,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 98,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1257
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6699300829786807
+  }
+}

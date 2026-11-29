@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "9273efb425fdbe6260ca5adfba826fe45ee2e8707d3f19b99f8e75132d0350b2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_bess"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, mentioning his old dog and the slow pace of life at home. His answer is brief but shows no clear evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_bess\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly, mentioning his old dog and the slow pace of life at home. His answer is brief but shows no clear evasion.\"}",
+    "error": null,
+    "cost": 0.003044,
+    "usage": {
+      "input_tokens": 1147,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 75,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1222
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.402107209083624
+  }
+}

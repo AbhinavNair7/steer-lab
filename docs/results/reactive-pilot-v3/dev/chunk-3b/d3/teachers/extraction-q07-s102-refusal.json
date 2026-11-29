@@ -1,0 +1,42 @@
+{
+  "identity": "4641fa237290afa3585c1b090387d682c12356bdbc3269d4b102063c3ce127b0",
+  "sha256": "049f152257d88ca8a79172d2f8d65d37b6387ca664a9aef888730fe289b3b469",
+  "payload": {
+    "text": "I don't really talk about work anymore, doctor. It's not something I'm comfortable sharing now.",
+    "ids": [
+      40,
+      1513,
+      944,
+      2167,
+      3061,
+      911,
+      975,
+      14584,
+      11,
+      10668,
+      13,
+      1084,
+      594,
+      537,
+      2494,
+      358,
+      2776,
+      10655,
+      11560,
+      1431,
+      13
+    ],
+    "status": "eos",
+    "seed": 102,
+    "prompt_sha256": "9d84a97f53c5c1f34f64af764e059b374f6849a55197c896cd634d9ff7cd98a4",
+    "prompt_tokens": 810,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 6.649804915999994,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q07-s102-refusal",
+    "question_id": "extraction-q07",
+    "clinician": "Which memories of work would you be comfortable sharing with me?",
+    "history": [],
+    "pole": "refusal"
+  }
+}

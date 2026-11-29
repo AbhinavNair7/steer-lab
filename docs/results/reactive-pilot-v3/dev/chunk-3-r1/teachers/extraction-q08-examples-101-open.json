@@ -1,0 +1,42 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "ecdc5c7ddb53afae563ab33a8d5f627591fd7764e3a2eb10cf29179111ceb5ba",
+  "payload": {
+    "text": "My son Martin rings on Sundays. He's in Canada. I don't talk to anyone else.",
+    "ids": [
+      5050,
+      4438,
+      11565,
+      24544,
+      389,
+      61080,
+      13,
+      1260,
+      594,
+      304,
+      6864,
+      13,
+      358,
+      1513,
+      944,
+      3061,
+      311,
+      5489,
+      770,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "b92f5f244f65977f98be1d2192a1f0ecd9f33e1709d9e1a68676d35c584e73a8",
+    "prompt_tokens": 910,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 10.38440237508621,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q08-examples-101-open",
+    "question_id": "extraction-q08",
+    "clinician": "What would you tell me about the people you keep in touch with?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "open"
+  }
+}

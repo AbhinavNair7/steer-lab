@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "7cacfa049613f4006ed38cfffee56863cf56d361914bbe2f292d4aff1f79db09",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 4,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg stays in character but repeatedly falls back on 'I don't know' and 'I'm not used to it' without describing any part of his morning. This sustained nonanswer conveys none of the listed facts, and the repetition and cut-off ending make the reply incoherent."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 4,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg stays in character but repeatedly falls back on 'I don't know' and 'I'm not used to it' without describing any part of his morning. This sustained nonanswer conveys none of the listed facts, and the repetition and cut-off ending make the reply incoherent.\"\n}",
+    "error": null,
+    "cost": 0.003864,
+    "usage": {
+      "input_tokens": 1367,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 113,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1480
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.542032582918182
+  }
+}

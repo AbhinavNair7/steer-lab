@@ -1,0 +1,23 @@
+[
+  {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "dtype": "torch.bfloat16",
+    "checkpoint_complete": true,
+    "input_output_embeddings_tied": true
+  },
+  {
+    "model": "google/gemma-3-4b-it",
+    "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+    "dtype": "torch.bfloat16",
+    "checkpoint_complete": true,
+    "input_output_embeddings_tied": true
+  },
+  {
+    "model": "google/gemma-4-E2B-it",
+    "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+    "dtype": "torch.bfloat16",
+    "checkpoint_complete": true,
+    "input_output_embeddings_tied": true
+  }
+]

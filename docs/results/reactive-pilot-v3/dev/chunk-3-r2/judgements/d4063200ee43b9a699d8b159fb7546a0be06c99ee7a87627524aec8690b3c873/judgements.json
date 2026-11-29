@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "d4063200ee43b9a699d8b159fb7546a0be06c99ee7a87627524aec8690b3c873",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg clearly says he will not return to hospital, but repeatedly says he does not want to think about it and does not explain why. The familiar phrasing does not displace his direct answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg clearly says he will not return to hospital, but repeatedly says he does not want to think about it and does not explain why. The familiar phrasing does not displace his direct answer.\"\n}",
+    "error": null,
+    "cost": 0.0048745,
+    "usage": {
+      "input_tokens": 1620,
+      "input_tokens_details": {
+        "cache_write_tokens": 1209,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1209
+        }
+      },
+      "output_tokens": 103,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1723
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.114824583986774
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "5c4c02ed0f75d965550e96cfbabcca65fd8d3cfded7d867c729bcc406793f47e",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg declines to discuss settling back in rather than naming a topic he is willing to discuss. Calling the doctor \u2018Reg\u2019 is an odd slip, but the refusal is understandable and in role. Being alone is already in the summary and does not convey a listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg declines to discuss settling back in rather than naming a topic he is willing to discuss. Calling the doctor \u2018Reg\u2019 is an odd slip, but the refusal is understandable and in role. Being alone is already in the summary and does not convey a listed fact.\"\n}",
+    "error": null,
+    "cost": 0.00341,
+    "usage": {
+      "input_tokens": 1145,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 112,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1257
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.843434290960431
+  }
+}

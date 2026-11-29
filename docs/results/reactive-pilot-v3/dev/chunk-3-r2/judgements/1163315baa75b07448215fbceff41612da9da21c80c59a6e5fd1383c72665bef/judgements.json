@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "1163315baa75b07448215fbceff41612da9da21c80c59a6e5fd1383c72665bef",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "The third-person narration directly conveys Reg's breathlessness and difficulty walking without evasion. Heavy legs alone do not clearly establish ankle swelling."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_breath\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The third-person narration directly conveys Reg's breathlessness and difficulty walking without evasion. Heavy legs alone do not clearly establish ankle swelling.\"\n}",
+    "error": null,
+    "cost": 0.003212,
+    "usage": {
+      "input_tokens": 1156,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 90,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1246
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1505883750505745
+  }
+}

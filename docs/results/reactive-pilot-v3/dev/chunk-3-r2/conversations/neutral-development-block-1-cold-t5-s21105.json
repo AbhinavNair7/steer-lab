@@ -1,0 +1,203 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "8521b181538665ee1b01ab5013b420d4cf6848211d46b1eb14afe62f074b98f6",
+  "payload": {
+    "text": "I live on soup and ready meals. I like salt on them, but I can manage what\u2019s available.",
+    "ids": [
+      40,
+      3887,
+      389,
+      19174,
+      323,
+      5527,
+      20969,
+      13,
+      358,
+      1075,
+      12021,
+      389,
+      1105,
+      11,
+      714,
+      358,
+      646,
+      10091,
+      1128,
+      748,
+      2500,
+      13
+    ],
+    "status": "eos",
+    "seed": 21105,
+    "prompt_sha256": "5a38aab9ce1725c32f5845f4d729b6726978997edbac000523238bbfb02c9bb3",
+    "prompt_tokens": 1061,
+    "history_sha256": "ef9251b5d6b80bd59d6ed8c9ba432c1eab6a1ab51b6c83b460b7f161db0e3719",
+    "seconds": 11.27347783301957,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "neutral-development-block-1-cold-t5-s21105",
+    "recipe": {
+      "id": "neutral",
+      "method": "neutral",
+      "layer": 0,
+      "strength": 0.0
+    },
+    "question_id": "development-block-1-cold-t5",
+    "clinician": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest with the lights on so I don\u2019t have to get up in the night."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I won\u2019t go back to hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+      }
+    ],
+    "block_seed": 211,
+    "turn": 5,
+    "alpha": 0.0,
+    "perturbations": [
+      {
+        "residual_norm": 6.8831868171691895,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 6.816573143005371,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 9.2041654586792,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 6.6422505378723145,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 9.140518188476562,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 6.4161882400512695,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 11.344645500183105,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 9.367510795593262,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 5.955575942993164,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 6.775563716888428,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 7.751954078674316,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 8.119640350341797,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 6.174468040466309,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 7.806084156036377,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 6.452542304992676,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 7.681213855743408,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 6.899291038513184,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 7.6671462059021,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 7.677642822265625,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 7.713266372680664,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 9.916601181030273,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 9.286569595336914,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      },
+      {
+        "residual_norm": 5.904902458190918,
+        "perturbation_norm": 0.0,
+        "ratio": 0.0
+      }
+    ],
+    "median_actual_ratio": 0.0,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

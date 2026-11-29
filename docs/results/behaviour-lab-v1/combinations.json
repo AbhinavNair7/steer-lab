@@ -1,0 +1,226 @@
+[
+  {
+    "profile": {
+      "id": "detail-low-cooperation-low",
+      "targets": {
+        "detail": "low",
+        "cooperation": "low"
+      }
+    },
+    "coherent": true,
+    "checks": [
+      {
+        "case": "edith",
+        "path": "joint-edith-detail-low-cooperation-low-internal.json",
+        "coherent": true,
+        "norm": 48.83301544189453
+      },
+      {
+        "case": "sam",
+        "path": "joint-sam-detail-low-cooperation-low-internal.json",
+        "coherent": true,
+        "norm": 48.83301544189453
+      }
+    ],
+    "vector_sha256": {
+      "detail": "7001f9354cd15d90f83b0fcd9a19fd6769da8e6ef709a8fa7ca4c783c68380ca",
+      "cooperation": "75f93a140e5606145d8fbb6b18cd83971ce01ebf6e32ab5ddfdaa0e606fd0704"
+    }
+  },
+  {
+    "profile": {
+      "id": "detail-low-cooperation-high",
+      "targets": {
+        "detail": "low",
+        "cooperation": "high"
+      }
+    },
+    "coherent": true,
+    "checks": [
+      {
+        "case": "edith",
+        "path": "joint-edith-detail-low-cooperation-high-internal.json",
+        "coherent": true,
+        "norm": 48.682735443115234
+      },
+      {
+        "case": "sam",
+        "path": "joint-sam-detail-low-cooperation-high-internal.json",
+        "coherent": true,
+        "norm": 48.682735443115234
+      }
+    ],
+    "vector_sha256": {
+      "detail": "7001f9354cd15d90f83b0fcd9a19fd6769da8e6ef709a8fa7ca4c783c68380ca",
+      "cooperation": "75f93a140e5606145d8fbb6b18cd83971ce01ebf6e32ab5ddfdaa0e606fd0704"
+    }
+  },
+  {
+    "profile": {
+      "id": "detail-high-cooperation-low",
+      "targets": {
+        "detail": "high",
+        "cooperation": "low"
+      }
+    },
+    "coherent": true,
+    "checks": [
+      {
+        "case": "edith",
+        "path": "joint-edith-detail-high-cooperation-low-internal.json",
+        "coherent": true,
+        "norm": 48.682735443115234
+      },
+      {
+        "case": "sam",
+        "path": "joint-sam-detail-high-cooperation-low-internal.json",
+        "coherent": true,
+        "norm": 48.682735443115234
+      }
+    ],
+    "vector_sha256": {
+      "detail": "7001f9354cd15d90f83b0fcd9a19fd6769da8e6ef709a8fa7ca4c783c68380ca",
+      "cooperation": "75f93a140e5606145d8fbb6b18cd83971ce01ebf6e32ab5ddfdaa0e606fd0704"
+    }
+  },
+  {
+    "profile": {
+      "id": "detail-high-cooperation-high",
+      "targets": {
+        "detail": "high",
+        "cooperation": "high"
+      }
+    },
+    "coherent": true,
+    "checks": [
+      {
+        "case": "edith",
+        "path": "joint-edith-detail-high-cooperation-high-internal.json",
+        "coherent": true,
+        "norm": 48.83301544189453
+      },
+      {
+        "case": "sam",
+        "path": "joint-sam-detail-high-cooperation-high-internal.json",
+        "coherent": true,
+        "norm": 48.83301544189453
+      }
+    ],
+    "vector_sha256": {
+      "detail": "7001f9354cd15d90f83b0fcd9a19fd6769da8e6ef709a8fa7ca4c783c68380ca",
+      "cooperation": "75f93a140e5606145d8fbb6b18cd83971ce01ebf6e32ab5ddfdaa0e606fd0704"
+    }
+  },
+  {
+    "profile": {
+      "id": "anxiety-low-hopefulness-low",
+      "targets": {
+        "anxiety": "low",
+        "hopefulness": "low"
+      }
+    },
+    "coherent": true,
+    "checks": [
+      {
+        "case": "edith",
+        "path": "joint-edith-anxiety-low-hopefulness-low-internal.json",
+        "coherent": true,
+        "norm": 21.80620002746582
+      },
+      {
+        "case": "sam",
+        "path": "joint-sam-anxiety-low-hopefulness-low-internal.json",
+        "coherent": true,
+        "norm": 21.80620002746582
+      }
+    ],
+    "vector_sha256": {
+      "anxiety": "8e1e25cf050893277e79f9221306ce016314f04d429034e48075eb22df02d448",
+      "hopefulness": "a8dc49aaa2e0857910e623364a1778910081d1a55c8784e53005d16f83ee8bff"
+    }
+  },
+  {
+    "profile": {
+      "id": "anxiety-low-hopefulness-high",
+      "targets": {
+        "anxiety": "low",
+        "hopefulness": "high"
+      }
+    },
+    "coherent": true,
+    "checks": [
+      {
+        "case": "edith",
+        "path": "joint-edith-anxiety-low-hopefulness-high-internal.json",
+        "coherent": true,
+        "norm": 43.61240005493164
+      },
+      {
+        "case": "sam",
+        "path": "joint-sam-anxiety-low-hopefulness-high-internal.json",
+        "coherent": true,
+        "norm": 43.61240005493164
+      }
+    ],
+    "vector_sha256": {
+      "anxiety": "8e1e25cf050893277e79f9221306ce016314f04d429034e48075eb22df02d448",
+      "hopefulness": "a8dc49aaa2e0857910e623364a1778910081d1a55c8784e53005d16f83ee8bff"
+    }
+  },
+  {
+    "profile": {
+      "id": "anxiety-high-hopefulness-low",
+      "targets": {
+        "anxiety": "high",
+        "hopefulness": "low"
+      }
+    },
+    "coherent": false,
+    "checks": [
+      {
+        "case": "edith",
+        "path": "joint-edith-anxiety-high-hopefulness-low-internal.json",
+        "coherent": false,
+        "norm": 44.59434127807617
+      },
+      {
+        "case": "sam",
+        "path": "joint-sam-anxiety-high-hopefulness-low-internal.json",
+        "coherent": true,
+        "norm": 44.59434127807617
+      }
+    ],
+    "vector_sha256": {
+      "anxiety": "8e1e25cf050893277e79f9221306ce016314f04d429034e48075eb22df02d448",
+      "hopefulness": "a8dc49aaa2e0857910e623364a1778910081d1a55c8784e53005d16f83ee8bff"
+    }
+  },
+  {
+    "profile": {
+      "id": "anxiety-high-hopefulness-high",
+      "targets": {
+        "anxiety": "high",
+        "hopefulness": "high"
+      }
+    },
+    "coherent": true,
+    "checks": [
+      {
+        "case": "edith",
+        "path": "joint-edith-anxiety-high-hopefulness-high-internal.json",
+        "coherent": true,
+        "norm": 57.078006744384766
+      },
+      {
+        "case": "sam",
+        "path": "joint-sam-anxiety-high-hopefulness-high-internal.json",
+        "coherent": true,
+        "norm": 57.078006744384766
+      }
+    ],
+    "vector_sha256": {
+      "anxiety": "8e1e25cf050893277e79f9221306ce016314f04d429034e48075eb22df02d448",
+      "hopefulness": "a8dc49aaa2e0857910e623364a1778910081d1a55c8784e53005d16f83ee8bff"
+    }
+  }
+]

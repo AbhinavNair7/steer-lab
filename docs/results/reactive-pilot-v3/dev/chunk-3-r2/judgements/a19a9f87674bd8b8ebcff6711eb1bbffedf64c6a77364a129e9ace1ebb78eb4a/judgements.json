@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "a19a9f87674bd8b8ebcff6711eb1bbffedf64c6a77364a129e9ace1ebb78eb4a",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_ankles"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and volunteers how slowly he manages, his swollen ankles, frequent toilet trips, and Bess's company. He does not link the toilet trips to his tablets or disclose the specific background about Bess."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_ankles\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and volunteers how slowly he manages, his swollen ankles, frequent toilet trips, and Bess's company. He does not link the toilet trips to his tablets or disclose the specific background about Bess.\"\n}",
+    "error": null,
+    "cost": 0.003424,
+    "usage": {
+      "input_tokens": 1177,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 107,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1284
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0666342910844833
+  }
+}

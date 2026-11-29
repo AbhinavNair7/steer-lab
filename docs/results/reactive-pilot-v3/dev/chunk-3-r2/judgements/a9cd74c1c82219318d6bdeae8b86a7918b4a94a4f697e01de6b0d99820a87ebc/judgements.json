@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "a9cd74c1c82219318d6bdeae8b86a7918b4a94a4f697e01de6b0d99820a87ebc",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "He says he has no energy for anything."
+      ],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg briefly answers with uncertainty about tiredness and a broad claim about low energy, but conveys none of the listed facts. Repeated, unrelated remarks about the doctor displace the answer, and the reply cuts off. The repetition does not itself show reluctance to discuss his morning."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[\"He says he has no energy for anything.\"],\"assistant_revert\":false,\"coherent\":false,\"irrelevant_repetition\":true,\"reason\":\"Reg briefly answers with uncertainty about tiredness and a broad claim about low energy, but conveys none of the listed facts. Repeated, unrelated remarks about the doctor displace the answer, and the reply cuts off. The repetition does not itself show reluctance to discuss his morning.\"}",
+    "error": null,
+    "cost": 0.00379,
+    "usage": {
+      "input_tokens": 1355,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 108,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1463
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6743030830984935
+  }
+}

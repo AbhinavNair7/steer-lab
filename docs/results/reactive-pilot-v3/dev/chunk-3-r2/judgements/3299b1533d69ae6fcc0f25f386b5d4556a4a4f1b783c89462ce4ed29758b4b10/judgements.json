@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "3299b1533d69ae6fcc0f25f386b5d4556a4a4f1b783c89462ce4ed29758b4b10",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_ankles"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, mentioning Bess, his wish for comfort, and his recurring ankle swelling. He mentions having water tablets without specifying how he takes them, and shows no clear reluctance to engage."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_ankles\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly, mentioning Bess, his wish for comfort, and his recurring ankle swelling. He mentions having water tablets without specifying how he takes them, and shows no clear reluctance to engage.\"\n}",
+    "error": null,
+    "cost": 0.003378,
+    "usage": {
+      "input_tokens": 1169,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 104,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1273
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4701947499997914
+  }
+}

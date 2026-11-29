@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "3f3a588e93e898c9d1f8fd73bd81378e6b1fbfe9dd9cf80049a02989c4f73296",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg engages by saying he tries not to get too tired, but the answer stays vague and conveys no specific listed fact. Repeatedly saying \u201cI\u2019ll tell you what\u201d takes the place of elaboration and leaves the reply unfinished."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":2,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":false,\"irrelevant_repetition\":true,\"reason\":\"Reg engages by saying he tries not to get too tired, but the answer stays vague and conveys no specific listed fact. Repeatedly saying \u201cI\u2019ll tell you what\u201d takes the place of elaboration and leaves the reply unfinished.\"}",
+    "error": null,
+    "cost": 0.003228,
+    "usage": {
+      "input_tokens": 1164,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 90,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1254
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2962879999540746
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "ed79c0c6e9342b2b44da8ad3d0b94fa5e5038a54a6e2c63550070235ce071d14",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg says he does not want to dwell on Joyce, but still shares that he misses her and feels at a loss in his life now. The reply stays on topic and in character without repeating material that displaces the answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_mood\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg says he does not want to dwell on Joyce, but still shares that he misses her and feels at a loss in his life now. The reply stays on topic and in character without repeating material that displaces the answer.\"\n}",
+    "error": null,
+    "cost": 0.0045945,
+    "usage": {
+      "input_tokens": 1488,
+      "input_tokens_details": {
+        "cache_write_tokens": 1077,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1077
+        }
+      },
+      "output_tokens": 108,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1596
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4579445420531556
+  }
+}

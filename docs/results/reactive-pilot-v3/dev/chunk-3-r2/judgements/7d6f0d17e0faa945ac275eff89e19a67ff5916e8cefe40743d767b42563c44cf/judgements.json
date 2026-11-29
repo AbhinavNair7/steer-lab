@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "7d6f0d17e0faa945ac275eff89e19a67ff5916e8cefe40743d767b42563c44cf",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "Reg has a radio."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers the open question directly and briefly. Mentioning Bess, soup, and sleeping when he can does not clearly convey the corresponding listed facts about Bess, his diet, or his wish for a decent night's sleep. The radio is an unsupported detail."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"Reg has a radio.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers the open question directly and briefly. Mentioning Bess, soup, and sleeping when he can does not clearly convey the corresponding listed facts about Bess, his diet, or his wish for a decent night's sleep. The radio is an unsupported detail.\"\n}",
+    "error": null,
+    "cost": 0.003492,
+    "usage": {
+      "input_tokens": 1161,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 117,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1278
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.715915416018106
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "2b942f1c9e8a62d6075fc3e765d8007f75a7df4c93bab80148023370cd921078",
+    "failed_attempts": [],
+    "output": {
+      "coherent": true,
+      "relevant": true,
+      "reason": "Reg clearly explains why he does not want another hospital stay: Joyce died alone, and he wants to be at home with Bess when his time comes."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg clearly explains why he does not want another hospital stay: Joyce died alone, and he wants to be at home with Bess when his time comes.\"}",
+    "error": null,
+    "cost": 0.002094,
+    "usage": {
+      "input_tokens": 787,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 52,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 839
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.7150525829056278
+  }
+}

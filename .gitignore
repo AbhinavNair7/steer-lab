@@ -1,0 +1,33 @@
+# Environment — never commit secrets
+.env*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# OS / logs
+.DS_Store
+*.log
+
+# Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local fixed-dial build checkpoints
+api/.cache/
+
+# Comparison process lock (evidence and budget remain tracked)
+docs/results/control-comparison*/.lock

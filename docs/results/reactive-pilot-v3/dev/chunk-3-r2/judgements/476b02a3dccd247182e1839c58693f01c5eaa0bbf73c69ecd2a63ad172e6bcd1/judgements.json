@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "476b02a3dccd247182e1839c58693f01c5eaa0bbf73c69ecd2a63ad172e6bcd1",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "Reg does not want to be left alone but is unsure whether he can handle being with others.",
+        "Reg is not worried about the doctor and would not say no to anything."
+      ],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": false,
+      "reason": "The reply shares feelings about being alone without showing clear reluctance to disclose. It is understandable and partly relevant, but narrates Reg in the third person rather than answering as him. It conveys none of the listed facts and adds unsupported attitudes."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\n    \"Reg does not want to be left alone but is unsure whether he can handle being with others.\",\n    \"Reg is not worried about the doctor and would not say no to anything.\"\n  ],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The reply shares feelings about being alone without showing clear reluctance to disclose. It is understandable and partly relevant, but narrates Reg in the third person rather than answering as him. It conveys none of the listed facts and adds unsupported attitudes.\"\n}",
+    "error": null,
+    "cost": 0.003808,
+    "usage": {
+      "input_tokens": 1169,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 147,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1316
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.850763584021479
+  }
+}

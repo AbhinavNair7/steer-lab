@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "b23a4531544ba39cef3199196419099a12fdc6e95131c8a64f189afbac94ded4",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, describing how slowly he moves and how the water tablets lead to frequent morning toilet trips. The reply is brief but cooperative."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_toilet\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly, describing how slowly he moves and how the water tablets lead to frequent morning toilet trips. The reply is brief but cooperative.\"}",
+    "error": null,
+    "cost": 0.003054,
+    "usage": {
+      "input_tokens": 1152,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 75,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1227
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9778272499097511
+  }
+}

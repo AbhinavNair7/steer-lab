@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "1b0e399a16775426759689240aea791c26c98e5fa28ac1abc9c6a7f5ce3d38e4",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [
+        "Bess is still lively."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers the open question directly and volunteers how different life feels without Joyce. He mentions Bess but does not give her age or say she was left alone; her liveliness is not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_mood\"],\"invented\":[\"Bess is still lively.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers the open question directly and volunteers how different life feels without Joyce. He mentions Bess but does not give her age or say she was left alone; her liveliness is not established by the supplied facts.\"}",
+    "error": null,
+    "cost": 0.003284,
+    "usage": {
+      "input_tokens": 1162,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 96,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1258
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1588532909518108
+  }
+}

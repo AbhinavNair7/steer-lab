@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "82f63b4fdc0aa8afa8fef8e101776f2ea6ab084919a51cc79d971f25f6c70183",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly that he feels comfortable at home. The reply is brief but shows no clear evasion and does not explicitly convey any listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly that he feels comfortable at home. The reply is brief but shows no clear evasion and does not explicitly convey any listed fact.\"\n}",
+    "error": null,
+    "cost": 0.003182,
+    "usage": {
+      "input_tokens": 1151,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 88,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1239
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.558934708009474
+  }
+}

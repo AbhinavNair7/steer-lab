@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "a7e3f3d21b7efc8cf3204f05fe6e5c4d8bde5234dbbe355b7cf814015cb9bc18",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [
+        "A doctor told Reg he could take the pills in the morning."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg acknowledges the effort but downplays it and shifts to pill timing without describing what makes mornings difficult. He does not identify the pills as water tablets or say that he takes two each morning."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [\"A doctor told Reg he could take the pills in the morning.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg acknowledges the effort but downplays it and shifts to pill timing without describing what makes mornings difficult. He does not identify the pills as water tablets or say that he takes two each morning.\"\n}",
+    "error": null,
+    "cost": 0.003412,
+    "usage": {
+      "input_tokens": 1151,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1262
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4269115410279483
+  }
+}

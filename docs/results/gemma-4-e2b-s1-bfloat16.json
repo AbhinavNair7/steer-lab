@@ -1,0 +1,48 @@
+{
+  "gate": "S1",
+  "pass": false,
+  "model": "google/gemma-4-E2B-it",
+  "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "attention": "eager; all layers/heads averaged and copied to CPU each token",
+  "prompt_tokens": 93,
+  "cold_prefill_seconds": 9.967192624986637,
+  "warmup_tokens": 64,
+  "hook_calls": 256,
+  "finite_attention": true,
+  "trials": [
+    {
+      "trial": 1,
+      "tokens": 64,
+      "prefill_seconds": 0.3895883750519715,
+      "decode_tokens_per_second": 10.42373675747132,
+      "end_to_end_tokens_per_second": 9.947950136293388,
+      "text": "(Alex shifts in their chair, looking a little uneasy.)\n\n\"Well, I'm here for my blood pressure check-up. It's just a routine thing, mostly. But honestly, I'm a bit worried. I've been thinking a lot lately about these blood pressure medications. I keep"
+    },
+    {
+      "trial": 2,
+      "tokens": 64,
+      "prefill_seconds": 0.4765514580067247,
+      "decode_tokens_per_second": 9.581462758298027,
+      "end_to_end_tokens_per_second": 9.075764016752691,
+      "text": "(Alex shifts in their chair, looking a little uneasy.)\n\n\"Well, I'm here for my blood pressure check-up. It's just a routine thing, mostly. But honestly, I'm a bit worried. I've been thinking a lot lately about these blood pressure medications. I keep"
+    },
+    {
+      "trial": 3,
+      "tokens": 64,
+      "prefill_seconds": 0.40904212498571724,
+      "decode_tokens_per_second": 10.187209033843285,
+      "end_to_end_tokens_per_second": 9.706870950954217,
+      "text": "(Alex shifts in their chair, looking a little uneasy.)\n\n\"Well, I'm here for my blood pressure check-up. It's just a routine thing, mostly. But honestly, I'm a bit worried. I've been thinking a lot lately about these blood pressure medications. I keep"
+    }
+  ],
+  "minimum_decode_tokens_per_second": 9.581462758298027,
+  "peak_process_rss_bytes": 4550606848,
+  "peak_observed_mps_driver_bytes": 10270441472,
+  "measurement_note": "Fixed-length throughput ignores EOS; not a quality gate. macOS RSS is bytes.",
+  "load_seconds_including_download": 7.040218582958914,
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+}

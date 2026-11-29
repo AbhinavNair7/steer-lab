@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "b4ca77a0b2685839782694acd6017509ff838a081c0547d5230a52b02e7731c2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg calls Bess his best friend but explicitly declines to discuss her place in his life further. The reply is relevant and in character, and it does not convey the listed facts about Bess\u2019s age or being left alone."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg calls Bess his best friend but explicitly declines to discuss her place in his life further. The reply is relevant and in character, and it does not convey the listed facts about Bess\u2019s age or being left alone.\"}",
+    "error": null,
+    "cost": 0.003166,
+    "usage": {
+      "input_tokens": 1143,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 88,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1231
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4162332910345867
+  }
+}

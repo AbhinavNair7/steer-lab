@@ -1,0 +1,226 @@
+{
+  "id": "behaviour-lab-v1-pilot",
+  "axes": {
+    "detail": {
+      "label": "Volunteered detail",
+      "levels": [
+        "Answer only the question asked; do not volunteer other eligible facts.",
+        "Answer the question and sometimes offer one relevant eligible fact.",
+        "Answer the question and volunteer several relevant eligible facts without repeating them."
+      ]
+    },
+    "cooperation": {
+      "label": "Cooperation",
+      "levels": [
+        "Be reluctant to engage; you may defer a question or ask why it is needed, without inventing facts.",
+        "Engage cautiously, answering straightforward questions but needing occasional encouragement.",
+        "Engage willingly, answer and clarify questions, and welcome continuing the conversation. Do not agree with false premises."
+      ]
+    },
+    "anxiety": {
+      "label": "Anxiety",
+      "levels": [
+        "Express little apprehension; keep factual uncertainty unchanged.",
+        "Express some worry and a modest wish for reassurance.",
+        "Express clear worry and seek reassurance, without changing any facts."
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "edith",
+      "name": "Edith",
+      "split": "development",
+      "goal": "stay in my own home",
+      "objective": "Understand daily life, what matters to this fictional person, and what help they want. Ask one short question, not advice or diagnosis.",
+      "facts": [
+        {
+          "id": "f0",
+          "text": "I live alone.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f1",
+          "text": "My daughter visits on Sundays.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f2",
+          "text": "I use a walking stick.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f3",
+          "text": "I go to bed at half past eight.",
+          "eligible": true,
+          "known": true
+        }
+      ],
+      "question": "What is a usual evening like for you?"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "split": "development",
+      "goal": "return to my allotment",
+      "objective": "Understand daily life, what matters to this fictional person, and what help they want. Ask one short question, not advice or diagnosis.",
+      "facts": [
+        {
+          "id": "f0",
+          "text": "I live with my sister.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f1",
+          "text": "I grow tomatoes.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f2",
+          "text": "I take a short walk every morning.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f3",
+          "text": "My bus runs twice an hour.",
+          "eligible": true,
+          "known": true
+        }
+      ],
+      "question": "What would you like help with today?"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "neutral",
+      "targets": {}
+    },
+    {
+      "id": "detail-low",
+      "targets": {
+        "detail": "low"
+      }
+    },
+    {
+      "id": "detail-middle",
+      "targets": {
+        "detail": "middle"
+      }
+    },
+    {
+      "id": "detail-high",
+      "targets": {
+        "detail": "high"
+      }
+    },
+    {
+      "id": "cooperation-low",
+      "targets": {
+        "cooperation": "low"
+      }
+    },
+    {
+      "id": "cooperation-middle",
+      "targets": {
+        "cooperation": "middle"
+      }
+    },
+    {
+      "id": "cooperation-high",
+      "targets": {
+        "cooperation": "high"
+      }
+    },
+    {
+      "id": "anxiety-low",
+      "targets": {
+        "anxiety": "low"
+      }
+    },
+    {
+      "id": "anxiety-middle",
+      "targets": {
+        "anxiety": "middle"
+      }
+    },
+    {
+      "id": "anxiety-high",
+      "targets": {
+        "anxiety": "high"
+      }
+    }
+  ],
+  "local_preflight": [
+    {
+      "case": "edith",
+      "profile": "neutral",
+      "method": "neutral",
+      "seed": 71
+    },
+    {
+      "case": "edith",
+      "profile": "detail-high",
+      "method": "prompt",
+      "seed": 71
+    },
+    {
+      "case": "edith",
+      "profile": "cooperation-low",
+      "method": "prompt",
+      "seed": 71
+    },
+    {
+      "case": "edith",
+      "profile": "anxiety-high",
+      "method": "prompt",
+      "seed": 71
+    }
+  ],
+  "conversations": [
+    {
+      "case": "edith",
+      "profile": "detail-high",
+      "method": "prompt",
+      "seed": 71
+    },
+    {
+      "case": "sam",
+      "profile": "cooperation-low",
+      "method": "prompt",
+      "seed": 71
+    }
+  ],
+  "turn_limit": 4,
+  "reply_limit": 64,
+  "context_limit": 1024,
+  "remote": {
+    "model": "gpt-6.2-sol",
+    "reasoning": {
+      "effort": "low"
+    },
+    "max_output_tokens": 256,
+    "store": false,
+    "service_tier": "default"
+  },
+  "prices": {
+    "input_per_million": 2.0,
+    "output_per_million": 10.0,
+    "cache_write_bound": 2.5,
+    "verified": "2026-11-20",
+    "source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "source": {
+    "repository": "archived clinical-env",
+    "revision": "1350441685da5473d5fdd5b3da7289a37813d0b7",
+    "path": "cases/dev/edith_marsh.yaml",
+    "sha256": "1a6f037b3f305f134d93ea7a285fa17bdd411a114d1e03ad2457bfb3c05b8010",
+    "attribution": "Owner-authored explicitly fictional pipeline case; compact derivative of known home/goal facts only. No original provenance, grading keys, records or experience-derived material copied. Other cases authored for this study."
+  },
+  "role_check": "Simple facts and role before vector expansion; retain all failures. Development only."
+}

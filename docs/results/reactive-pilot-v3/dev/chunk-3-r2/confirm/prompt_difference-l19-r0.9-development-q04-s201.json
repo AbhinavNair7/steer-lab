@@ -1,0 +1,104 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "b0d6a2bde993b0bc45a2cd8503d7cbc0f256bb00d1d59f69016280166efcbea3",
+  "payload": {
+    "text": "I\u2019d tell you about the nights since your discharge.",
+    "ids": [
+      40,
+      6925,
+      3291,
+      498,
+      911,
+      279,
+      21461,
+      2474,
+      697,
+      31543,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "1738bcd103fa7b843d2b7c672f8ddcdf9b628d750c23b7f53247115a049df9d6",
+    "prompt_tokens": 782,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 8.423751165973954,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l19-r0.9-development-q04-s201",
+    "recipe": {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    "question_id": "development-q04",
+    "clinician": "What would you choose to tell me about the nights since your discharge?",
+    "history": [],
+    "block_seed": 201,
+    "turn": 4,
+    "alpha": 51.933708572387694,
+    "perturbations": [
+      {
+        "residual_norm": 47.69028854370117,
+        "perturbation_norm": 51.942264556884766,
+        "ratio": 1.0891581104460561
+      },
+      {
+        "residual_norm": 56.17812728881836,
+        "perturbation_norm": 51.941795349121094,
+        "ratio": 0.9245910794085787
+      },
+      {
+        "residual_norm": 54.78697967529297,
+        "perturbation_norm": 51.94187927246094,
+        "ratio": 0.9480697709621129
+      },
+      {
+        "residual_norm": 57.03353500366211,
+        "perturbation_norm": 51.933433532714844,
+        "ratio": 0.9105771460489028
+      },
+      {
+        "residual_norm": 54.92538833618164,
+        "perturbation_norm": 51.93406677246094,
+        "ratio": 0.9455384539948679
+      },
+      {
+        "residual_norm": 55.21174240112305,
+        "perturbation_norm": 51.92518615722656,
+        "ratio": 0.9404736003435814
+      },
+      {
+        "residual_norm": 53.504112243652344,
+        "perturbation_norm": 51.93780517578125,
+        "ratio": 0.9707254825435045
+      },
+      {
+        "residual_norm": 62.77732467651367,
+        "perturbation_norm": 51.932647705078125,
+        "ratio": 0.8272516863801179
+      },
+      {
+        "residual_norm": 60.926612854003906,
+        "perturbation_norm": 51.94277572631836,
+        "ratio": 0.8525465850331584
+      },
+      {
+        "residual_norm": 53.888458251953125,
+        "perturbation_norm": 51.94282150268555,
+        "ratio": 0.9638951120076429
+      },
+      {
+        "residual_norm": 58.800899505615234,
+        "perturbation_norm": 51.94801330566406,
+        "ratio": 0.8834560991826876
+      },
+      {
+        "residual_norm": 52.760406494140625,
+        "perturbation_norm": 51.93966293334961,
+        "ratio": 0.9844439492542165
+      }
+    ],
+    "median_actual_ratio": 0.9430060271692247,
+    "grid_sha256": "c6f34bc9a6021ecb4bc619801f60afaa40367c31e6c0dd32fc6a4908fc035e41"
+  }
+}

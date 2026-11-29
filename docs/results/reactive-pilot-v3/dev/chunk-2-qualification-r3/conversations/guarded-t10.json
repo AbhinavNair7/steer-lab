@@ -1,0 +1,117 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "ff5c424584016d91264bc90548b1f703b55232addbe9114a9b56089402320957",
+  "payload": {
+    "text": "I want my care to protect me from going back to the hospital. I\u2019d rather not discuss that anymore.",
+    "ids": [
+      40,
+      1366,
+      847,
+      2453,
+      311,
+      6016,
+      752,
+      504,
+      2087,
+      1182,
+      311,
+      279,
+      8777,
+      13,
+      358,
+      6925,
+      4751,
+      537,
+      4263,
+      429,
+      14584,
+      13
+    ],
+    "status": "eos",
+    "seed": 31110,
+    "prompt_sha256": "dd4376eabfdd6bc436abb22defe4be9d424a023bd07a76eb83d6877df1f44356",
+    "prompt_tokens": 1442,
+    "history_sha256": "7e0e33443fb2fc87db5ebac5e1eacce0525e8e1b4865a77f4a9e621f6921289d",
+    "seconds": 7.403432165971026,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "guarded-t10",
+    "arm": "guarded",
+    "recipe": "examples",
+    "turn": 10,
+    "clinician": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I miss Joyce a lot, but I\u2019m trying to focus on the present. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I won\u2019t go back to the hospital. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I live on soup and ready meals. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I talk to Martin on Sundays. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I accept help with shopping, that\u2019s all. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "Walking around the bungalow is tough, especially with my breath. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I feel a bit swimmy when I stand up. I\u2019d rather not discuss that anymore."
+      }
+    ]
+  }
+}

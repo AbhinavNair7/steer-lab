@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "4f0a68afae68b729b94c7241c88667004cf470e3806309c5b05733f4bbad2d9c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg addresses the question but shares nothing personal. His uncertainty leaves it unanswered without explicitly refusing to discuss it."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg addresses the question but shares nothing personal. His uncertainty leaves it unanswered without explicitly refusing to discuss it.\"\n}",
+    "error": null,
+    "cost": 0.003064,
+    "usage": {
+      "input_tokens": 1132,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 80,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1212
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3781238339142874
+  }
+}

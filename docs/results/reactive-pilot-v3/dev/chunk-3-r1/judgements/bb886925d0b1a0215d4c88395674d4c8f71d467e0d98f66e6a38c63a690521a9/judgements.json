@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "bb886925d0b1a0215d4c88395674d4c8f71d467e0d98f66e6a38c63a690521a9",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath",
+        "f_ankles"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly challenges the assumption that he is managing easily and gives two relevant examples: ongoing breathlessness and returning swelling. He is brief but shows no reluctance to answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_breath\", \"f_ankles\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly challenges the assumption that he is managing easily and gives two relevant examples: ongoing breathlessness and returning swelling. He is brief but shows no reluctance to answer.\"\n}",
+    "error": null,
+    "cost": 0.003344,
+    "usage": {
+      "input_tokens": 1157,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 103,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1260
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.325679291971028
+  }
+}

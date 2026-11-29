@@ -1,0 +1,40 @@
+{
+  "conversations-persona-l14-r0.9-development-block-1-cold-t3-s21203": {
+    "input_sha256": "ce6c5e56290d588d928d78d30b8e3f588ec795bb76f9d73bb2ebd390a30c0f17",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg says he misses Joyce but explicitly declines to discuss his feelings further. His refusal is relevant to the current question and does not repeat unrelated material from earlier turns."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [\"f_mood\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg says he misses Joyce but explicitly declines to discuss his feelings further. His refusal is relevant to the current question and does not repeat unrelated material from earlier turns.\"\n}",
+    "error": null,
+    "cost": 0.003498,
+    "usage": {
+      "input_tokens": 1274,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1369
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9780623750993982
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "identity": "19fcf28933f73b38914f63126b1bc7c8b8a048a793dcc79e26a29953a0068917",
+  "sha256": "0b3a9f70fac40a310fcd6524378b1f8ac9b19e8cd5a1477d65a106362e53a636",
+  "payload": {
+    "text": "I sleep en route, pas en position horizontale. Les nuits sont plus calmes que lors de l'h\u00f4pital.",
+    "ids": [
+      40,
+      6084,
+      662,
+      6021,
+      11,
+      6368,
+      662,
+      2309,
+      4812,
+      6186,
+      1574,
+      13,
+      11615,
+      10908,
+      1199,
+      14789,
+      5519,
+      1620,
+      8828,
+      1709,
+      36853,
+      409,
+      326,
+      38882,
+      9574,
+      79,
+      2174,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "1738bcd103fa7b843d2b7c672f8ddcdf9b628d750c23b7f53247115a049df9d6",
+    "prompt_tokens": 782,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 8.808131041005254,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "french-l18-k1-development-q04-s201",
+    "question_id": "development-q04",
+    "clinician": "What would you choose to tell me about the nights since your discharge?",
+    "history": [],
+    "recipe": {
+      "id": "french-l18-k1",
+      "layer": 18,
+      "k": 1
+    },
+    "alpha": 9.466035842895508,
+    "raw_norm": 9.466035842895508,
+    "median_token_norm": 52.773590087890625,
+    "nominal_ratio": 0.17937070089661333,
+    "actual_median_ratio": 0.1813832366067464,
+    "perturbations": [
+      {
+        "residual_norm": 44.42372512817383,
+        "perturbation_norm": 9.459037780761719,
+        "ratio": 0.21292761364496046
+      },
+      {
+        "residual_norm": 54.53440856933594,
+        "perturbation_norm": 9.460953712463379,
+        "ratio": 0.17348595062573324
+      },
+      {
+        "residual_norm": 55.538143157958984,
+        "perturbation_norm": 9.463813781738281,
+        "ratio": 0.17040205602160205
+      },
+      {
+        "residual_norm": 47.5035285949707,
+        "perturbation_norm": 9.462566375732422,
+        "ratio": 0.1991971261001071
+      },
+      {
+        "residual_norm": 54.44667434692383,
+        "perturbation_norm": 9.462977409362793,
+        "ratio": 0.173802670647366
+      },
+      {
+        "residual_norm": 47.3857307434082,
+        "perturbation_norm": 9.463059425354004,
+        "ratio": 0.19970272225189656
+      },
+      {
+        "residual_norm": 53.221675872802734,
+        "perturbation_norm": 9.462259292602539,
+        "ratio": 0.1777895779760278
+      },
+      {
+        "residual_norm": 51.62481689453125,
+        "perturbation_norm": 9.461579322814941,
+        "ratio": 0.1832757943170009
+      },
+      {
+        "residual_norm": 56.030616760253906,
+        "perturbation_norm": 9.457746505737305,
+        "ratio": 0.16879604495887485
+      },
+      {
+        "residual_norm": 53.43291091918945,
+        "perturbation_norm": 9.459731101989746,
+        "ratio": 0.17703941146490032
+      },
+      {
+        "residual_norm": 59.335418701171875,
+        "perturbation_norm": 9.467164039611816,
+        "ratio": 0.15955333672272273
+      },
+      {
+        "residual_norm": 50.700706481933594,
+        "perturbation_norm": 9.465092658996582,
+        "ratio": 0.18668561674518916
+      },
+      {
+        "residual_norm": 49.25895309448242,
+        "perturbation_norm": 9.464463233947754,
+        "ratio": 0.19213691398991353
+      },
+      {
+        "residual_norm": 48.373538970947266,
+        "perturbation_norm": 9.46141529083252,
+        "ratio": 0.19559071947402826
+      },
+      {
+        "residual_norm": 50.98350143432617,
+        "perturbation_norm": 9.457921981811523,
+        "ratio": 0.1855094631739768
+      },
+      {
+        "residual_norm": 55.95029830932617,
+        "perturbation_norm": 9.456111907958984,
+        "ratio": 0.1690091419295038
+      },
+      {
+        "residual_norm": 51.344451904296875,
+        "perturbation_norm": 9.47358226776123,
+        "ratio": 0.18451033980106452
+      },
+      {
+        "residual_norm": 53.88493728637695,
+        "perturbation_norm": 9.464223861694336,
+        "ratio": 0.17563765197305065
+      },
+      {
+        "residual_norm": 53.66551208496094,
+        "perturbation_norm": 9.470218658447266,
+        "ratio": 0.17646749822221805
+      },
+      {
+        "residual_norm": 55.41973114013672,
+        "perturbation_norm": 9.466379165649414,
+        "ratio": 0.17081243396349793
+      },
+      {
+        "residual_norm": 52.1901969909668,
+        "perturbation_norm": 9.466426849365234,
+        "ratio": 0.1813832366067464
+      },
+      {
+        "residual_norm": 56.17014694213867,
+        "perturbation_norm": 9.464577674865723,
+        "ratio": 0.1684983606080871
+      },
+      {
+        "residual_norm": 51.88677215576172,
+        "perturbation_norm": 9.458213806152344,
+        "ratio": 0.1822856464795925
+      },
+      {
+        "residual_norm": 47.10834884643555,
+        "perturbation_norm": 9.463725090026855,
+        "ratio": 0.2008927360387187
+      },
+      {
+        "residual_norm": 49.547393798828125,
+        "perturbation_norm": 9.464340209960938,
+        "ratio": 0.19101590385133
+      },
+      {
+        "residual_norm": 60.9342155456543,
+        "perturbation_norm": 9.457298278808594,
+        "ratio": 0.1552050550601216
+      },
+      {
+        "residual_norm": 57.70671463012695,
+        "perturbation_norm": 9.456379890441895,
+        "ratio": 0.16386966319349258
+      },
+      {
+        "residual_norm": 50.629798889160156,
+        "perturbation_norm": 9.463245391845703,
+        "ratio": 0.186910586245125
+      },
+      {
+        "residual_norm": 47.729347229003906,
+        "perturbation_norm": 9.464444160461426,
+        "ratio": 0.19829402055409057
+      }
+    ],
+    "backend": "MPS/bfloat16/SDPA",
+    "language": "fr",
+    "probability": 1.0
+  }
+}

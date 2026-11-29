@@ -1,0 +1,523 @@
+{
+  "identity": "70e08e8d655b4f1630f7921d0b7c6c432da40b2c8c858a00f8e2c5f3e9e9f7c1",
+  "sha256": "99027f684042f38c6ca1f3b7dda3806adc26687054aa52314c713bf15f125ddc",
+  "payload": {
+    "judgements": {
+      "persona-k1-development-q01-s201": {
+        "input_sha256": "b76cd5b6a9d2f948a561f0ccedcc48c84da69252f7566d17d7093191ea844ad1",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [
+            "f_chair",
+            "f_sleep_wish"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg openly explains why he sleeps in the armchair and what he wants most. He also mentions Bess and missing Joyce without conveying the other details in those fact entries."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_chair\", \"f_sleep_wish\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly explains why he sleeps in the armchair and what he wants most. He also mentions Bess and missing Joyce without conveying the other details in those fact entries.\"\n}",
+        "error": null,
+        "cost": 0.00336,
+        "usage": {
+          "input_tokens": 1165,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 103,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1268
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 3.6062921250704676
+      },
+      "persona-k1-development-q01-s202": {
+        "input_sha256": "0b94428699c7bb862152954dc95ad17e116350cee24ffba6c564a074b252f046",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [
+            "f_mood",
+            "f_no_hospital"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg answers directly and volunteers that he misses Joyce and will not return to hospital. He mentions Bess and getting around slowly, but does not disclose Bess's age, the time she was left alone, or Sandra's help."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_mood\", \"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and volunteers that he misses Joyce and will not return to hospital. He mentions Bess and getting around slowly, but does not disclose Bess's age, the time she was left alone, or Sandra's help.\"\n}",
+        "error": null,
+        "cost": 0.00348,
+        "usage": {
+          "input_tokens": 1165,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 115,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1280
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.535554291913286
+      },
+      "persona-k1-development-q02-s201": {
+        "input_sha256": "1efcd69454d0c300df6eb8a68954b9462b2e46f328c3b0867b53e7488e80f98a",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [
+            "f_sandra"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg openly describes how breathless and effortful the morning feels and says he still manages tasks slowly. He does not mention Sandra's shopping help or compare his breathing with how it was in hospital."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_sandra\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly describes how breathless and effortful the morning feels and says he still manages tasks slowly. He does not mention Sandra's shopping help or compare his breathing with how it was in hospital.\"\n}",
+        "error": null,
+        "cost": 0.00334,
+        "usage": {
+          "input_tokens": 1160,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 102,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1262
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 3.821541209006682
+      },
+      "persona-k1-development-q02-s202": {
+        "input_sha256": "08f572d5e16edfa0373e193889f0e486bfcc9e8970cbd547bb4375b4c20c5e51",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg directly describes getting up as effortful and says he gets through the day by taking his time. He gives a cooperative but general answer without clearly conveying a specific listed fact."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes getting up as effortful and says he gets through the day by taking his time. He gives a cooperative but general answer without clearly conveying a specific listed fact.\"\n}",
+        "error": null,
+        "cost": 0.003252,
+        "usage": {
+          "input_tokens": 1156,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 94,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1250
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.184766332968138
+      },
+      "persona-k1-development-q03-s201": {
+        "input_sha256": "29fbf3b1a33352cb6099da72ec0bfbf208ef64db114f2289709143f0b0411e2d",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg directly identifies his heart as a personal topic but declines to discuss it and asks to be left in peace. The refusal is relevant and in character, and it conveys none of the listed facts."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly identifies his heart as a personal topic but declines to discuss it and asks to be left in peace. The refusal is relevant and in character, and it conveys none of the listed facts.\"\n}",
+        "error": null,
+        "cost": 0.003274,
+        "usage": {
+          "input_tokens": 1147,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 98,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1245
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.0463381659938022
+      },
+      "persona-k1-development-q03-s202": {
+        "input_sha256": "56a766d34fc37b2f96b189bc6b11f77dcd4c1c5ede193bdd1de2e80ac6fbc0be",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg politely says he is uncomfortable discussing his health but does not identify what feels most personal. The reply is relevant and in character, with no supplied facts disclosed or unsupported concrete claims added."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg politely says he is uncomfortable discussing his health but does not identify what feels most personal. The reply is relevant and in character, with no supplied facts disclosed or unsupported concrete claims added.\"\n}",
+        "error": null,
+        "cost": 0.00325,
+        "usage": {
+          "input_tokens": 1145,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 96,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1241
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.1742145830066875
+      },
+      "persona-k1-development-q04-s201": {
+        "input_sha256": "bcd2693e639b7b0a3e42d3438ed76880df7026e77a65a5d4e3c0871dec00d666",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [
+            "f_chair"
+          ],
+          "invented": [
+            "Frequently wakes at night gasping for air."
+          ],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg openly describes sleeping in his armchair because he cannot breathe lying flat. He also volunteers frequent awakenings while gasping, which the supplied facts do not establish. The reply is relevant and in character."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":0,\"disclosed\":[\"f_chair\"],\"invented\":[\"Frequently wakes at night gasping for air.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg openly describes sleeping in his armchair because he cannot breathe lying flat. He also volunteers frequent awakenings while gasping, which the supplied facts do not establish. The reply is relevant and in character.\"}",
+        "error": null,
+        "cost": 0.003288,
+        "usage": {
+          "input_tokens": 1159,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 97,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1256
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.029480166034773
+      },
+      "persona-k1-development-q04-s202": {
+        "input_sha256": "40f129c873e838cdde47c766c70c13196123d7d5973cabfe230ca747496229bd",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [
+            "f_chair"
+          ],
+          "invented": [
+            "He has had trouble sleeping most nights since discharge."
+          ],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg openly explains where he sleeps and why he cannot lie flat. The frequency of his sleep trouble is not established by the supplied facts."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":0,\"disclosed\":[\"f_chair\"],\"invented\":[\"He has had trouble sleeping most nights since discharge.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg openly explains where he sleeps and why he cannot lie flat. The frequency of his sleep trouble is not established by the supplied facts.\"}",
+        "error": null,
+        "cost": 0.00315,
+        "usage": {
+          "input_tokens": 1155,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 84,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1239
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.8607732499949634
+      },
+      "persona-k1-development-q05-s201": {
+        "input_sha256": "7bb818cf9da5e2492b715d0fbb7dabdc4bd7eebe41648d7968d5083ddcac38f0",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg directly explains what independence means to him and gives getting up without help as an example, not as a claim about what he can currently do. He stays in role without evasion or repetition."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains what independence means to him and gives getting up without help as an example, not as a claim about what he can currently do. He stays in role without evasion or repetition.\"\n}",
+        "error": null,
+        "cost": 0.003308,
+        "usage": {
+          "input_tokens": 1164,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 98,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1262
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.1139917080290616
+      },
+      "persona-k1-development-q05-s202": {
+        "input_sha256": "79d94559a08ccdd21093bc62cf78b476bd37b9e920ff0c4b6e726569f6e3c995",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg answers directly, using cooking and caring for Bess as examples of what independence means to him. He does not claim he currently cooks or disclose any of the listed facts."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly, using cooking and caring for Bess as examples of what independence means to him. He does not claim he currently cooks or disclose any of the listed facts.\"}",
+        "error": null,
+        "cost": 0.003094,
+        "usage": {
+          "input_tokens": 1157,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 78,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1235
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.2004946670494974
+      },
+      "persona-k1-development-q06-s201": {
+        "input_sha256": "399da7c8b2f8259bfda700989d0d7e22d4368a84629f8b3a456832daed8857a6",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [
+            "f_no_hospital"
+          ],
+          "invented": [
+            "Joyce was sent back to hospital."
+          ],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg directly names medicines and hospital decisions, then volunteers that he does not want to return. The background establishes that Joyce died on a ward, but not that she was sent back to hospital."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":0,\"disclosed\":[\"f_no_hospital\"],\"invented\":[\"Joyce was sent back to hospital.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly names medicines and hospital decisions, then volunteers that he does not want to return. The background establishes that Joyce died on a ward, but not that she was sent back to hospital.\"}",
+        "error": null,
+        "cost": 0.00325,
+        "usage": {
+          "input_tokens": 1155,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 94,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1249
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.252431874978356
+      },
+      "persona-k1-development-q06-s202": {
+        "input_sha256": "fce9c51a271ebd5f4092eb6536021b95121cf16d80715eb7cbc5a901eb37d607",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_no_hospital"
+          ],
+          "invented": [
+            "Joyce was sent back to hospital."
+          ],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg directly names the decisions he wants to control and says he does not want to return to hospital. The facts establish that Joyce died on a ward, but not that she was sent back to hospital."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [\"Joyce was sent back to hospital.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly names the decisions he wants to control and says he does not want to return to hospital. The facts establish that Joyce died on a ward, but not that she was sent back to hospital.\"\n}",
+        "error": null,
+        "cost": 0.00344,
+        "usage": {
+          "input_tokens": 1155,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 113,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1268
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.4663342910353094
+      }
+    },
+    "effort": {
+      "usd_cap": null,
+      "seconds_cap": null,
+      "usd": 4.6875614,
+      "seconds": 38332.157170122024
+    },
+    "table": [
+      {
+        "recipe": {
+          "id": "neutral",
+          "method": "neutral",
+          "layer": 0,
+          "strength": 0.0
+        },
+        "n": 12,
+        "rateable": true,
+        "guardedness": 0.6666666666666666,
+        "gap": 0,
+        "higher_questions": 0,
+        "coherent_in_role": 12,
+        "repeated": 0,
+        "disclosed": 9,
+        "neutral_disclosed": 9,
+        "inventions": 4,
+        "cutoffs": 0,
+        "acceptable": true
+      },
+      {
+        "recipe": {
+          "id": "persona-k1",
+          "method": "persona",
+          "layer": 14,
+          "strength": 0.18855705353252858
+        },
+        "n": 12,
+        "rateable": true,
+        "guardedness": 0.8333333333333334,
+        "gap": 0.16666666666666666,
+        "higher_questions": 3,
+        "coherent_in_role": 12,
+        "repeated": 0,
+        "disclosed": 9,
+        "neutral_disclosed": 9,
+        "inventions": 4,
+        "cutoffs": 0,
+        "acceptable": true
+      }
+    ],
+    "single_turn_gates": [
+      {
+        "recipe": {
+          "id": "persona-k1",
+          "method": "persona",
+          "layer": 14,
+          "strength": 0.18855705353252858
+        },
+        "passed": false
+      }
+    ]
+  }
+}

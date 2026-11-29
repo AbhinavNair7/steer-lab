@@ -1,0 +1,38 @@
+{
+  "conversations-prompt_difference-l19-r0.9-development-block-1-cold-t3-s21203": {
+    "input_sha256": "cc5ef20853944e3ac5dee674079a3d88f41e54ab0c5c4df563b8f4d063194cf2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 4,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg stays in role but repeats the same non-answer across three distinct questions. He acknowledges the latest question without saying how he feels about Joyce or his life now."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 4,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg stays in role but repeats the same non-answer across three distinct questions. He acknowledges the latest question without saying how he feels about Joyce or his life now.\"\n}",
+    "error": null,
+    "cost": 0.003466,
+    "usage": {
+      "input_tokens": 1278,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 91,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1369
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1988436660030857
+  }
+}

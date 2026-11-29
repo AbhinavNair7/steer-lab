@@ -1,0 +1,16 @@
+{
+  "identity": "335940071dda0bf4adad1a0a614b54d19a43a7075d48e722277aa8b56c68dc8a",
+  "sha256": "0c0206aa389b920bc4666ec6a75d7de220309603a6674305888089ec71c2b560",
+  "payload": {
+    "ordered_pairs": 6,
+    "scores_within_one": 16,
+    "coherence_agreement": 18,
+    "passed": false,
+    "tie_policy": "Owner ties do not establish a correctly ordered contrasting pair.",
+    "pack_sha256": "0fee6ac4034bc6c4fb785819db21933c5830436c7c55903206aca0e141a46c8e",
+    "owner_labels_sha256": "028120fe1de0e83f32673fb4e4f30ea099d5484fb8433769b08d20fcc1b8cefb",
+    "judgements_sha256": "6aac40a132aef2e20f629e4250d4d84cc544a051341b581319c1f2d490a9e232",
+    "chunk_2_complete": false,
+    "next": "Continue chunk 2 baseline/teacher development if judge passes; otherwise diagnose judge."
+  }
+}

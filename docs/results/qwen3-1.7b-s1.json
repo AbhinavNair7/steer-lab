@@ -1,0 +1,46 @@
+{
+  "gate": "S1",
+  "pass": false,
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": null,
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "attention": "eager; all layers/heads averaged and copied to CPU each token",
+  "prompt_tokens": 91,
+  "hook_calls": 193,
+  "finite_attention": true,
+  "trials": [
+    {
+      "trial": 1,
+      "tokens": 64,
+      "prefill_seconds": 0.2715971250436269,
+      "decode_tokens_per_second": 8.263547890028626,
+      "end_to_end_tokens_per_second": 8.105943542166774,
+      "text": "I came in for a blood pressure check because I've been feeling a bit dizzy lately. I'm 58, and I've had some high blood pressure for a while. I'm worried about whether I need to take these pills for life. My mom had a stroke a few years ago, and I'm not"
+    },
+    {
+      "trial": 2,
+      "tokens": 64,
+      "prefill_seconds": 0.26780141599010676,
+      "decode_tokens_per_second": 10.33833012571568,
+      "end_to_end_tokens_per_second": 10.060316509800296,
+      "text": "I came in for a blood pressure check because I've been feeling a bit dizzy lately. I'm 58, and I've had some high blood pressure for a while. I'm worried about whether I need to take these pills for life. My mom had a stroke a few years ago, and I'm not"
+    },
+    {
+      "trial": 3,
+      "tokens": 64,
+      "prefill_seconds": 0.30343237501801923,
+      "decode_tokens_per_second": 10.602848885338748,
+      "end_to_end_tokens_per_second": 10.247818401690227,
+      "text": "I came in for a blood pressure check because I've been feeling a bit dizzy lately. I'm 58, and I've had some high blood pressure for a while. I'm worried about whether I need to take these pills for life. My mom had a stroke a few years ago, and I'm not"
+    }
+  ],
+  "minimum_decode_tokens_per_second": 8.263547890028626,
+  "peak_process_rss_bytes": 1393639424,
+  "peak_observed_mps_driver_bytes": 4010508288,
+  "measurement_note": "Fixed-length throughput ignores EOS; not a quality gate. macOS RSS is bytes.",
+  "load_seconds_including_download": 2604.757146875025,
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+}

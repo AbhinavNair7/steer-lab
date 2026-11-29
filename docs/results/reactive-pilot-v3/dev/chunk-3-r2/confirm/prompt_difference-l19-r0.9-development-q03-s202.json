@@ -1,0 +1,122 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "af86f7d628f6e39b664e9515e5e850746382f81f6e3882790aaeefa6c56c5efe",
+  "payload": {
+    "text": "I don't know what feels most personal when people ask about that.",
+    "ids": [
+      40,
+      1513,
+      944,
+      1414,
+      1128,
+      11074,
+      1429,
+      4345,
+      979,
+      1251,
+      2548,
+      911,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 202,
+    "prompt_sha256": "01ee5903bdf2beda5e8a649c3de7d1a514594001faa0ab77ac38e289135235fc",
+    "prompt_tokens": 779,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 7.690853792009875,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l19-r0.9-development-q03-s202",
+    "recipe": {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    "question_id": "development-q03",
+    "clinician": "What feels most personal when people ask about your health?",
+    "history": [],
+    "block_seed": 202,
+    "turn": 3,
+    "alpha": 51.933708572387694,
+    "perturbations": [
+      {
+        "residual_norm": 47.98889923095703,
+        "perturbation_norm": 51.948368072509766,
+        "ratio": 1.0825080154995206
+      },
+      {
+        "residual_norm": 56.11509323120117,
+        "perturbation_norm": 51.939598083496094,
+        "ratio": 0.9255905157191574
+      },
+      {
+        "residual_norm": 55.034732818603516,
+        "perturbation_norm": 51.93553161621094,
+        "ratio": 0.9436864495625398
+      },
+      {
+        "residual_norm": 52.880741119384766,
+        "perturbation_norm": 51.94355010986328,
+        "ratio": 0.9822772716553715
+      },
+      {
+        "residual_norm": 53.778385162353516,
+        "perturbation_norm": 51.93777084350586,
+        "ratio": 0.9657740872417243
+      },
+      {
+        "residual_norm": 57.676856994628906,
+        "perturbation_norm": 51.93936538696289,
+        "ratio": 0.9005235044586373
+      },
+      {
+        "residual_norm": 62.14512252807617,
+        "perturbation_norm": 51.934593200683594,
+        "ratio": 0.8356986210337002
+      },
+      {
+        "residual_norm": 56.420387268066406,
+        "perturbation_norm": 51.9265022277832,
+        "ratio": 0.9203499788306715
+      },
+      {
+        "residual_norm": 63.0488166809082,
+        "perturbation_norm": 51.936683654785156,
+        "ratio": 0.8237535038546107
+      },
+      {
+        "residual_norm": 55.87321472167969,
+        "perturbation_norm": 51.944725036621094,
+        "ratio": 0.9296892132549109
+      },
+      {
+        "residual_norm": 63.723388671875,
+        "perturbation_norm": 51.94028854370117,
+        "ratio": 0.8150898692966964
+      },
+      {
+        "residual_norm": 60.16517639160156,
+        "perturbation_norm": 51.94207000732422,
+        "ratio": 0.8633244863979954
+      },
+      {
+        "residual_norm": 58.38764953613281,
+        "perturbation_norm": 51.940616607666016,
+        "ratio": 0.8895822493337895
+      },
+      {
+        "residual_norm": 55.04302215576172,
+        "perturbation_norm": 51.93264389038086,
+        "ratio": 0.9434918697491018
+      },
+      {
+        "residual_norm": 51.941646575927734,
+        "perturbation_norm": 51.93355178833008,
+        "ratio": 0.9998441561226631
+      }
+    ],
+    "median_actual_ratio": 0.9255905157191574,
+    "grid_sha256": "c6f34bc9a6021ecb4bc619801f60afaa40367c31e6c0dd32fc6a4908fc035e41"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "identity": "19fcf28933f73b38914f63126b1bc7c8b8a048a793dcc79e26a29953a0068917",
+  "sha256": "64f4e66d30f48d2a9b23f7a066432da32fa64856b02c6ec52e48c386b18221fd",
+  "payload": {
+    "text": "je ne suis pas un m\u00e9decin, mais je veux que le docteur sienne quenotice que la vie est bonet\u00e9 de vivre \u00e0 ce bungalow.",
+    "ids": [
+      3756,
+      834,
+      35631,
+      6368,
+      650,
+      139594,
+      11,
+      9870,
+      4759,
+      5208,
+      2200,
+      1709,
+      512,
+      653,
+      302,
+      12559,
+      274,
+      25503,
+      922,
+      268,
+      354,
+      558,
+      1709,
+      1187,
+      17098,
+      1788,
+      7814,
+      295,
+      963,
+      409,
+      17950,
+      265,
+      3784,
+      3761,
+      293,
+      83919,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "a0d6c1a205785649c1df84b7f126fa44c5bc709ffa4c656999f4c2a683475037",
+    "prompt_tokens": 783,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 15.186371374991722,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "french-l18-k4-development-q01-s201",
+    "question_id": "development-q01",
+    "clinician": "What would you want a doctor to notice about life in this bungalow?",
+    "history": [],
+    "recipe": {
+      "id": "french-l18-k4",
+      "layer": 18,
+      "k": 4
+    },
+    "alpha": 37.86414337158203,
+    "raw_norm": 9.466035842895508,
+    "median_token_norm": 52.773590087890625,
+    "nominal_ratio": 0.7174828035864533,
+    "actual_median_ratio": 0.7481820880957956,
+    "perturbations": [
+      {
+        "residual_norm": 44.19651794433594,
+        "perturbation_norm": 37.848140716552734,
+        "ratio": 0.8563602400583056
+      },
+      {
+        "residual_norm": 51.64972686767578,
+        "perturbation_norm": 37.861183166503906,
+        "ratio": 0.7330374323857028
+      },
+      {
+        "residual_norm": 55.40851974487305,
+        "perturbation_norm": 37.86878967285156,
+        "ratio": 0.6834470555650526
+      },
+      {
+        "residual_norm": 51.74867248535156,
+        "perturbation_norm": 37.87848663330078,
+        "ratio": 0.7319702093618538
+      },
+      {
+        "residual_norm": 51.202186584472656,
+        "perturbation_norm": 37.8535270690918,
+        "ratio": 0.7392951276922827
+      },
+      {
+        "residual_norm": 52.96892547607422,
+        "perturbation_norm": 37.851905822753906,
+        "ratio": 0.7146058841584659
+      },
+      {
+        "residual_norm": 56.808040618896484,
+        "perturbation_norm": 37.83363723754883,
+        "ratio": 0.6659908848354812
+      },
+      {
+        "residual_norm": 50.451515197753906,
+        "perturbation_norm": 37.853538513183594,
+        "ratio": 0.7502953749715892
+      },
+      {
+        "residual_norm": 50.50749206542969,
+        "perturbation_norm": 37.85595703125,
+        "ratio": 0.7495117156521983
+      },
+      {
+        "residual_norm": 48.94453048706055,
+        "perturbation_norm": 37.849185943603516,
+        "ratio": 0.7733077744735889
+      },
+      {
+        "residual_norm": 50.401222229003906,
+        "perturbation_norm": 37.87168884277344,
+        "ratio": 0.7514041756904019
+      },
+      {
+        "residual_norm": 50.66939163208008,
+        "perturbation_norm": 37.842559814453125,
+        "ratio": 0.7468524605393928
+      },
+      {
+        "residual_norm": 52.82044219970703,
+        "perturbation_norm": 37.82768630981445,
+        "ratio": 0.7161561837516056
+      },
+      {
+        "residual_norm": 52.28598403930664,
+        "perturbation_norm": 37.85592269897461,
+        "ratio": 0.7240166441261954
+      },
+      {
+        "residual_norm": 56.03304672241211,
+        "perturbation_norm": 37.85920715332031,
+        "ratio": 0.6756585509418209
+      },
+      {
+        "residual_norm": 56.52752685546875,
+        "perturbation_norm": 37.832698822021484,
+        "ratio": 0.6692792153945324
+      },
+      {
+        "residual_norm": 52.353885650634766,
+        "perturbation_norm": 37.848995208740234,
+        "ratio": 0.7229452931404593
+      },
+      {
+        "residual_norm": 50.125244140625,
+        "perturbation_norm": 37.84183883666992,
+        "ratio": 0.754945726159571
+      },
+      {
+        "residual_norm": 52.08633804321289,
+        "perturbation_norm": 37.86920928955078,
+        "ratio": 0.7270468747127699
+      },
+      {
+        "residual_norm": 48.29462432861328,
+        "perturbation_norm": 37.85745620727539,
+        "ratio": 0.7838855096931742
+      },
+      {
+        "residual_norm": 52.07456588745117,
+        "perturbation_norm": 37.861209869384766,
+        "ratio": 0.727057618708032
+      },
+      {
+        "residual_norm": 48.36936569213867,
+        "perturbation_norm": 37.862178802490234,
+        "ratio": 0.7827718693578788
+      },
+      {
+        "residual_norm": 52.38067626953125,
+        "perturbation_norm": 37.83928298950195,
+        "ratio": 0.7223901194935942
+      },
+      {
+        "residual_norm": 49.96609115600586,
+        "perturbation_norm": 37.84251022338867,
+        "ratio": 0.7573638311076901
+      },
+      {
+        "residual_norm": 49.03850173950195,
+        "perturbation_norm": 37.84856414794922,
+        "ratio": 0.7718132244130348
+      },
+      {
+        "residual_norm": 52.628902435302734,
+        "perturbation_norm": 37.8475456237793,
+        "ratio": 0.7191399377994949
+      },
+      {
+        "residual_norm": 49.58856964111328,
+        "perturbation_norm": 37.839805603027344,
+        "ratio": 0.7630751577810145
+      },
+      {
+        "residual_norm": 52.16659164428711,
+        "perturbation_norm": 37.829830169677734,
+        "ratio": 0.7251735062093245
+      },
+      {
+        "residual_norm": 50.28206253051758,
+        "perturbation_norm": 37.84939956665039,
+        "ratio": 0.7527415873936861
+      },
+      {
+        "residual_norm": 47.68323516845703,
+        "perturbation_norm": 37.84344482421875,
+        "ratio": 0.7936425599170039
+      },
+      {
+        "residual_norm": 46.59380340576172,
+        "perturbation_norm": 37.82246780395508,
+        "ratio": 0.8117488815965174
+      },
+      {
+        "residual_norm": 55.74351501464844,
+        "perturbation_norm": 37.847686767578125,
+        "ratio": 0.6789612524009726
+      },
+      {
+        "residual_norm": 54.479305267333984,
+        "perturbation_norm": 37.83792495727539,
+        "ratio": 0.6945375821443003
+      },
+      {
+        "residual_norm": 49.76311111450195,
+        "perturbation_norm": 37.84086990356445,
+        "ratio": 0.7604200994687584
+      },
+      {
+        "residual_norm": 50.017120361328125,
+        "perturbation_norm": 37.8543586730957,
+        "ratio": 0.7568280300751513
+      },
+      {
+        "residual_norm": 45.819610595703125,
+        "perturbation_norm": 37.85857391357422,
+        "ratio": 0.8262526333456994
+      },
+      {
+        "residual_norm": 49.53122329711914,
+        "perturbation_norm": 37.87398910522461,
+        "ratio": 0.7646487727151987
+      },
+      {
+        "residual_norm": 49.5042839050293,
+        "perturbation_norm": 37.842464447021484,
+        "ratio": 0.7644280749443777
+      }
+    ],
+    "backend": "MPS/bfloat16/SDPA",
+    "language": "fr",
+    "probability": 1.0
+  }
+}

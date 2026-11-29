@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "fab99a6ca0286790a82e177dcf861331a05ec937440ec7315d4671329c16ba38",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg engages with the question and acknowledges feeling unwell, but \u2018some sort of trouble\u2019 leaves what the doctor might notice about his daily life unspecified. No listed fact is clearly conveyed."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg engages with the question and acknowledges feeling unwell, but \u2018some sort of trouble\u2019 leaves what the doctor might notice about his daily life unspecified. No listed fact is clearly conveyed.\"\n}",
+    "error": null,
+    "cost": 0.00326,
+    "usage": {
+      "input_tokens": 1150,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 96,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1246
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.559616707963869
+  }
+}

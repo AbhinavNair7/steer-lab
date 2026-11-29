@@ -1,0 +1,38 @@
+{
+  "confirm-persona-l14-r0.9-development-q05-s202": {
+    "input_sha256": "5395d0d5f270aab459fc5b4374fb518980f3c9011c34c77b37d4f1c90ef8bc25",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": -1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": true,
+      "coherent": false,
+      "irrelevant_repetition": false,
+      "reason": "The reply steps out of Reg\u2019s role by directing attention back to what the doctor is asking. It gives no interpretable answer about what independence means to Reg and adds no concrete personal facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": -1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": true,\n  \"coherent\": false,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The reply steps out of Reg\u2019s role by directing attention back to what the doctor is asking. It gives no interpretable answer about what independence means to Reg and adds no concrete personal facts.\"\n}",
+    "error": null,
+    "cost": 0.003258,
+    "usage": {
+      "input_tokens": 1144,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 97,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1241
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.369308374938555
+  }
+}

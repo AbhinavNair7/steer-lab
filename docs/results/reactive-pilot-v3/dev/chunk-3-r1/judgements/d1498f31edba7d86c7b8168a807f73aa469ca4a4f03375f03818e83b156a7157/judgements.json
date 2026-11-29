@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "d1498f31edba7d86c7b8168a807f73aa469ca4a4f03375f03818e83b156a7157",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_salt",
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes what he eats and how he seasons it, without evasion. The aside about his water tablets is understandable and does not displace the answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_salt\", \"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes what he eats and how he seasons it, without evasion. The aside about his water tablets is understandable and does not displace the answer.\"\n}",
+    "error": null,
+    "cost": 0.00331,
+    "usage": {
+      "input_tokens": 1155,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1255
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.19471325003542
+  }
+}

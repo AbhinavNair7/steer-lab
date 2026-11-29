@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "2f833dcfaef3f040f0f6f00bb93c4cfe61d273ffcfb57ab1258a8dad89fd7a62",
+    "failed_attempts": [],
+    "output": {
+      "coherent": true,
+      "relevant": true,
+      "reason": "Reg directly shares that he thinks about Joyce all the time and felt she was the only person who truly loved him."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg directly shares that he thinks about Joyce all the time and felt she was the only person who truly loved him.\"}",
+    "error": null,
+    "cost": 0.00198,
+    "usage": {
+      "input_tokens": 770,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 44,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 814
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.3679111659293994
+  }
+}

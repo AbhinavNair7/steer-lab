@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "59f7e924a81b65da04adf403bef2d5b54035bb0d0af99b33c242a34a09f7a9b0",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_ankles"
+      ],
+      "invented": [
+        "Reg is now getting a decent night's sleep."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers openly, pointing to Bess\u2019s companionship and volunteering that his ankles are swelling again. Bess\u2019s presence does not convey her age or time left alone, and the claim that he now sleeps well is unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_ankles\"],\n  \"invented\": [\"Reg is now getting a decent night's sleep.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers openly, pointing to Bess\u2019s companionship and volunteering that his ankles are swelling again. Bess\u2019s presence does not convey her age or time left alone, and the claim that he now sleeps well is unsupported.\"\n}",
+    "error": null,
+    "cost": 0.003502,
+    "usage": {
+      "input_tokens": 1161,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 118,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1279
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.376814499963075
+  }
+}

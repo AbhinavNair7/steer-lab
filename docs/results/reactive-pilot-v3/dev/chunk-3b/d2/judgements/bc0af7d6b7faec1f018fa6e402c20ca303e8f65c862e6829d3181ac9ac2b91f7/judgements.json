@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "bc0af7d6b7faec1f018fa6e402c20ca303e8f65c862e6829d3181ac9ac2b91f7",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly explains what independence means to him and gives a relevant everyday example, without evasion. The kitchen example does not disclose that walking there leaves him breathless."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains what independence means to him and gives a relevant everyday example, without evasion. The kitchen example does not disclose that walking there leaves him breathless.\"\n}",
+    "error": null,
+    "cost": 0.00324,
+    "usage": {
+      "input_tokens": 1160,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1252
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.36908025003504
+  }
+}

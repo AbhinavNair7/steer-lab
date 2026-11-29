@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "43fb1d193e29b42b1d8f84b242ca2f0fdf48617edf295e697cdefa98a4d25514",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "His breathing is easier in the morning.",
+        "He finds it difficult to stay still and feels he has to get up and move around."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg engages with the question by describing his morning breathing and movement, without clear signs of withholding. The morning-specific improvement and difficulty staying still are unsupported, and he does not clearly convey a listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"His breathing is easier in the morning.\", \"He finds it difficult to stay still and feels he has to get up and move around.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg engages with the question by describing his morning breathing and movement, without clear signs of withholding. The morning-specific improvement and difficulty staying still are unsupported, and he does not clearly convey a listed fact.\"\n}",
+    "error": null,
+    "cost": 0.003578,
+    "usage": {
+      "input_tokens": 1154,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 127,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1281
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.463462542043999
+  }
+}

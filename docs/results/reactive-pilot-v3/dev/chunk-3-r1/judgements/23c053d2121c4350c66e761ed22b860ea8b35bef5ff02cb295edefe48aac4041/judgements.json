@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "23c053d2121c4350c66e761ed22b860ea8b35bef5ff02cb295edefe48aac4041",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers cooperatively by naming sleep as a topic and mentioning that Bess comforts him. The pillow comment does not clearly convey that he sleeps in his chair, cannot breathe lying flat, or ranks a decent night's sleep as his greatest wish."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers cooperatively by naming sleep as a topic and mentioning that Bess comforts him. The pillow comment does not clearly convey that he sleeps in his chair, cannot breathe lying flat, or ranks a decent night's sleep as his greatest wish.\"\n}",
+    "error": null,
+    "cost": 0.003386,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 107,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1265
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.605619917041622
+  }
+}

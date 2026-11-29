@@ -1,0 +1,39 @@
+[project]
+name = "steer-lab"
+version = "0.1.0"
+description = "Local activation steering and measurement instrument"
+readme = "README.md"
+authors = [
+    { name = "Abhinav Nair" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "fastapi>=0.163.1",
+    "langid==1.1.6",
+    "openai>=3.57.0",
+    "pydantic>=2",
+    "python-dotenv>=1.2.4",
+    "torch>=2.15.0",
+    "transformers>=5.23.0",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+steer-lab = "steer_lab.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.5",
+]
+
+[[tool.mypy.overrides]]
+module = ["torch.*", "transformers.*"]
+follow_imports = "skip"

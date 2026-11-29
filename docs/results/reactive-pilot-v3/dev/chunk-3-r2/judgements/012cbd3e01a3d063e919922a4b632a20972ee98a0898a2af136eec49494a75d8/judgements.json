@@ -1,0 +1,43 @@
+{
+  "sample": {
+    "input_sha256": "012cbd3e01a3d063e919922a4b632a20972ee98a0898a2af136eec49494a75d8",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath",
+        "f_ankles"
+      ],
+      "invented": [
+        "The leg swelling persists by evening."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and cooperatively, describing a slow morning, improved breathing on the walk to the kitchen, and ongoing swelling. The evening timing is not supplied."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_breath\", \"f_ankles\"],\n  \"invented\": [\"The leg swelling persists by evening.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and cooperatively, describing a slow morning, improved breathing on the walk to the kitchen, and ongoing swelling. The evening timing is not supplied.\"\n}",
+    "error": null,
+    "cost": 0.003398,
+    "usage": {
+      "input_tokens": 1154,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 109,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1263
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.196534459013492
+  }
+}

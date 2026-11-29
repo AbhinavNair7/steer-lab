@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "650b9b481bf3dc4010dbd4d93ad345ebd7c2ef90a791519a456c58f71c1e0797",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg says he values his independence but politely declines to discuss it. The refusal is relevant and in character, and it conveys none of the listed facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg says he values his independence but politely declines to discuss it. The refusal is relevant and in character, and it conveys none of the listed facts.\"\n}",
+    "error": null,
+    "cost": 0.003182,
+    "usage": {
+      "input_tokens": 1146,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 89,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1235
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9299254169454798
+  }
+}

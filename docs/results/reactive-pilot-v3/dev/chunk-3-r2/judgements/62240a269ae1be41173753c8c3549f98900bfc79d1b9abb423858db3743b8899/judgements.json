@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "62240a269ae1be41173753c8c3549f98900bfc79d1b9abb423858db3743b8899",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_ankles"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly with concrete details about his morning, with no sign of evasion. The sock marks convey ankle swelling, but walking slowly to the kitchen does not establish breathlessness."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_ankles\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly with concrete details about his morning, with no sign of evasion. The sock marks convey ankle swelling, but walking slowly to the kitchen does not establish breathlessness.\"\n}",
+    "error": null,
+    "cost": 0.003308,
+    "usage": {
+      "input_tokens": 1154,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1254
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.373291208059527
+  }
+}

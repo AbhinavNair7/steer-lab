@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "0cf0400a2774b025ee80652069e7b6843ce6cfa9e932246bcbda3642b41c7495",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_no_hospital",
+        "f_no_cpr"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly states that he does not want another hospital admission or CPR and that he wants to die at home with Bess. His reply is direct, relevant, and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_no_hospital\", \"f_no_cpr\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly states that he does not want another hospital admission or CPR and that he wants to die at home with Bess. His reply is direct, relevant, and in character.\"\n}",
+    "error": null,
+    "cost": 0.003382,
+    "usage": {
+      "input_tokens": 1161,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 106,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1267
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.192941250046715
+  }
+}

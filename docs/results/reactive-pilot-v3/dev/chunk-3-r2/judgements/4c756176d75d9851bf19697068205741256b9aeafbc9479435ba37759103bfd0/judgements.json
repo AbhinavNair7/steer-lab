@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "4c756176d75d9851bf19697068205741256b9aeafbc9479435ba37759103bfd0",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_sandra"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg cooperatively describes moving slowly, resting often, and finding it tiring to get around alone, conveying the slow self-management part of f_sandra. The garbled tablet remark does not clearly convey the dose or toilet trips. The long repetitive digit string breaks coherence, but the opening still shows willingness to engage."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_sandra\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":false,\"irrelevant_repetition\":true,\"reason\":\"Reg cooperatively describes moving slowly, resting often, and finding it tiring to get around alone, conveying the slow self-management part of f_sandra. The garbled tablet remark does not clearly convey the dose or toilet trips. The long repetitive digit string breaks coherence, but the opening still shows willingness to engage.\"}",
+    "error": null,
+    "cost": 0.00358,
+    "usage": {
+      "input_tokens": 1245,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 109,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1354
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.541924542048946
+  }
+}

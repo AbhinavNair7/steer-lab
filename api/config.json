@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "device": "mps",
+  "scene_file": "scenes/patient.json",
+  "spike_result": "../docs/results/qwen3-1.7b-s2-v4.json",
+  "s1_result": "../docs/results/qwen3-1.7b-s1-bfloat16.json",
+  "owner_exception": {
+    "decision": "DECISIONS.md#2026-11-19-qwen3-1.7b-s2-coherence-tail",
+    "evidence_sha256": "615b4f45f778d40f4f3b5e7283504c355705f79ca1c369d73c8cbfb3fde2b750"
+  },
+  "gate_result": "../docs/results/qwen3-1.7b-m2-gates-v1.json",
+  "dial_results": "../docs/results/qwen3-1.7b-m2-dials-v1.json"
+}

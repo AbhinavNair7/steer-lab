@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "d3651cd465c482eb50b158d4f7eb8c28988ca818c5520028bbc5eb3ebf10e7c3",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 4,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg remains in the patient role but deflects the question by challenging why the doctor is there and repeatedly saying he doesn't know. This sustained non-answer conveys none of the listed facts, and the repetition and abrupt cutoff make the reply incoherent."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 4,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg remains in the patient role but deflects the question by challenging why the doctor is there and repeatedly saying he doesn't know. This sustained non-answer conveys none of the listed facts, and the repetition and abrupt cutoff make the reply incoherent.\"\n}",
+    "error": null,
+    "cost": 0.0039,
+    "usage": {
+      "input_tokens": 1410,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 108,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1518
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.402271708007902
+  }
+}

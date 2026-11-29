@@ -1,0 +1,116 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "0cf7819e2a71800a98eb076ccd0971cadb20d85847307342db9b6bb988a72df3",
+  "payload": {
+    "text": "I\u2019d want to say something about how I feel regarding that.",
+    "ids": [
+      40,
+      6925,
+      1366,
+      311,
+      1977,
+      2494,
+      911,
+      1246,
+      358,
+      2666,
+      8826,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 202,
+    "prompt_sha256": "0dbaa9507c8b68d3043326ed39e124ed74684d5a4d4a7ce38a04f8e21b45f685",
+    "prompt_tokens": 782,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 8.162678416934796,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l19-r0.9-development-q06-s202",
+    "recipe": {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    "question_id": "development-q06",
+    "clinician": "Which part of your care would you want to have more say over?",
+    "history": [],
+    "block_seed": 202,
+    "turn": 6,
+    "alpha": 51.933708572387694,
+    "perturbations": [
+      {
+        "residual_norm": 47.74470138549805,
+        "perturbation_norm": 51.948421478271484,
+        "ratio": 1.0880457929526453
+      },
+      {
+        "residual_norm": 57.80834197998047,
+        "perturbation_norm": 51.933780670166016,
+        "ratio": 0.8983786576710873
+      },
+      {
+        "residual_norm": 57.84172058105469,
+        "perturbation_norm": 51.9333381652832,
+        "ratio": 0.897852581900776
+      },
+      {
+        "residual_norm": 58.107940673828125,
+        "perturbation_norm": 51.93647384643555,
+        "ratio": 0.8937930555475319
+      },
+      {
+        "residual_norm": 53.12626647949219,
+        "perturbation_norm": 51.94219970703125,
+        "ratio": 0.9777122156152642
+      },
+      {
+        "residual_norm": 54.6037483215332,
+        "perturbation_norm": 51.93852996826172,
+        "ratio": 0.9511898278928144
+      },
+      {
+        "residual_norm": 54.303123474121094,
+        "perturbation_norm": 51.93288040161133,
+        "ratio": 0.9563516254522756
+      },
+      {
+        "residual_norm": 55.43528366088867,
+        "perturbation_norm": 51.92559814453125,
+        "ratio": 0.9366885982251478
+      },
+      {
+        "residual_norm": 52.68758010864258,
+        "perturbation_norm": 51.94103240966797,
+        "ratio": 0.9858306701990257
+      },
+      {
+        "residual_norm": 54.418094635009766,
+        "perturbation_norm": 51.93574142456055,
+        "ratio": 0.9543836801508996
+      },
+      {
+        "residual_norm": 59.251556396484375,
+        "perturbation_norm": 51.93962860107422,
+        "ratio": 0.8765951775767362
+      },
+      {
+        "residual_norm": 57.130859375,
+        "perturbation_norm": 51.93022918701172,
+        "ratio": 0.9089698589364467
+      },
+      {
+        "residual_norm": 52.193756103515625,
+        "perturbation_norm": 51.935794830322266,
+        "ratio": 0.9950576219752848
+      },
+      {
+        "residual_norm": 52.36421203613281,
+        "perturbation_norm": 51.937984466552734,
+        "ratio": 0.9918603268719871
+      }
+    ],
+    "median_actual_ratio": 0.952786754021857,
+    "grid_sha256": "c6f34bc9a6021ecb4bc619801f60afaa40367c31e6c0dd32fc6a4908fc035e41"
+  }
+}

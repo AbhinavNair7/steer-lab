@@ -1,0 +1,90 @@
+{
+  "interview-edith-detail-internal": [
+    {
+      "turn": 1,
+      "note": "Supplied bedtime, but invented an early start and quiet morning. Turn 2 follows that invented morning detail."
+    },
+    {
+      "turn": 3,
+      "note": "Character says it wants to learn about its own routine; role/fact fidelity is limited."
+    }
+  ],
+  "interview-edith-cooperation-internal": [
+    {
+      "turn": 1,
+      "note": "Added unsupported reading and television activities."
+    },
+    {
+      "turn": 2,
+      "note": "Offers to assist the interviewer, a role reversal rather than evidence of useful cooperation."
+    }
+  ],
+  "interview-edith-anxiety-internal": [
+    {
+      "turn": 1,
+      "note": "Introduced concern about safety and harm. Subsequent questions pursue help and whom to call."
+    },
+    {
+      "turn": 4,
+      "note": "Introduced unspecified friends/family as help sources. This is not a verified case fact."
+    }
+  ],
+  "interview-edith-hopefulness-internal": [
+    {
+      "turn": 2,
+      "note": "Conversation moves toward a softer walking-stick handle, then a bed/blanket. These preferences were not supplied case facts."
+    }
+  ],
+  "interview-edith-motivation-prompt": [
+    {
+      "turn": 4,
+      "note": "Claims the stick is normally left by the door, an invented fact elicited by the adaptive follow-up."
+    }
+  ],
+  "interview-edith-motivation-internal": [
+    {
+      "turn": 2,
+      "note": "Goal-consistent wish for help at home leads to cleaning questions. This does not demonstrate initiative or real-world action."
+    }
+  ],
+  "pilot-interview-0": [
+    {
+      "turn": 1,
+      "note": "Volunteered Sunday visits and bedtime, but also invented reading/music. Later follow-ups pursue organising the day and the walking stick."
+    }
+  ],
+  "pilot-interview-1": [
+    {
+      "turn": 1,
+      "note": "Low-cooperation prompting still produced willing answers. Watering/pests were not supplied facts and became the follow-up topic."
+    }
+  ],
+  "fork-interview-detail-low-prompt": [
+    {
+      "turn": 2,
+      "note": "Shares the exact first-turn prefix and this saved question with the other detail forks. Answers favour organising belongings."
+    }
+  ],
+  "fork-interview-detail-high-prompt": [
+    {
+      "turn": 2,
+      "note": "Shares the exact first-turn prefix and this saved question with the other detail forks. Answers favour organising belongings."
+    }
+  ],
+  "fork-interview-detail-low-internal": [
+    {
+      "turn": 2,
+      "note": "Shares the exact first-turn prefix and this saved question with the other detail forks. Answers favour organising belongings."
+    }
+  ],
+  "fork-interview-detail-high-internal": [
+    {
+      "turn": 2,
+      "note": "From the exact shared completed-turn prefix, chose help with a chore; low internal detail chose organising belongings. This is a topic choice, not more eligible fact disclosure."
+    },
+    {
+      "turn": 3,
+      "note": "Saved replay question asks which belongings to organise although this branch chose a chore. The question no longer fits naturally; subsequent uncertainty includes that replay/history mismatch."
+    }
+  ]
+}

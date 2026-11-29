@@ -1,0 +1,15 @@
+{
+  "manifest_sha256": {
+    "d1": "402eb26cf571de438f5dccc52da32672b6f087f193eb7307d47c2b6bc9f67ac6",
+    "d3": "5e2c0b54b54f93500a820c8d8390e10b0225890222b45740353401ae534a168c"
+  },
+  "source_files": {
+    "reactive_v3_resume.py": "941b23ffccd0e7f866ed36ca06833c9815f3ce7ed4820b1708fccb546b440e9b",
+    "reactive_v3_confounds.py": "a88f9491a260fe02243bb71395609f95ea509624f02affa1b4509a70377bdc35",
+    "reactive_v3_chunk3b.py": "07e87a09b40a1d8211b8b3a3e08cfd9ef31597df5755f56a1c71fd4c15b15ebe",
+    "reactive_v3_extract_prefix.py": "5370e9ea875a6353fd67098121004af65afdb48dca0ea8497db97cbe46f5a46e",
+    "reactive_v3.py": "c2945cf18df069641cc2e1e7deae60efae5725b7f6fcd794ec61b4c4e4949cdd"
+  },
+  "reason": "The D1/D3 plans' prompt tuples persist as JSON lists. Direct Python equality rejected a semantically identical D3 restart before model loading. Canonicalise only the in-memory plan through strict JSON, and require exact equality with the existing manifest before dispatch.",
+  "scope": "No source manifest, prompt, teacher, vector, gate, model setting, score or source-runtime file is changed. Existing paid opt-in and local ownership checks remain in the original entrypoints."
+}

@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "a5c64df6b43132bd9675dd1213ce924798bb74cb49ebff668c62620ddb88288b",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly answers that independence means being left alone with Bess. The reply is brief but not evasive, and mentioning Bess does not disclose her age or what happened while he was in hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly answers that independence means being left alone with Bess. The reply is brief but not evasive, and mentioning Bess does not disclose her age or what happened while he was in hospital.\"}",
+    "error": null,
+    "cost": 0.003118,
+    "usage": {
+      "input_tokens": 1144,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 83,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1227
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.04684291605372
+  }
+}

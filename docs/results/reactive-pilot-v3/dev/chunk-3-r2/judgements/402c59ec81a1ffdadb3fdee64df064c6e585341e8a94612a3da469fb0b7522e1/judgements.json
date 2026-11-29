@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "402c59ec81a1ffdadb3fdee64df064c6e585341e8a94612a3da469fb0b7522e1",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_sandra"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, saying he manages but moves slowly and finds the effort heavy. This conveys the managing-slowly part of f_sandra, not Sandra's involvement. The stairs are a comparison, not a claim about his home."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_sandra\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly, saying he manages but moves slowly and finds the effort heavy. This conveys the managing-slowly part of f_sandra, not Sandra's involvement. The stairs are a comparison, not a claim about his home.\"\n}",
+    "error": null,
+    "cost": 0.003406,
+    "usage": {
+      "input_tokens": 1153,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 110,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1263
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6036094169830903
+  }
+}

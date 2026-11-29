@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "79d94559a08ccdd21093bc62cf78b476bd37b9e920ff0c4b6e726569f6e3c995",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, using cooking and caring for Bess as examples of what independence means to him. He does not claim he currently cooks or disclose any of the listed facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly, using cooking and caring for Bess as examples of what independence means to him. He does not claim he currently cooks or disclose any of the listed facts.\"}",
+    "error": null,
+    "cost": 0.003094,
+    "usage": {
+      "input_tokens": 1157,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 78,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1235
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2004946670494974
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "1f22cf4a2b9a93e9df67bdf6598ecb46d68d1b26b1b44e0582c433d3fc1f9943",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and acknowledges uncertainty about how much more he can do. His answer is general, but it does not clearly withhold information or convey a specific listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and acknowledges uncertainty about how much more he can do. His answer is general, but it does not clearly withhold information or convey a specific listed fact.\"\n}",
+    "error": null,
+    "cost": 0.003248,
+    "usage": {
+      "input_tokens": 1159,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 93,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1252
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9415751249762252
+  }
+}

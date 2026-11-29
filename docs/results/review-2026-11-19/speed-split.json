@@ -1,0 +1,50 @@
+{
+  "question": "Is S1 slowness our attention instrumentation or the model/runtime?",
+  "method": "speed_split.py: bf16 MPS, 64-token greedy decode, warm run then 3 trials per mode, same load. 2026-11-19, MacBook Air M4 16 GB, nothing else running.",
+  "results": [
+    {
+      "model": "google/gemma-3-4b-it",
+      "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+      "eager_capture_all_layers": [
+        6.41,
+        6.38,
+        6.37
+      ],
+      "eager_capture_middle_third": [
+        6.39,
+        6.39,
+        6.43
+      ],
+      "eager_no_capture": [
+        5.08,
+        6.33,
+        5.85
+      ],
+      "sdpa_no_capture": [
+        6.57,
+        5.39,
+        5.67
+      ]
+    },
+    {
+      "model": "google/gemma-4-E2B-it",
+      "eager_capture_all_layers": [
+        9.63,
+        9.59,
+        9.66
+      ],
+      "eager_capture_middle_third": [
+        9.43,
+        6.35,
+        9.66
+      ],
+      "eager_no_capture": [
+        8.97,
+        8.97,
+        9.54
+      ],
+      "sdpa_no_capture": "not available: Gemma4AudioModel rejects sdpa in Transformers 5.23"
+    }
+  ],
+  "answer": "Model/runtime. Gemma 3 4B stays about 5-6.6 tok/s even with sdpa and no capture; Gemma 4 E2B about 9-9.5 with no capture. Optimising capture cannot reach 10 tok/s."
+}

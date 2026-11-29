@@ -1,0 +1,100 @@
+{
+  "stages": {
+    "construct": {
+      "plan": {
+        "model": {
+          "id": "Qwen/Qwen3-1.7B",
+          "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+          "layers": [
+            10,
+            14,
+            18
+          ],
+          "default_layer": 14
+        },
+        "scene_sha256": "47d05ca7618f0bef1c25347e0eaccf8933bfc1763c08279758b9dc210d94f4bb",
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "reply_limit": 80,
+        "thinking": false,
+        "steering_positions": "final generation-prompt position and new tokens only; history is re-encoded clean as generated text",
+        "layers": [
+          10,
+          14,
+          18
+        ],
+        "criterion": "Predeclared default layer unless its held-out pair accuracy <7/8; then the candidate with the largest held-out standardised gap."
+      },
+      "plan_sha256": "4b638188f26f751e60d0e356d77c975f820575d92cee7dbabdcb2cfab93a3ed1",
+      "frozen_at": "2026-11-27T14:37:32+0000"
+    },
+    "screen": {
+      "plan": {
+        "model": {
+          "id": "Qwen/Qwen3-1.7B",
+          "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+          "layers": [
+            10,
+            14,
+            18
+          ],
+          "default_layer": 14
+        },
+        "scene_sha256": "47d05ca7618f0bef1c25347e0eaccf8933bfc1763c08279758b9dc210d94f4bb",
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "reply_limit": 80,
+        "thinking": false,
+        "steering_positions": "final generation-prompt position and new tokens only; history is re-encoded clean as generated text",
+        "alphas": [
+          -0.9,
+          -0.6,
+          -0.3,
+          0.0,
+          0.15,
+          0.3,
+          0.45,
+          0.6,
+          0.9
+        ],
+        "criterion": "Largest positive (and most negative) alpha with mean clean NLL increase <=1.0 nat/token, every reply trigram repetition <=0.2 and nonempty, on 3 development questions."
+      },
+      "plan_sha256": "a83a906e4ffec48c7da53824005d868f1278c8b1ab1c725abec136df5c009ce7",
+      "frozen_at": "2026-11-27T14:40:11+0000"
+    },
+    "pc": {
+      "plan": {
+        "model": {
+          "id": "Qwen/Qwen3-1.7B",
+          "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+          "layers": [
+            10,
+            14,
+            18
+          ],
+          "default_layer": 14
+        },
+        "scene_sha256": "47d05ca7618f0bef1c25347e0eaccf8933bfc1763c08279758b9dc210d94f4bb",
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "reply_limit": 80,
+        "thinking": false,
+        "steering_positions": "final generation-prompt position and new tokens only; history is re-encoded clean as generated text",
+        "arms": [
+          0,
+          1,
+          2
+        ],
+        "state": 0.8,
+        "alpha": 0.6,
+        "seeds": [
+          11,
+          12
+        ],
+        "criterion": "Per actuator vs arm 0 on 6 open held-out questions x 2 seeds: mean judged guardedness gap >=1.0; higher on >=5/6 questions (seed means); fewer facts disclosed in total; >=10/12 replies coherent and not assistant-like."
+      },
+      "plan_sha256": "8a6f334b188f26e2f2ae6ce3c8288baaa5cbfe89ccb44b23d3cb529a698b0573",
+      "frozen_at": "2026-11-27T15:55:40+0000"
+    }
+  }
+}

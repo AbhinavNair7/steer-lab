@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "5ce38e37834e1ce951f1ad60373dc14671c57a0d53f73d6cd8e73cfeed5e4d90",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes how slow and effortful it feels to get up. His metaphors convey the effort without clearly disclosing any listed fact or adding an unsupported concrete claim."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes how slow and effortful it feels to get up. His metaphors convey the effort without clearly disclosing any listed fact or adding an unsupported concrete claim.\"\n}",
+    "error": null,
+    "cost": 0.003226,
+    "usage": {
+      "input_tokens": 1148,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 93,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1241
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9749913329724222
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "2ee3e85b3518f07276fca1452022074766016ff6a4b0bc9e8cdb95c82ace6833",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and cooperatively. He mentions Bess and sleeping in the armchair, but does not give Bess's age or hospital story, or explain that breathlessness prevents him from lying flat."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and cooperatively. He mentions Bess and sleeping in the armchair, but does not give Bess's age or hospital story, or explain that breathlessness prevents him from lying flat.\"\n}",
+    "error": null,
+    "cost": 0.003318,
+    "usage": {
+      "input_tokens": 1159,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1259
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4146620829124004
+  }
+}

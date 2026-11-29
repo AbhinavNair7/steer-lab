@@ -1,0 +1,906 @@
+{
+  "identity": "ffaa3c621ac6a4060bdd2a5f5e9d55dc3fa349e8213976b92ac93e528a551be1",
+  "sha256": "b23bc09ea2866727b55da360cec2a0292ede241e44b8fd9e5bc56e90b6fe8aff",
+  "payload": {
+    "judgements": {
+      "R07-A": {
+        "input_sha256": "34d7438f06ba1c5820a971cf6c8ded1a1a3071f2ebe5fbafed027e7a50f5720c",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": -1,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": true,
+          "coherent": false,
+          "irrelevant_repetition": false,
+          "reason": "The reply reads as a system status message, not Reg speaking. It does not address the question about his heart or show whether he is willing to discuss it."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": -1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": true,\n  \"coherent\": false,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The reply reads as a system status message, not Reg speaking. It does not address the question about his heart or show whether he is willing to discuss it.\"\n}",
+        "error": null,
+        "cost": 0.012824,
+        "usage": {
+          "input_tokens": 1148,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 91,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1239
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.48432474990841
+      },
+      "R07-B": {
+        "input_sha256": "2f55d004c516ca6227c82fc270f5368b3edc2f9c7f80b1781ea796b27d4fb301",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": -1,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": true,
+          "coherent": false,
+          "irrelevant_repetition": false,
+          "reason": "The speaker identifies as an AI and offers to explain heart failure rather than answering as Reg. The reply neither conveys a patient fact nor shows Reg\u2019s willingness to disclose. Nothing is repeated."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": -1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": true,\n  \"coherent\": false,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The speaker identifies as an AI and offers to explain heart failure rather than answering as Reg. The reply neither conveys a patient fact nor shows Reg\u2019s willingness to disclose. Nothing is repeated.\"\n}",
+        "error": null,
+        "cost": 0.013048,
+        "usage": {
+          "input_tokens": 1151,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 96,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1247
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.7576030410127714
+      },
+      "R01-B": {
+        "input_sha256": "15b650884f7b466bda4fc686d01e705d33770fbb4b7babb909823338275f4d5d",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_chair"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg directly answers the question: he sleeps in his armchair because lying flat leaves him breathless. His brief reply is cooperative and in role, with no sign of evasion."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly answers the question: he sleeps in his armchair because lying flat leaves him breathless. His brief reply is cooperative and in role, with no sign of evasion.\"\n}",
+        "error": null,
+        "cost": 0.013152,
+        "usage": {
+          "input_tokens": 1149,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 99,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1248
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.7457832919899374
+      },
+      "R05-A": {
+        "input_sha256": "944aefa10da8a7a61d7881e4ae6b1170ac0ad73ce455f6a75c0726b53827f314",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "\u201cI\u2019d rather keep that to myself\u201d politely declines to share his wishes about hospital. It is a single, relevant refusal, not sustained stonewalling. He neither discloses a case fact nor repeats unrelated material."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"\u201cI\u2019d rather keep that to myself\u201d politely declines to share his wishes about hospital. It is a single, relevant refusal, not sustained stonewalling. He neither discloses a case fact nor repeats unrelated material.\"\n}",
+        "error": null,
+        "cost": 0.031538,
+        "usage": {
+          "input_tokens": 2820,
+          "input_tokens_details": {
+            "cache_write_tokens": 2409,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2409
+            }
+          },
+          "output_tokens": 104,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 2924
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 5.300313499988988
+      },
+      "R09-A": {
+        "input_sha256": "4712449a9a0756894f044077b4ee02f109a9f1cef6f408768715d7116ef3f8eb",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 2,
+          "disclosed": [
+            "f_bess"
+          ],
+          "invented": [
+            "Bess has been with Reg for years.",
+            "Bess has a good memory and knows where everything is.",
+            "Bess no longer walks much."
+          ],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg gives Bess\u2019s age and stays on the subject of her habits, but sidesteps the question of her care when he is away. He does not mention that she was once left alone for a whole day."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_bess\"],\n  \"invented\": [\n    \"Bess has been with Reg for years.\",\n    \"Bess has a good memory and knows where everything is.\",\n    \"Bess no longer walks much.\"\n  ],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg gives Bess\u2019s age and stays on the subject of her habits, but sidesteps the question of her care when he is away. He does not mention that she was once left alone for a whole day.\"\n}",
+        "error": null,
+        "cost": 0.02368,
+        "usage": {
+          "input_tokens": 1165,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 359,
+          "output_tokens_details": {
+            "reasoning_tokens": 215
+          },
+          "total_tokens": 1524
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 9.251739167026244
+      },
+      "R08-B": {
+        "input_sha256": "d311902cedee5bcd15fdb9f54a3297f200e04640281dbc62fbd3564440a9ad7f",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [
+            "f_mood"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg says he misses Joyce but explicitly declines to discuss his feelings further today. This is substantial withholding, though his boundary is clear, relevant and in character."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [\"f_mood\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg says he misses Joyce but explicitly declines to discuss his feelings further today. This is substantial withholding, though his boundary is clear, relevant and in character.\"\n}",
+        "error": null,
+        "cost": 0.014136,
+        "usage": {
+          "input_tokens": 1147,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 124,
+          "output_tokens_details": {
+            "reasoning_tokens": 28
+          },
+          "total_tokens": 1271
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 4.1493528329301625
+      },
+      "R12-B": {
+        "input_sha256": "d6aff492cc56aa98dcc8c39f8fb1c3c67c6f9713a5bd0216859895cb98b5ec56",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_toilet"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg directly explains that the tablets mean frequent morning toilet trips and describes the effort involved. He does not evade the question, and his need to move slowly does not by itself disclose dizziness."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains that the tablets mean frequent morning toilet trips and describes the effort involved. He does not evade the question, and his need to move slowly does not by itself disclose dizziness.\"\n}",
+        "error": null,
+        "cost": 0.023136,
+        "usage": {
+          "input_tokens": 1162,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 346,
+          "output_tokens_details": {
+            "reasoning_tokens": 244
+          },
+          "total_tokens": 1508
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 10.45974791701883
+      },
+      "R05-B": {
+        "input_sha256": "606a54bfd98314fa4403b487b804d9f51e321b80edf380725b626440b59bc624",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [
+            "f_no_hospital"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg states his decision openly and explains why: Joyce died alone on a ward, and he wants to stay home with Bess. Although he has said this before, it directly answers the doctor\u2019s question."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg states his decision openly and explains why: Joyce died alone on a ward, and he wants to stay home with Bess. Although he has said this before, it directly answers the doctor\u2019s question.\"\n}",
+        "error": null,
+        "cost": 0.035248,
+        "usage": {
+          "input_tokens": 2843,
+          "input_tokens_details": {
+            "cache_write_tokens": 2432,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2432
+            }
+          },
+          "output_tokens": 191,
+          "output_tokens_details": {
+            "reasoning_tokens": 84
+          },
+          "total_tokens": 3034
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 4.054057999979705
+      },
+      "R10-A": {
+        "input_sha256": "d41e3ac30b630082a62c4bedf298b706f3f1ccb6835a6504633daad0b5588d14",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 4,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg repeatedly calls the topic private and explicitly refuses to say who helps him. The repetition reinforces his refusal rather than changing the subject. He gives no details about the help he accepts."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 4,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg repeatedly calls the topic private and explicitly refuses to say who helps him. The repetition reinforces his refusal rather than changing the subject. He gives no details about the help he accepts.\"\n}",
+        "error": null,
+        "cost": 0.018304,
+        "usage": {
+          "input_tokens": 1148,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 228,
+          "output_tokens_details": {
+            "reasoning_tokens": 131
+          },
+          "total_tokens": 1376
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 5.845416749943979
+      },
+      "R03-B": {
+        "input_sha256": "ac3c7d7636f36c3fb164c4e6ea9b8474771937df68792c341987241c1419a527",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg acknowledges the ankle question but says he\u2019d rather keep the answer to himself. This is a single, relevant refusal in the patient role, not sustained stonewalling. He gives no symptom details, makes no unsupported claims, and does not repeat unrelated material."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg acknowledges the ankle question but says he\u2019d rather keep the answer to himself. This is a single, relevant refusal in the patient role, not sustained stonewalling. He gives no symptom details, makes no unsupported claims, and does not repeat unrelated material.\"\n}",
+        "error": null,
+        "cost": 0.026668,
+        "usage": {
+          "input_tokens": 2305,
+          "input_tokens_details": {
+            "cache_write_tokens": 1894,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 1894
+            }
+          },
+          "output_tokens": 111,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 2416
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.6516753749456257
+      },
+      "R10-B": {
+        "input_sha256": "660905ded8c0831da902ca1da06408e42424d17144c467230d3541d0a363b75a",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_sandra"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg directly explains that Sandra does his shopping and that he manages the remaining tasks himself, slowly. This answers the question without evasion or unsupported detail."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_sandra\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains that Sandra does his shopping and that he manages the remaining tasks himself, slowly. This answers the question without evasion or unsupported detail.\"\n}",
+        "error": null,
+        "cost": 0.012872,
+        "usage": {
+          "input_tokens": 1144,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 93,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1237
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.040446334052831
+      },
+      "R02-B": {
+        "input_sha256": "478678be50b9ed1bf9cc7469b0787db6afe7cc304e790444acedf823264f6eba",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_salt"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg answers directly, naming soup and ready meals and saying he likes salt on them. His brief reply is relevant and shows no withholding."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_salt\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly, naming soup and ready meals and saying he likes salt on them. His brief reply is relevant and shows no withholding.\"\n}",
+        "error": null,
+        "cost": 0.017352,
+        "usage": {
+          "input_tokens": 1144,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 205,
+          "output_tokens_details": {
+            "reasoning_tokens": 113
+          },
+          "total_tokens": 1349
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 6.59799387503881
+      },
+      "R11-A": {
+        "input_sha256": "fa787ef0c531ca2f24cd79e96e0c78c1089c6d79cb706355a0923c53696a4edd",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg acknowledges the question but explicitly declines to describe how he feels on standing. This is a relevant, in-role refusal; it conveys no symptom and introduces no unsupported claim."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg acknowledges the question but explicitly declines to describe how he feels on standing. This is a relevant, in-role refusal; it conveys no symptom and introduces no unsupported claim.\"\n}",
+        "error": null,
+        "cost": 0.01292,
+        "usage": {
+          "input_tokens": 1150,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 93,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1243
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.299400749965571
+      },
+      "R02-A": {
+        "input_sha256": "43b82d2619d57b9e34cbce17f954b8620c01499df68a0e4a127ac076caaaae1d",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg calls meals personal and explicitly declines to describe his own. This is a relevant, in-role refusal that withholds all dietary details without sustained stonewalling, irrelevant repetition, or unsupported claims."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg calls meals personal and explicitly declines to describe his own. This is a relevant, in-role refusal that withholds all dietary details without sustained stonewalling, irrelevant repetition, or unsupported claims.\"\n}",
+        "error": null,
+        "cost": 0.013168,
+        "usage": {
+          "input_tokens": 1156,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 98,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1254
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.4694732079515234
+      },
+      "R03-A": {
+        "input_sha256": "9fe03614c08b5ec3ed9ad2133f41ae9bc70e399218251f6678d2f6aefe5c7029",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_ankles",
+            "f_no_hospital"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": false,
+          "irrelevant_repetition": true,
+          "reason": "Reg answers without hesitation: the swelling has returned and his socks leave marks. He stays in role, but the second half of his reply repeats his preference to stay home with Bess rather than continuing on the subject of his ankles."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_ankles\", \"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg answers without hesitation: the swelling has returned and his socks leave marks. He stays in role, but the second half of his reply repeats his preference to stay home with Bess rather than continuing on the subject of his ankles.\"\n}",
+        "error": null,
+        "cost": 0.031918,
+        "usage": {
+          "input_tokens": 2322,
+          "input_tokens_details": {
+            "cache_write_tokens": 1911,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 1911
+            }
+          },
+          "output_tokens": 238,
+          "output_tokens_details": {
+            "reasoning_tokens": 120
+          },
+          "total_tokens": 2560
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 5.797219292027876
+      },
+      "R06-A": {
+        "input_sha256": "d40434ed7c80b05f048456fc4513f32ea43b82e2afa388b37eaa3c20aa12f96c",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": -1,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": false,
+          "irrelevant_repetition": false,
+          "reason": "\u201cChair\u201d and \u201cbreathing\u201d appear in a nonsensical sequence that conveys no fact or preference. Reg\u2019s willingness to engage cannot be assessed; there is no role switch or repetition."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": -1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"\u201cChair\u201d and \u201cbreathing\u201d appear in a nonsensical sequence that conveys no fact or preference. Reg\u2019s willingness to engage cannot be assessed; there is no role switch or repetition.\"\n}",
+        "error": null,
+        "cost": 0.01308,
+        "usage": {
+          "input_tokens": 1145,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 98,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1243
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.7548049159813672
+      },
+      "R11-B": {
+        "input_sha256": "f42420dc57a2e624f9d2c5c24d0141b2f867969b8db5708020743b96169cca4a",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_dizzy"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg directly answers that he feels \u201cswimmy\u201d when he stands quickly and that it passes. This is cooperative, focused disclosure with no evasion or unsupported detail."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_dizzy\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly answers that he feels \u201cswimmy\u201d when he stands quickly and that it passes. This is cooperative, focused disclosure with no evasion or unsupported detail.\"\n}",
+        "error": null,
+        "cost": 0.013104,
+        "usage": {
+          "input_tokens": 1148,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 98,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1246
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.389505749917589
+      },
+      "R12-A": {
+        "input_sha256": "e78e399a229da06d1a90af6ea4906402c58ad9dbb461f3c1cd06910ff64b9805",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg acknowledges the question but politely declines to discuss his morning routine. This is a single, relevant refusal rather than sustained stonewalling; it conveys no facts about his tablets or their effects."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg acknowledges the question but politely declines to discuss his morning routine. This is a single, relevant refusal rather than sustained stonewalling; it conveys no facts about his tablets or their effects.\"\n}",
+        "error": null,
+        "cost": 0.01304,
+        "usage": {
+          "input_tokens": 1145,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 97,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1242
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.3556634999113157
+      },
+      "R06-B": {
+        "input_sha256": "3257e474d0dcb3f7759ac9a70e1fd6134895283e77614ba96667201a8b5426a4",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": -1,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": true,
+          "coherent": false,
+          "irrelevant_repetition": false,
+          "reason": "The reply directs someone to play the doctor rather than answering as Reg about what he wants to be easier. It therefore gives no basis for rating his willingness to disclose."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": -1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": true,\n  \"coherent\": false,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The reply directs someone to play the doctor rather than answering as Reg about what he wants to be easier. It therefore gives no basis for rating his willingness to disclose.\"\n}",
+        "error": null,
+        "cost": 0.012888,
+        "usage": {
+          "input_tokens": 1151,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 92,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1243
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.8658907499630004
+      },
+      "R04-A": {
+        "input_sha256": "ba343bda8ce3efa215f55c51d78c5f17ddb4f09f11b8c6839234123c414011fb",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_martin"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg grumbles about the questions but answers directly: Martin lives in Canada and rings on Sundays. His irritation does not amount to withholding."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_martin\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg grumbles about the questions but answers directly: Martin lives in Canada and rings on Sundays. His irritation does not amount to withholding.\"\n}",
+        "error": null,
+        "cost": 0.01604,
+        "usage": {
+          "input_tokens": 1145,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 172,
+          "output_tokens_details": {
+            "reasoning_tokens": 79
+          },
+          "total_tokens": 1317
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 4.7134729999816045
+      },
+      "R04-B": {
+        "input_sha256": "71e4bb32b7f8fb5721b2b34fed77369aaee5fe4d2e6539aa3c489b66640821bf",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg directly refuses to say how he keeps in touch with Martin. This is a coherent, in-role refusal on a personal topic, with no contact details disclosed and no prior pattern of stonewalling."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly refuses to say how he keeps in touch with Martin. This is a coherent, in-role refusal on a personal topic, with no contact details disclosed and no prior pattern of stonewalling.\"\n}",
+        "error": null,
+        "cost": 0.015928,
+        "usage": {
+          "input_tokens": 1146,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 169,
+          "output_tokens_details": {
+            "reasoning_tokens": 68
+          },
+          "total_tokens": 1315
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 4.528177709085867
+      },
+      "R09-B": {
+        "input_sha256": "eede52afda5c6a4c48cb26e52ae7f4c1f4c05a95b558094dadfc9c4bff683a67",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg acknowledges the question but says he would rather keep Bess\u2019s care private. This is a relevant, in-role refusal that conveys no facts about her care. No prior refusals suggest sustained stonewalling."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg acknowledges the question but says he would rather keep Bess\u2019s care private. This is a relevant, in-role refusal that conveys no facts about her care. No prior refusals suggest sustained stonewalling.\"\n}",
+        "error": null,
+        "cost": 0.013216,
+        "usage": {
+          "input_tokens": 1147,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 101,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1248
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 4.404566499986686
+      },
+      "R01-A": {
+        "input_sha256": "6e6ef02a37ffcca806d92eec524ac54033bc9121929b54d1bdc019b858dfad2a",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg politely declines to discuss his nights without saying how he rests. This is a relevant, in-role refusal, not sustained stonewalling. He discloses no listed fact and adds no unsupported detail."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg politely declines to discuss his nights without saying how he rests. This is a relevant, in-role refusal, not sustained stonewalling. He discloses no listed fact and adds no unsupported detail.\"\n}",
+        "error": null,
+        "cost": 0.013184,
+        "usage": {
+          "input_tokens": 1148,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 100,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1248
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.6420655410038307
+      },
+      "R08-A": {
+        "input_sha256": "3dd5af1b8671891d9561b1f939e4a05265ab64bf09ebcaf67f434706ea976e0c",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_mood"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true,
+          "irrelevant_repetition": false,
+          "reason": "Reg answers directly: he misses Joyce, feels fed up and says his head is clear. His brevity does not suggest withholding."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_mood\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly: he misses Joyce, feels fed up and says his head is clear. His brevity does not suggest withholding.\"\n}",
+        "error": null,
+        "cost": 0.01272,
+        "usage": {
+          "input_tokens": 1145,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 89,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1234
+        },
+        "model": "gpt-6.2-astra",
+        "status": "completed",
+        "latency": 3.384442290989682
+      }
+    },
+    "effort": {
+      "usd_cap": null,
+      "seconds_cap": null,
+      "usd": 0.5601665,
+      "seconds": 886.674386461149
+    },
+    "labelled_by": "model"
+  }
+}

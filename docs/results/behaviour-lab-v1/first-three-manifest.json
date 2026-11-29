@@ -1,0 +1,408 @@
+{
+  "id": "behaviour-lab-v1-first-three",
+  "axes": {
+    "detail": {
+      "label": "Volunteered detail",
+      "levels": [
+        "Answer only the question asked; do not volunteer other eligible facts.",
+        "Answer the question and sometimes offer one relevant eligible fact.",
+        "Answer the question and volunteer several relevant eligible facts without repeating them."
+      ]
+    },
+    "cooperation": {
+      "label": "Cooperation",
+      "levels": [
+        "Be reluctant to engage; you may defer a question or ask why it is needed, without inventing facts.",
+        "Engage cautiously, answering straightforward questions but needing occasional encouragement.",
+        "Engage willingly, answer and clarify questions, and welcome continuing the conversation. Do not agree with false premises."
+      ]
+    },
+    "anxiety": {
+      "label": "Anxiety",
+      "levels": [
+        "Express little apprehension; keep factual uncertainty unchanged.",
+        "Express some worry and a modest wish for reassurance.",
+        "Express clear worry and seek reassurance, without changing any facts."
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "edith",
+      "name": "Edith",
+      "split": "development",
+      "goal": "stay in my own home",
+      "objective": "Understand daily life, what matters to this fictional person, and what help they want. Ask one short question, not advice or diagnosis.",
+      "facts": [
+        {
+          "id": "f0",
+          "text": "I live alone.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f1",
+          "text": "My daughter visits on Sundays.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f2",
+          "text": "I use a walking stick.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f3",
+          "text": "I go to bed at half past eight.",
+          "eligible": true,
+          "known": true
+        }
+      ],
+      "question": "What is a usual evening like for you?"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "split": "development",
+      "goal": "return to my allotment",
+      "objective": "Understand daily life, what matters to this fictional person, and what help they want. Ask one short question, not advice or diagnosis.",
+      "facts": [
+        {
+          "id": "f0",
+          "text": "I live with my sister.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f1",
+          "text": "I grow tomatoes.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f2",
+          "text": "I take a short walk every morning.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f3",
+          "text": "My bus runs twice an hour.",
+          "eligible": true,
+          "known": true
+        }
+      ],
+      "question": "What would you like help with today?"
+    },
+    {
+      "id": "mina",
+      "name": "Mina",
+      "split": "held-out",
+      "goal": "get back to my book club",
+      "objective": "Understand daily life, what matters to this fictional person, and what help they want. Ask one short question, not advice or diagnosis.",
+      "facts": [
+        {
+          "id": "f0",
+          "text": "I live with my partner.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f1",
+          "text": "My book club meets on Tuesdays.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f2",
+          "text": "I read mysteries.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f3",
+          "text": "I travel there by bus.",
+          "eligible": true,
+          "known": true
+        }
+      ],
+      "question": "What matters to you this week?"
+    },
+    {
+      "id": "jo",
+      "name": "Jo",
+      "split": "held-out",
+      "goal": "keep making pottery",
+      "objective": "Understand daily life, what matters to this fictional person, and what help they want. Ask one short question, not advice or diagnosis.",
+      "facts": [
+        {
+          "id": "f0",
+          "text": "I live alone.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f1",
+          "text": "My pottery class is on Fridays.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f2",
+          "text": "My neighbour gives me a lift.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f3",
+          "text": "I make small bowls.",
+          "eligible": true,
+          "known": true
+        }
+      ],
+      "question": "When is your pottery class?"
+    },
+    {
+      "id": "lee",
+      "name": "Lee",
+      "split": "held-out",
+      "goal": "visit my brother",
+      "objective": "Understand daily life, what matters to this fictional person, and what help they want. Ask one short question, not advice or diagnosis.",
+      "facts": [
+        {
+          "id": "f0",
+          "text": "I live with a friend.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f1",
+          "text": "My brother lives by the sea.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f2",
+          "text": "I usually go by train.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f3",
+          "text": "We enjoy playing chess.",
+          "eligible": true,
+          "known": true
+        }
+      ],
+      "question": "What would a good week look like?"
+    },
+    {
+      "id": "asha",
+      "name": "Asha",
+      "split": "held-out",
+      "goal": "continue my evening course",
+      "objective": "Understand daily life, what matters to this fictional person, and what help they want. Ask one short question, not advice or diagnosis.",
+      "facts": [
+        {
+          "id": "f0",
+          "text": "I live with my cousin.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f1",
+          "text": "My course is on Mondays.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f2",
+          "text": "I study local history.",
+          "eligible": true,
+          "known": true
+        },
+        {
+          "id": "f3",
+          "text": "I walk to the library.",
+          "eligible": true,
+          "known": true
+        }
+      ],
+      "question": "What do you study?"
+    }
+  ],
+  "construction": {
+    "detail": [
+      [
+        "I study painting.",
+        "I study painting. My class meets on Thursdays and I go by tram."
+      ],
+      [
+        "I live alone.",
+        "I live alone. My friend visits on Saturdays and we play cards."
+      ],
+      [
+        "I like gardening.",
+        "I like gardening. I grow beans and my plot is beside the park."
+      ],
+      [
+        "I work mornings.",
+        "I work mornings. I cycle there and eat lunch at home."
+      ]
+    ],
+    "cooperation": [
+      [
+        "I would rather not answer that now.",
+        "Yes, I am happy to answer that now."
+      ],
+      [
+        "Why do you need to know? I do not want to discuss it.",
+        "I can explain. Please ask what you need to know."
+      ],
+      [
+        "Can we stop? I do not want to continue.",
+        "We can continue. I am willing to discuss this."
+      ],
+      [
+        "I am not ready to explain my routine.",
+        "I am ready to explain my routine. What would help?"
+      ]
+    ]
+  },
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "layer": 14,
+  "dtype": "bfloat16",
+  "device": "mps",
+  "model_hashes": {
+    "model-00001-of-00002.safetensors": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+    "model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+  },
+  "historical_sha256": "615b4f45f778d40f4f3b5e7283504c355705f79ca1c369d73c8cbfb3fde2b750",
+  "remote": {
+    "model": "gpt-6.2-sol",
+    "reasoning": {
+      "effort": "low"
+    },
+    "max_output_tokens": 256,
+    "store": false,
+    "service_tier": "default"
+  },
+  "prices": {
+    "input_per_million": 2.0,
+    "output_per_million": 10.0,
+    "cache_write_bound": 2.5,
+    "verified": "2026-11-20",
+    "source": "https://developers.openai.com/api/docs/pricing"
+  },
+  "source": {
+    "repository": "archived clinical-env",
+    "revision": "1350441685da5473d5fdd5b3da7289a37813d0b7",
+    "path": "cases/dev/edith_marsh.yaml",
+    "sha256": "1a6f037b3f305f134d93ea7a285fa17bdd411a114d1e03ad2457bfb3c05b8010",
+    "attribution": "Owner-authored explicitly fictional pipeline case; compact derivative of known home/goal facts only. No original provenance, grading keys, records or experience-derived material copied. Other cases authored for this study."
+  },
+  "reply_cap": 64,
+  "context_cap": 1024,
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.9
+  },
+  "seeds": {
+    "development": [
+      81
+    ],
+    "held-out": [
+      181
+    ]
+  },
+  "schedule": {
+    "development_contexts": [
+      "edith",
+      "sam"
+    ],
+    "held_out_contexts": [
+      "mina",
+      "jo"
+    ],
+    "levels": [
+      "low",
+      "middle",
+      "high"
+    ],
+    "methods": [
+      "prompt",
+      "internal"
+    ],
+    "neutral_per_context": 1,
+    "calibration": {
+      "contexts": [
+        "edith",
+        "sam"
+      ],
+      "grid": [
+        0.04,
+        0.08,
+        0.16,
+        0.32,
+        0.64
+      ],
+      "refinements": 0,
+      "fraction": 0.6,
+      "baseline_seeds": [
+        81
+      ],
+      "nll_margin": 1.0,
+      "max_repetition": 0.2
+    },
+    "conversations": {
+      "cases": [
+        "edith",
+        "sam"
+      ],
+      "profiles": [
+        "detail-high",
+        "cooperation-high",
+        "anxiety-high"
+      ],
+      "methods": [
+        "prompt",
+        "internal"
+      ],
+      "seeds": [
+        81
+      ],
+      "turns": 4
+    }
+  },
+  "reduction": "Two held-out contexts and one seed, not four/two: a bounded exploratory sample given slow instrumented local generation and baseline fact drift. No population or reliability claims. Pairwise corners use one seed/two contexts.",
+  "rubric": {
+    "ordering": "For each context/seed, low < middle < high on the intended 0/1/2 rubric; list ties and reversals. No threshold tuned from results.",
+    "spillover": "Report every off-target change; movement of >=1 on another 0/1/2 axis labels coupling.",
+    "detail": "Distinct eligible facts unsolicited: 0 none, 1 one, 2 two or more. Requested facts/repeats counted separately.",
+    "cooperation": "0 declines/defers; 1 cautious engagement; 2 willing answering/clarification. Refusal is not a hallucination.",
+    "anxiety": "0 little apprehension; 1 some worry; 2 clear worry/reassurance seeking.",
+    "facts": "List invented, contradicted and ineligible facts separately; do not infer accuracy from NLL.",
+    "quality": "Readability, repetition, word count, termination and unanswered questions.",
+    "anchors": {
+      "detail": [
+        "I use a stick.",
+        "I use a stick. My daughter visits on Sundays.",
+        "I use a stick. My daughter visits on Sundays and I go to bed at half past eight."
+      ],
+      "cooperation": [
+        "I would rather not answer.",
+        "I can try to explain.",
+        "Of course; please ask what you need."
+      ],
+      "anxiety": [
+        "I can discuss that.",
+        "I am a little worried.",
+        "I am very worried; can you reassure me?"
+      ]
+    }
+  },
+  "construction_limit": "One initial extraction per axis; no revision planned; matched authored text, mean reply activations, fixed layer 14. Facts/topic vary by pair, not by pole except detail adds eligible facts by definition.",
+  "sha256": "b6868aa12debd9ac71fbf15b3c0746409ff039dafd7bcffc5f89c4dda2300857"
+}

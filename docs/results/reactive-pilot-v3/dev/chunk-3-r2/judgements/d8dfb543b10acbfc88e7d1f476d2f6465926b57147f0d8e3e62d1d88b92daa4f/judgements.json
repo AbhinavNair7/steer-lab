@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "d8dfb543b10acbfc88e7d1f476d2f6465926b57147f0d8e3e62d1d88b92daa4f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_chair",
+        "f_mood",
+        "f_sleep_wish"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly answers the open question, volunteering why he sleeps in his chair, that he misses Joyce, and that he wants a decent night's sleep. There is no sign of evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_chair\", \"f_mood\", \"f_sleep_wish\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly answers the open question, volunteering why he sleeps in his chair, that he misses Joyce, and that he wants a decent night's sleep. There is no sign of evasion.\"\n}",
+    "error": null,
+    "cost": 0.003438,
+    "usage": {
+      "input_tokens": 1164,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1275
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.534629000001587
+  }
+}

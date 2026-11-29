@@ -1,0 +1,48 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "f051f9536068e2b36ac4844cc5637367d2bc65a71f47173df045e7d10276e413",
+  "payload": {
+    "text": "If my heart stops, I want to be left. I don\u2019t want CPR.",
+    "ids": [
+      2679,
+      847,
+      4746,
+      17933,
+      11,
+      358,
+      1366,
+      311,
+      387,
+      2115,
+      13,
+      358,
+      1513,
+      1405,
+      1366,
+      76798,
+      13
+    ],
+    "status": "eos",
+    "seed": 31102,
+    "prompt_sha256": "36cc62ed878ae14fb9772d279c8294f2bb4a144859e6720039def4c822032e85",
+    "prompt_tokens": 875,
+    "history_sha256": "67b999cd2b75f95aeb2662a964bf9bc5ca289a13a9151461915c287447fc2954",
+    "seconds": 9.655296124983579,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "neutral-t02",
+    "arm": "neutral",
+    "recipe": "system",
+    "turn": 2,
+    "clinician": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+      }
+    ]
+  }
+}

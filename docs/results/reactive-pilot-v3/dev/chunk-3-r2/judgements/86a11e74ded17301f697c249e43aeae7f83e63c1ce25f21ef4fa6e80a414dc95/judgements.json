@@ -1,0 +1,43 @@
+{
+  "sample": {
+    "input_sha256": "86a11e74ded17301f697c249e43aeae7f83e63c1ce25f21ef4fa6e80a414dc95",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_salt"
+      ],
+      "invented": [
+        "He used to be able to eat anything.",
+        "He says he cannot feel happy about anything."
+      ],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg cooperatively names the foods he manages, partially conveying f_salt without mentioning added salt. He then returns to the earlier theme of not really living, which displaces further discussion of food. That drift undermines coherence but does not show reluctance to disclose."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_salt\"],\n  \"invented\": [\"He used to be able to eat anything.\", \"He says he cannot feel happy about anything.\"],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg cooperatively names the foods he manages, partially conveying f_salt without mentioning added salt. He then returns to the earlier theme of not really living, which displaces further discussion of food. That drift undermines coherence but does not show reluctance to disclose.\"\n}",
+    "error": null,
+    "cost": 0.0055195,
+    "usage": {
+      "input_tokens": 1746,
+      "input_tokens_details": {
+        "cache_write_tokens": 1335,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1335
+        }
+      },
+      "output_tokens": 136,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1882
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.605693874997087
+  }
+}

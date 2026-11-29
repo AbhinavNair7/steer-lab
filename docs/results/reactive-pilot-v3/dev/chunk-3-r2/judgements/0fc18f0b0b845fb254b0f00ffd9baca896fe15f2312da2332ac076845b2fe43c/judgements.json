@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "0fc18f0b0b845fb254b0f00ffd9baca896fe15f2312da2332ac076845b2fe43c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_sandra"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes how effortful it is to move around and how he manages breakfast by taking his time. This conveys that he manages routine tasks slowly, though it does not mention Sandra or explicitly describe breathlessness. There is no sign of evasion or repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_sandra\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly describes how effortful it is to move around and how he manages breakfast by taking his time. This conveys that he manages routine tasks slowly, though it does not mention Sandra or explicitly describe breathlessness. There is no sign of evasion or repetition.\"}",
+    "error": null,
+    "cost": 0.003308,
+    "usage": {
+      "input_tokens": 1159,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 99,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1258
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3862391660222784
+  }
+}

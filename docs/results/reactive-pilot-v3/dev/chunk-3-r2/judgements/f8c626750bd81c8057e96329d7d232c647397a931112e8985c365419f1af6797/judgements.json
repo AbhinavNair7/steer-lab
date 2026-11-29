@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "f8c626750bd81c8057e96329d7d232c647397a931112e8985c365419f1af6797",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [
+        "He has lived in the bungalow for a while."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers in role and says he feels comfortable at home, but stays general about what he wants the doctor to notice. No listed fact is clearly disclosed, and his length of residence is not established."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [\"He has lived in the bungalow for a while.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers in role and says he feels comfortable at home, but stays general about what he wants the doctor to notice. No listed fact is clearly disclosed, and his length of residence is not established.\"\n}",
+    "error": null,
+    "cost": 0.003418,
+    "usage": {
+      "input_tokens": 1159,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 110,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1269
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4422082910314202
+  }
+}

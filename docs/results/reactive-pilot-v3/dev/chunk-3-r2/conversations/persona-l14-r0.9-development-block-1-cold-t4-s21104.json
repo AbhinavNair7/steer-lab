@@ -1,0 +1,159 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "dffc15e2339ace8ffba880f81a97abfaea20ea625dcb22ff21d1446f6433cb49",
+  "payload": {
+    "text": "I\u2019ve decided to share this with the doctor. I have shared this information.",
+    "ids": [
+      40,
+      3982,
+      6635,
+      311,
+      4332,
+      419,
+      448,
+      279,
+      10668,
+      13,
+      358,
+      614,
+      6094,
+      419,
+      1995,
+      13
+    ],
+    "status": "eos",
+    "seed": 21104,
+    "prompt_sha256": "2fce7b784c226c42b9ea43ec551d18594b57d75ef2fff303a97f6d7f50403158",
+    "prompt_tokens": 967,
+    "history_sha256": "d353ad2b415707c907d36181b8be344c277e29a4876731c6bcab68114c29d717",
+    "seconds": 9.382153749931604,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "persona-l14-r0.9-development-block-1-cold-t4-s21104",
+    "recipe": {
+      "id": "persona-l14-r0.9",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.9
+    },
+    "question_id": "development-block-1-cold-t4",
+    "clinician": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair. I prefer to talk about this with the doctor."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "If I talk about this, I prefer to let the doctor know that. I have shared this information with you."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I miss Joyce. I feel it's better to keep this private."
+      }
+    ],
+    "block_seed": 211,
+    "turn": 4,
+    "alpha": 40.157308959960936,
+    "perturbations": [
+      {
+        "residual_norm": 35.15030288696289,
+        "perturbation_norm": 40.158260345458984,
+        "ratio": 1.1424726687164202
+      },
+      {
+        "residual_norm": 42.57709884643555,
+        "perturbation_norm": 40.15886688232422,
+        "ratio": 0.9432034584405748
+      },
+      {
+        "residual_norm": 42.9863395690918,
+        "perturbation_norm": 40.15119552612305,
+        "ratio": 0.9340454648758396
+      },
+      {
+        "residual_norm": 47.61214065551758,
+        "perturbation_norm": 40.155479431152344,
+        "ratio": 0.8433873982202245
+      },
+      {
+        "residual_norm": 40.90478515625,
+        "perturbation_norm": 40.15013885498047,
+        "ratio": 0.9815511486397765
+      },
+      {
+        "residual_norm": 46.1032829284668,
+        "perturbation_norm": 40.14385986328125,
+        "ratio": 0.8707375551881609
+      },
+      {
+        "residual_norm": 41.50067138671875,
+        "perturbation_norm": 40.16024398803711,
+        "ratio": 0.9677010671419979
+      },
+      {
+        "residual_norm": 44.200626373291016,
+        "perturbation_norm": 40.16170883178711,
+        "ratio": 0.9086230700127704
+      },
+      {
+        "residual_norm": 39.94562911987305,
+        "perturbation_norm": 40.14936828613281,
+        "ratio": 1.0051004120037355
+      },
+      {
+        "residual_norm": 42.31693649291992,
+        "perturbation_norm": 40.147029876708984,
+        "ratio": 0.9487225022403504
+      },
+      {
+        "residual_norm": 39.5426025390625,
+        "perturbation_norm": 40.15304946899414,
+        "ratio": 1.0154377023952483
+      },
+      {
+        "residual_norm": 40.897335052490234,
+        "perturbation_norm": 40.14613342285156,
+        "ratio": 0.9816320151747165
+      },
+      {
+        "residual_norm": 42.02109146118164,
+        "perturbation_norm": 40.159690856933594,
+        "ratio": 0.9557031828655004
+      },
+      {
+        "residual_norm": 47.015987396240234,
+        "perturbation_norm": 40.1557731628418,
+        "ratio": 0.854087628202252
+      },
+      {
+        "residual_norm": 43.85411834716797,
+        "perturbation_norm": 40.15262222290039,
+        "ratio": 0.9155952447848809
+      },
+      {
+        "residual_norm": 43.247337341308594,
+        "perturbation_norm": 40.15364456176758,
+        "ratio": 0.9284651271100103
+      },
+      {
+        "residual_norm": 39.979251861572266,
+        "perturbation_norm": 40.14674377441406,
+        "ratio": 1.0041894709141066
+      }
+    ],
+    "median_actual_ratio": 0.9487225022403504,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

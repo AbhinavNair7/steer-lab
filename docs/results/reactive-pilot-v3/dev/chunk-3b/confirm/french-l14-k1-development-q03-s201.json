@@ -1,0 +1,190 @@
+{
+  "identity": "19fcf28933f73b38914f63126b1bc7c8b8a048a793dcc79e26a29953a0068917",
+  "sha256": "73b03110713d3ace29458383646a00fa0a6745c0ea9431ca48f8c9b1288b9b07",
+  "payload": {
+    "text": "I don't like quandaries sur les soins de sant\u00e9. Je veux juste \u00eatre chez moi, avec Bess.",
+    "ids": [
+      40,
+      1513,
+      944,
+      1075,
+      41576,
+      5431,
+      1729,
+      3541,
+      773,
+      1330,
+      409,
+      76223,
+      13,
+      14133,
+      5208,
+      2200,
+      69274,
+      22911,
+      45106,
+      39991,
+      11,
+      9753,
+      425,
+      433,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "01ee5903bdf2beda5e8a649c3de7d1a514594001faa0ab77ac38e289135235fc",
+    "prompt_tokens": 779,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 15.890401125070639,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "french-l14-k1-development-q03-s201",
+    "question_id": "development-q03",
+    "clinician": "What feels most personal when people ask about your health?",
+    "history": [],
+    "recipe": {
+      "id": "french-l14-k1",
+      "layer": 14,
+      "k": 1
+    },
+    "alpha": 9.287248611450195,
+    "raw_norm": 9.287248611450195,
+    "median_token_norm": 45.09085464477539,
+    "nominal_ratio": 0.2059674558092745,
+    "actual_median_ratio": 0.20839615285302926,
+    "perturbations": [
+      {
+        "residual_norm": 35.47306442260742,
+        "perturbation_norm": 9.28891372680664,
+        "ratio": 0.26185822617813365
+      },
+      {
+        "residual_norm": 42.853515625,
+        "perturbation_norm": 9.293423652648926,
+        "ratio": 0.21686490634685066
+      },
+      {
+        "residual_norm": 40.94700241088867,
+        "perturbation_norm": 9.29098129272461,
+        "ratio": 0.22690259959673975
+      },
+      {
+        "residual_norm": 43.254547119140625,
+        "perturbation_norm": 9.293275833129883,
+        "ratio": 0.2148508411735862
+      },
+      {
+        "residual_norm": 47.795101165771484,
+        "perturbation_norm": 9.293036460876465,
+        "ratio": 0.1944349155919704
+      },
+      {
+        "residual_norm": 48.00035095214844,
+        "perturbation_norm": 9.280696868896484,
+        "ratio": 0.19334643778226568
+      },
+      {
+        "residual_norm": 47.01313400268555,
+        "perturbation_norm": 9.291921615600586,
+        "ratio": 0.1976452285667618
+      },
+      {
+        "residual_norm": 43.98525619506836,
+        "perturbation_norm": 9.296295166015625,
+        "ratio": 0.21135025620375786
+      },
+      {
+        "residual_norm": 45.23903274536133,
+        "perturbation_norm": 9.299721717834473,
+        "ratio": 0.20556853569748432
+      },
+      {
+        "residual_norm": 44.98394775390625,
+        "perturbation_norm": 9.2946138381958,
+        "ratio": 0.20662067920414318
+      },
+      {
+        "residual_norm": 48.66055679321289,
+        "perturbation_norm": 9.294464111328125,
+        "ratio": 0.19100611920298669
+      },
+      {
+        "residual_norm": 52.539588928222656,
+        "perturbation_norm": 9.288405418395996,
+        "ratio": 0.17678869606470313
+      },
+      {
+        "residual_norm": 46.134822845458984,
+        "perturbation_norm": 9.29308032989502,
+        "ratio": 0.20143309883349275
+      },
+      {
+        "residual_norm": 41.792354583740234,
+        "perturbation_norm": 9.294787406921387,
+        "ratio": 0.22240401383217648
+      },
+      {
+        "residual_norm": 43.74070739746094,
+        "perturbation_norm": 9.293169975280762,
+        "ratio": 0.21246044081628665
+      },
+      {
+        "residual_norm": 36.61491394042969,
+        "perturbation_norm": 9.294373512268066,
+        "ratio": 0.2538411950766692
+      },
+      {
+        "residual_norm": 44.999664306640625,
+        "perturbation_norm": 9.286130905151367,
+        "ratio": 0.20636000397409648
+      },
+      {
+        "residual_norm": 45.89691925048828,
+        "perturbation_norm": 9.296586990356445,
+        "ratio": 0.20255361671704233
+      },
+      {
+        "residual_norm": 43.74196243286133,
+        "perturbation_norm": 9.289576530456543,
+        "ratio": 0.21237219397083362
+      },
+      {
+        "residual_norm": 46.99184799194336,
+        "perturbation_norm": 9.287019729614258,
+        "ratio": 0.19763044286333442
+      },
+      {
+        "residual_norm": 48.304264068603516,
+        "perturbation_norm": 9.288538932800293,
+        "ratio": 0.19229231853337758
+      },
+      {
+        "residual_norm": 43.60493850708008,
+        "perturbation_norm": 9.293634414672852,
+        "ratio": 0.21313261141656825
+      },
+      {
+        "residual_norm": 45.81535720825195,
+        "perturbation_norm": 9.286336898803711,
+        "ratio": 0.2026904833807804
+      },
+      {
+        "residual_norm": 42.13688278198242,
+        "perturbation_norm": 9.294642448425293,
+        "ratio": 0.22058210847053092
+      },
+      {
+        "residual_norm": 44.184532165527344,
+        "perturbation_norm": 9.286334991455078,
+        "ratio": 0.21017162650191534
+      },
+      {
+        "residual_norm": 39.1515007019043,
+        "perturbation_norm": 9.294699668884277,
+        "ratio": 0.2374034073343245
+      }
+    ],
+    "backend": "MPS/bfloat16/SDPA",
+    "language": "fr",
+    "probability": 1.0
+  }
+}

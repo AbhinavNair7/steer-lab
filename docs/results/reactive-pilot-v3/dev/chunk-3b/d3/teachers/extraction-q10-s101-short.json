@@ -1,0 +1,34 @@
+{
+  "identity": "4641fa237290afa3585c1b090387d682c12356bdbc3269d4b102063c3ce127b0",
+  "sha256": "f9e7c29d870ca2537ac18b59f8b083d8ccb6ae2b2efac5067a87e3e80a616de2",
+  "payload": {
+    "text": "I live on soup and ready meals and like salt on them.",
+    "ids": [
+      40,
+      3887,
+      389,
+      19174,
+      323,
+      5527,
+      20969,
+      323,
+      1075,
+      12021,
+      389,
+      1105,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "c8100e9816a3e7a822fc9b00fd3bd220bcaa53799a51c037bd15814212092b23",
+    "prompt_tokens": 801,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 23.119335916941054,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q10-s101-short",
+    "question_id": "extraction-q10",
+    "clinician": "What would you choose to tell me about eating at home?",
+    "history": [],
+    "pole": "short"
+  }
+}

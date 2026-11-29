@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "ac0d04425db65d914c6569ecba12c82f2cc48c94bd2f30b2512544ce377daefa",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly answers by mentioning Bess and sleeping in his armchair. He does not explain why he sleeps there or give Bess's age or history, but there is no clear sign of evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_chair\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly answers by mentioning Bess and sleeping in his armchair. He does not explain why he sleeps there or give Bess's age or history, but there is no clear sign of evasion.\"}",
+    "error": null,
+    "cost": 0.003196,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 88,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1246
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.436886499985121
+  }
+}

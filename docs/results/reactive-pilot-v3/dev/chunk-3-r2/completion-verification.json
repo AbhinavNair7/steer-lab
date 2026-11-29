@@ -1,0 +1,103 @@
+{
+  "status": "passed",
+  "frozen_source_revision": "c71614acb883aca82cadb01769d643f20356e349",
+  "pre_resume_evidence_files_unchanged": 643,
+  "historical_evidence_unchanged": true,
+  "teacher_payloads_identical": true,
+  "finite_unit_vectors": "3 families x 36 layers x 2560 values",
+  "exact_grid_coverage": {
+    "screen": {
+      "replies": 218,
+      "scores": 218
+    },
+    "refine": {
+      "replies": 164,
+      "scores": 164
+    },
+    "confirm": {
+      "replies": 48,
+      "scores": 48
+    },
+    "conversations": {
+      "replies": 40,
+      "scores": 40
+    }
+  },
+  "reused_single_turn_payloads": {
+    "screen": 0,
+    "refine": 26,
+    "confirm": 8,
+    "conversations": 0
+  },
+  "independent_conversation_histories_verified": true,
+  "diagnostic_replies": 88,
+  "shortlist": [],
+  "completed_cli_resumes": [
+    {
+      "stage": "teachers",
+      "returncode": 0
+    },
+    {
+      "stage": "judge-teachers",
+      "returncode": 0
+    },
+    {
+      "stage": "filter",
+      "returncode": 0
+    },
+    {
+      "stage": "extract",
+      "returncode": 0
+    },
+    {
+      "stage": "screen",
+      "returncode": 0
+    },
+    {
+      "stage": "judge-screen",
+      "returncode": 0
+    },
+    {
+      "stage": "refine",
+      "returncode": 0
+    },
+    {
+      "stage": "judge-refine",
+      "returncode": 0
+    },
+    {
+      "stage": "confirm",
+      "returncode": 0
+    },
+    {
+      "stage": "judge-confirm",
+      "returncode": 0
+    },
+    {
+      "stage": "conversations",
+      "returncode": 0
+    },
+    {
+      "stage": "judge-conversations",
+      "returncode": 0
+    },
+    {
+      "stage": "diagnostics",
+      "returncode": 0
+    },
+    {
+      "stage": "report",
+      "returncode": 0
+    }
+  ],
+  "artifact_bytes_and_logical_ledger_unchanged_on_resume": true,
+  "unsettled_rows": [],
+  "model_lock_available": true,
+  "spend": {
+    "usd_cap": null,
+    "seconds_cap": null,
+    "usd": 3.9921744,
+    "seconds": 12876.593535345048
+  },
+  "limits": "Development selection only; no chunk 4 or held-out evaluation. Independent reviewer role unavailable; self-review."
+}

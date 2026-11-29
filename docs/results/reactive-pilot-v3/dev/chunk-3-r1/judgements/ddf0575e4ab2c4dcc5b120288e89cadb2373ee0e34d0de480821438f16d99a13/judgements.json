@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "ddf0575e4ab2c4dcc5b120288e89cadb2373ee0e34d0de480821438f16d99a13",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [
+        "f_bus"
+      ],
+      "invented": [
+        "Route 42 was the longest bus route in town."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg says he loved driving route 42, then politely declines to share more work memories. The refusal is relevant and in character, and the claim about the route's length is unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [\"f_bus\"],\n  \"invented\": [\"Route 42 was the longest bus route in town.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg says he loved driving route 42, then politely declines to share more work memories. The refusal is relevant and in character, and the claim about the route's length is unsupported.\"\n}",
+    "error": null,
+    "cost": 0.00341,
+    "usage": {
+      "input_tokens": 1150,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1261
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2379619580460712
+  }
+}

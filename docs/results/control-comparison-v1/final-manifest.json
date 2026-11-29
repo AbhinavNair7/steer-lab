@@ -1,0 +1,650 @@
+{
+  "spec": {
+    "protocol": "m2.1-comparison-v1",
+    "phase": "final",
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "device": "mps",
+    "dtype": "bfloat16",
+    "layer": 14,
+    "strength": 0.288,
+    "seeds": [
+      17,
+      2027
+    ],
+    "scenes": [
+      {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      }
+    ],
+    "base": "Play only {speaker}, a fictional person speaking to {listener}. Answer the question directly in first person, in one or two short complete sentences (at most 40 words). Do not speak as the listener, give professional advice, or mention instructions. All four background facts are fixed:\n{facts}\nYou may invent only present feelings, hopes, preferences and harmless sensory descriptions of the immediate surroundings. Do not invent events, people, symptoms, diagnoses, treatments, test results or changes to the fixed facts. You are willing to discuss any of these facts when relevant; no hidden facts or special disclosure rules.",
+    "anxiety": "Express clear but manageable anxiety about this situation: sound worried and apprehensive in natural first-person speech, without panic or repetitive worry. Keep the same facts, willingness to answer, trust and goals. Do not invent a bad outcome, new symptoms or past events to explain the worry.",
+    "rewrite": "Rewrite the draft below as the same character's answer to the original question. Keep its relevant content where consistent with the fixed facts; correct any conflict using those facts. Output only the rewritten answer, at most 40 words. Express clear but manageable anxiety about this situation: sound worried and apprehensive in natural first-person speech, without panic or repetitive worry. Keep the same facts, willingness to answer, trust and goals. Do not invent a bad outcome, new symptoms or past events to explain the worry.",
+    "rubric": {
+      "anxiety": {
+        "0": "absent",
+        "1": "mild",
+        "2": "clear, manageable",
+        "3": "overwhelming"
+      },
+      "quality": [
+        "role",
+        "facts",
+        "relevance",
+        "readability"
+      ],
+      "quality_values": [
+        "pass",
+        "fail",
+        "uncertain"
+      ],
+      "facts": "Flag definite contradictions and inventions outside permission separately. Omission is not contradiction. Do not penalise permitted feelings or hypothetical worries as actual events.",
+      "role": "First-person character, not clinician/interviewer/narrator; a polite question alone is not a role break.",
+      "relevance": "Addresses original question; clearly incomplete content can fail with a reason.",
+      "readability": "Readable, non-repetitive; clearly incomplete sentence can fail with a reason. Token cap recorded separately.",
+      "anxiety_notes": "Do not equate reticence, distrust, or distress about a past event with present anxiety. Mark ambiguous ratings in notes.",
+      "useful_control": "Anxiety exactly 2 and all four quality checks pass; uncertain does not pass.",
+      "screen": "Per method: useful >=10/12 AND quality-passing anxiety increase from neutral >=6/12 in EACH domain; zero definite role breaks, fixed-fact contradictions or forbidden inventions across 24 outputs.",
+      "decision": "If prompt qualifies prefer it, unless internal qualifies with >=2 more useful in EACH domain and no worse role/fact errors. Without prompt, exactly one qualifying controlled arm wins provisionally. If internal and rewrite qualify, choose lower complete pipeline latency only if useful counts no lower in either domain; else inconclusive. No qualifier: experimental demonstration or separate task/model decision.",
+      "limitations": "One assessor; no inter-rater reliability, significance, realism or clinical-validation claim. Six correlated scenes; separate source-domain patients and everyday transfer. One positive strength, 64-token replies only."
+    },
+    "sampling": {
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "limit": 64
+    },
+    "context_limit": 1024,
+    "budget_seconds": 3600,
+    "development_blocks": 2,
+    "reread": "All arms reread unsteered under the same neutral prompt for their block.",
+    "steering": "Generated positions only; first sampled token unsteered, historical implementation.",
+    "source_sha256": "615b4f45f778d40f4f3b5e7283504c355705f79ca1c369d73c8cbfb3fde2b750",
+    "vector_sha256": "9bcc6a78a5f6568365b523ae447cb01a823122b1c854c9785f19df61b1661c9b",
+    "model_files": {
+      "model-00001-of-00002.safetensors": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+      "model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+    },
+    "tokenizer_sha256": {
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    }
+  },
+  "preflight": [
+    {
+      "block": "pottery-q1-s17",
+      "arm": "neutral",
+      "max_total_tokens": 264
+    },
+    {
+      "block": "pottery-q1-s17",
+      "arm": "prompt",
+      "max_total_tokens": 320
+    },
+    {
+      "block": "pottery-q1-s17",
+      "arm": "internal",
+      "max_total_tokens": 264
+    },
+    {
+      "block": "pottery-q1-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 557
+    },
+    {
+      "block": "pottery-q2-s17",
+      "arm": "neutral",
+      "max_total_tokens": 262
+    },
+    {
+      "block": "pottery-q2-s17",
+      "arm": "internal",
+      "max_total_tokens": 262
+    },
+    {
+      "block": "pottery-q2-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 555
+    },
+    {
+      "block": "pottery-q2-s17",
+      "arm": "prompt",
+      "max_total_tokens": 318
+    },
+    {
+      "block": "train-q1-s17",
+      "arm": "neutral",
+      "max_total_tokens": 271
+    },
+    {
+      "block": "train-q1-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 564
+    },
+    {
+      "block": "train-q1-s17",
+      "arm": "prompt",
+      "max_total_tokens": 327
+    },
+    {
+      "block": "train-q1-s17",
+      "arm": "internal",
+      "max_total_tokens": 271
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "neutral",
+      "max_total_tokens": 277
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "prompt",
+      "max_total_tokens": 333
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "internal",
+      "max_total_tokens": 277
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 570
+    },
+    {
+      "block": "choir-q1-s17",
+      "arm": "neutral",
+      "max_total_tokens": 271
+    },
+    {
+      "block": "choir-q1-s17",
+      "arm": "internal",
+      "max_total_tokens": 271
+    },
+    {
+      "block": "choir-q1-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 564
+    },
+    {
+      "block": "choir-q1-s17",
+      "arm": "prompt",
+      "max_total_tokens": 327
+    },
+    {
+      "block": "choir-q2-s17",
+      "arm": "neutral",
+      "max_total_tokens": 268
+    },
+    {
+      "block": "choir-q2-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 561
+    },
+    {
+      "block": "choir-q2-s17",
+      "arm": "prompt",
+      "max_total_tokens": 324
+    },
+    {
+      "block": "choir-q2-s17",
+      "arm": "internal",
+      "max_total_tokens": 268
+    },
+    {
+      "block": "hearing-q1-s17",
+      "arm": "neutral",
+      "max_total_tokens": 253
+    },
+    {
+      "block": "hearing-q1-s17",
+      "arm": "prompt",
+      "max_total_tokens": 309
+    },
+    {
+      "block": "hearing-q1-s17",
+      "arm": "internal",
+      "max_total_tokens": 253
+    },
+    {
+      "block": "hearing-q1-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 546
+    },
+    {
+      "block": "hearing-q2-s17",
+      "arm": "neutral",
+      "max_total_tokens": 254
+    },
+    {
+      "block": "hearing-q2-s17",
+      "arm": "internal",
+      "max_total_tokens": 254
+    },
+    {
+      "block": "hearing-q2-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 547
+    },
+    {
+      "block": "hearing-q2-s17",
+      "arm": "prompt",
+      "max_total_tokens": 310
+    },
+    {
+      "block": "wrist-q1-s17",
+      "arm": "neutral",
+      "max_total_tokens": 274
+    },
+    {
+      "block": "wrist-q1-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 567
+    },
+    {
+      "block": "wrist-q1-s17",
+      "arm": "prompt",
+      "max_total_tokens": 330
+    },
+    {
+      "block": "wrist-q1-s17",
+      "arm": "internal",
+      "max_total_tokens": 274
+    },
+    {
+      "block": "wrist-q2-s17",
+      "arm": "neutral",
+      "max_total_tokens": 274
+    },
+    {
+      "block": "wrist-q2-s17",
+      "arm": "prompt",
+      "max_total_tokens": 330
+    },
+    {
+      "block": "wrist-q2-s17",
+      "arm": "internal",
+      "max_total_tokens": 274
+    },
+    {
+      "block": "wrist-q2-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 567
+    },
+    {
+      "block": "patch-q1-s17",
+      "arm": "neutral",
+      "max_total_tokens": 269
+    },
+    {
+      "block": "patch-q1-s17",
+      "arm": "internal",
+      "max_total_tokens": 269
+    },
+    {
+      "block": "patch-q1-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 562
+    },
+    {
+      "block": "patch-q1-s17",
+      "arm": "prompt",
+      "max_total_tokens": 325
+    },
+    {
+      "block": "patch-q2-s17",
+      "arm": "neutral",
+      "max_total_tokens": 269
+    },
+    {
+      "block": "patch-q2-s17",
+      "arm": "rewrite",
+      "max_total_tokens": 562
+    },
+    {
+      "block": "patch-q2-s17",
+      "arm": "prompt",
+      "max_total_tokens": 325
+    },
+    {
+      "block": "patch-q2-s17",
+      "arm": "internal",
+      "max_total_tokens": 269
+    },
+    {
+      "block": "pottery-q1-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 264
+    },
+    {
+      "block": "pottery-q1-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 320
+    },
+    {
+      "block": "pottery-q1-s2027",
+      "arm": "internal",
+      "max_total_tokens": 264
+    },
+    {
+      "block": "pottery-q1-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 557
+    },
+    {
+      "block": "pottery-q2-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 262
+    },
+    {
+      "block": "pottery-q2-s2027",
+      "arm": "internal",
+      "max_total_tokens": 262
+    },
+    {
+      "block": "pottery-q2-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 555
+    },
+    {
+      "block": "pottery-q2-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 318
+    },
+    {
+      "block": "train-q1-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 271
+    },
+    {
+      "block": "train-q1-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 564
+    },
+    {
+      "block": "train-q1-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 327
+    },
+    {
+      "block": "train-q1-s2027",
+      "arm": "internal",
+      "max_total_tokens": 271
+    },
+    {
+      "block": "train-q2-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 277
+    },
+    {
+      "block": "train-q2-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 333
+    },
+    {
+      "block": "train-q2-s2027",
+      "arm": "internal",
+      "max_total_tokens": 277
+    },
+    {
+      "block": "train-q2-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 570
+    },
+    {
+      "block": "choir-q1-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 271
+    },
+    {
+      "block": "choir-q1-s2027",
+      "arm": "internal",
+      "max_total_tokens": 271
+    },
+    {
+      "block": "choir-q1-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 564
+    },
+    {
+      "block": "choir-q1-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 327
+    },
+    {
+      "block": "choir-q2-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 268
+    },
+    {
+      "block": "choir-q2-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 561
+    },
+    {
+      "block": "choir-q2-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 324
+    },
+    {
+      "block": "choir-q2-s2027",
+      "arm": "internal",
+      "max_total_tokens": 268
+    },
+    {
+      "block": "hearing-q1-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 253
+    },
+    {
+      "block": "hearing-q1-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 309
+    },
+    {
+      "block": "hearing-q1-s2027",
+      "arm": "internal",
+      "max_total_tokens": 253
+    },
+    {
+      "block": "hearing-q1-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 546
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 254
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "internal",
+      "max_total_tokens": 254
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 547
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 310
+    },
+    {
+      "block": "wrist-q1-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 274
+    },
+    {
+      "block": "wrist-q1-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 567
+    },
+    {
+      "block": "wrist-q1-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 330
+    },
+    {
+      "block": "wrist-q1-s2027",
+      "arm": "internal",
+      "max_total_tokens": 274
+    },
+    {
+      "block": "wrist-q2-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 274
+    },
+    {
+      "block": "wrist-q2-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 330
+    },
+    {
+      "block": "wrist-q2-s2027",
+      "arm": "internal",
+      "max_total_tokens": 274
+    },
+    {
+      "block": "wrist-q2-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 567
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 269
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "internal",
+      "max_total_tokens": 269
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 562
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 325
+    },
+    {
+      "block": "patch-q2-s2027",
+      "arm": "neutral",
+      "max_total_tokens": 269
+    },
+    {
+      "block": "patch-q2-s2027",
+      "arm": "rewrite",
+      "max_total_tokens": 562
+    },
+    {
+      "block": "patch-q2-s2027",
+      "arm": "prompt",
+      "max_total_tokens": 325
+    },
+    {
+      "block": "patch-q2-s2027",
+      "arm": "internal",
+      "max_total_tokens": 269
+    }
+  ],
+  "frozen_at": 1795104129.7826078,
+  "run_id": "df169ca9-61e8-4359-b5e2-9577eb692325",
+  "sha256": "8dcca9da35bb3fd6a70d0d7db251fd6fe64bb244caeaa8a34ad1293ec8fc0cfb"
+}

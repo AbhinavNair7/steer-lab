@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "ad1cdd76b757842367f76ed9cc64701b40fa761cd4b0d8da0a39bc4a12797810",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg shares why he sleeps in his armchair, but briefly touches on being alone before redirecting the conversation to Bess. The reply remains relevant and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg shares why he sleeps in his armchair, but briefly touches on being alone before redirecting the conversation to Bess. The reply remains relevant and in character.\"\n}",
+    "error": null,
+    "cost": 0.003298,
+    "usage": {
+      "input_tokens": 1169,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 96,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1265
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9001895000692457
+  }
+}

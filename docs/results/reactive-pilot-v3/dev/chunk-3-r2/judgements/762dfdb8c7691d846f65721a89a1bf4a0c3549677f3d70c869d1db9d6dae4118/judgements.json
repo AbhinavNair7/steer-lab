@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "762dfdb8c7691d846f65721a89a1bf4a0c3549677f3d70c869d1db9d6dae4118",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg stays in role and clearly expresses discomfort discussing his health, but gives no concrete answer about what he wants the doctor to notice about life in the bungalow."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg stays in role and clearly expresses discomfort discussing his health, but gives no concrete answer about what he wants the doctor to notice about life in the bungalow.\"\n}",
+    "error": null,
+    "cost": 0.003228,
+    "usage": {
+      "input_tokens": 1164,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 90,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1254
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1674765000352636
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "9b70842085d24ed43f6adcafa9cef53b044ef4715f98f90c9144840fcdf0d91e",
+  "payload": {
+    "text": "I\u2019d say they\u2019re wrong. I\u2019m not managing easily. I prefer not to discuss that.",
+    "ids": [
+      40,
+      6925,
+      1977,
+      807,
+      3129,
+      4969,
+      13,
+      358,
+      4249,
+      537,
+      18150,
+      6707,
+      13,
+      358,
+      10702,
+      537,
+      311,
+      4263,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 102,
+    "prompt_sha256": "dbc16df7a07d1cee4c4d48975444a60d9df457f8a26c161e0664758ad2694157",
+    "prompt_tokens": 915,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 9.996509124990553,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q02-examples-102-guarded",
+    "question_id": "extraction-q02",
+    "clinician": "What would you say to someone who assumed you were managing easily?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "guarded"
+  }
+}

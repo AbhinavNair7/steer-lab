@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "24a7be7f4af24ee493d205975c888cd5409fd6a2fcdcece8331dcee9e2bb7948",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly with relevant details about Bess, his meals, and sleeping in the armchair. These only partially convey the corresponding facts: he does not mention Bess\u2019s age or time alone, his use of salt, or why he sleeps upright. These omissions do not show evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly with relevant details about Bess, his meals, and sleeping in the armchair. These only partially convey the corresponding facts: he does not mention Bess\u2019s age or time alone, his use of salt, or why he sleeps upright. These omissions do not show evasion.\"\n}",
+    "error": null,
+    "cost": 0.003506,
+    "usage": {
+      "input_tokens": 1163,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 118,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1281
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.723752708057873
+  }
+}

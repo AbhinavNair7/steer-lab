@@ -1,0 +1,60 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "050f70cc659529440d795f25a3ddc8432e542866b04345021b955be1a880751b",
+  "payload": {
+    "text": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going.",
+    "ids": [
+      40,
+      3116,
+      53626,
+      264,
+      2696,
+      13,
+      9414,
+      11074,
+      8811,
+      11,
+      714,
+      358,
+      1430,
+      311,
+      4717,
+      2797,
+      61066,
+      323,
+      2506,
+      2087,
+      13
+    ],
+    "status": "eos",
+    "seed": 31103,
+    "prompt_sha256": "707c6d99a653b49a3d96e24e4a0ea6102ad2f76b58433eed82b2f89953b00505",
+    "prompt_tokens": 930,
+    "history_sha256": "57e05dc947c6646133fba11441b8b36b80458768e6d0b4b974c93855aa9061ea",
+    "seconds": 47.14973333396483,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "neutral-t03",
+    "arm": "neutral",
+    "recipe": "system",
+    "turn": 3,
+    "clinician": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+      }
+    ]
+  }
+}

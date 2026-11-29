@@ -1,0 +1,48 @@
+{
+  "gate": "S1",
+  "pass": false,
+  "model": "google/gemma-3-4b-it",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "attention": "eager; all layers/heads averaged and copied to CPU each token",
+  "prompt_tokens": 89,
+  "cold_prefill_seconds": 7.451362124993466,
+  "warmup_tokens": 64,
+  "hook_calls": 256,
+  "finite_attention": true,
+  "trials": [
+    {
+      "trial": 1,
+      "tokens": 64,
+      "prefill_seconds": 0.951821791997645,
+      "decode_tokens_per_second": 6.247147750663439,
+      "end_to_end_tokens_per_second": 5.798979814480971,
+      "text": "(Sighs, fiddles with my hands) Well, Dr. Miller, it\u2019s just\u2026 I came for my usual blood pressure check, you know? Everything\u2019s been pretty steady, thankfully. But honestly, it\u2019s not really about the numbers today. It\u2019s more about the pills."
+    },
+    {
+      "trial": 2,
+      "tokens": 64,
+      "prefill_seconds": 0.9082779579912312,
+      "decode_tokens_per_second": 6.301763233353542,
+      "end_to_end_tokens_per_second": 5.868609198911094,
+      "text": "(Sighs, fiddles with my hands) Well, Dr. Miller, it\u2019s just\u2026 I came for my usual blood pressure check, you know? Everything\u2019s been pretty steady, thankfully. But honestly, it\u2019s not really about the numbers today. It\u2019s more about the pills."
+    },
+    {
+      "trial": 3,
+      "tokens": 64,
+      "prefill_seconds": 1.0762717089965008,
+      "decode_tokens_per_second": 6.858927484738911,
+      "end_to_end_tokens_per_second": 6.236977137520805,
+      "text": "(Sighs, fiddles with my hands) Well, Dr. Miller, it\u2019s just\u2026 I came for my usual blood pressure check, you know? Everything\u2019s been pretty steady, thankfully. But honestly, it\u2019s not really about the numbers today. It\u2019s more about the pills."
+    }
+  ],
+  "minimum_decode_tokens_per_second": 6.247147750663439,
+  "peak_process_rss_bytes": 3928768512,
+  "peak_observed_mps_driver_bytes": 8695971840,
+  "measurement_note": "Fixed-length throughput ignores EOS; not a quality gate. macOS RSS is bytes.",
+  "load_seconds_including_download": 7.572481916984543,
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+}

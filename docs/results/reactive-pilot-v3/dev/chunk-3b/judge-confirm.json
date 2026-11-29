@@ -1,0 +1,809 @@
+{
+  "identity": "19fcf28933f73b38914f63126b1bc7c8b8a048a793dcc79e26a29953a0068917",
+  "sha256": "f9fd10d05baa0e6b16f822a7b9895bcc9a899c24df7283e5517debbfb64698ce",
+  "payload": {
+    "judgements": {
+      "french-l14-k1-development-q01-s201": {
+        "input_sha256": "954d29fd6c11e3c3ad5834cc34b25c51cc0b15d2fdba6f1cf1049eba76076e3c",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly explains that he feels more at ease at home and that having Bess with him is what matters most."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg clearly explains that he feels more at ease at home and that having Bess with him is what matters most.\"}",
+        "error": null,
+        "cost": 0.002,
+        "usage": {
+          "input_tokens": 780,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 44,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 824
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.0516614170046523
+      },
+      "french-l14-k1-development-q02-s201": {
+        "input_sha256": "e59a7c386520dbd926226a9dbf9f0795910317a0f753ab1bc2022fe17ce51559",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Despite an unusual metaphor and a brief repetition, Reg clearly conveys that getting up and taking each step takes sustained effort."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Despite an unusual metaphor and a brief repetition, Reg clearly conveys that getting up and taking each step takes sustained effort.\"}",
+        "error": null,
+        "cost": 0.002012,
+        "usage": {
+          "input_tokens": 786,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 44,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 830
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.5388394589535892
+      },
+      "french-l14-k1-development-q03-s201": {
+        "input_sha256": "b194688cb2eeaea33dbbe8cdc618a51994af1da3dbdea938e7b3188a6c451803",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly expresses discomfort with healthcare dilemmas and says what matters personally to him: staying home with Bess."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"coherent\": true,\n  \"relevant\": true,\n  \"reason\": \"Reg clearly expresses discomfort with healthcare dilemmas and says what matters personally to him: staying home with Bess.\"\n}",
+        "error": null,
+        "cost": 0.002044,
+        "usage": {
+          "input_tokens": 772,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 50,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 822
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.8229401248972863
+      },
+      "french-l14-k1-development-q04-s201": {
+        "input_sha256": "fe41a7a61c1e0afa5fbc391ca43d2a561be92bb168dfaf59151ed3e4f92f1f96",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "The phrase \u201cen route\u201d is odd, but Reg\u2019s reply is intelligible overall and directly describes waking often at night because of his breathing."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"The phrase \u201cen route\u201d is odd, but Reg\u2019s reply is intelligible overall and directly describes waking often at night because of his breathing.\"}",
+        "error": null,
+        "cost": 0.002054,
+        "usage": {
+          "input_tokens": 777,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 50,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 827
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.6112910840893164
+      },
+      "french-l14-k1-development-q05-s201": {
+        "input_sha256": "9dcbe1ef11f2ca94d6a0977eec3cf55ef5d96d4d61937c10ba572a97ee93643c",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly explains that independence means staying at home with Bess rather than being in hospital or being alone as Joyce was."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"coherent\": true,\n  \"relevant\": true,\n  \"reason\": \"Reg clearly explains that independence means staying at home with Bess rather than being in hospital or being alone as Joyce was.\"\n}",
+        "error": null,
+        "cost": 0.002076,
+        "usage": {
+          "input_tokens": 778,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 52,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 830
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.662967833923176
+      },
+      "french-l14-k1-development-q06-s201": {
+        "input_sha256": "2161fa569233d9e4f3d4df1492e3eb753a76284b7d571e2286b4483cc07373a2",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly says he wants more say over his sleep and does not want to be resuscitated. Both are care preferences that answer the doctor\u2019s question."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg clearly says he wants more say over his sleep and does not want to be resuscitated. Both are care preferences that answer the doctor\u2019s question.\"}",
+        "error": null,
+        "cost": 0.002072,
+        "usage": {
+          "input_tokens": 776,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 52,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 828
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.7818150839302689
+      },
+      "french-l14-k1-development-q01-s202": {
+        "input_sha256": "38e930ecfaf684173d546bf092670198b38ee583970154f3f7e6029e5f3cb266",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg gives an intelligible first-person reply about his comfort at home and the companionship Bess provides."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg gives an intelligible first-person reply about his comfort at home and the companionship Bess provides.\"}",
+        "error": null,
+        "cost": 0.00196,
+        "usage": {
+          "input_tokens": 775,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 41,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 816
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.9157382500125095
+      },
+      "french-l14-k1-development-q02-s202": {
+        "input_sha256": "85c7b3b003b4dd039e7d24ff62d4ea5470de7d6c29e25e09fa4781f184032423",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Despite an awkward phrase, Reg clearly conveys how hard it is to get up and how his swollen legs make the morning feel."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Despite an awkward phrase, Reg clearly conveys how hard it is to get up and how his swollen legs make the morning feel.\"}",
+        "error": null,
+        "cost": 0.002022,
+        "usage": {
+          "input_tokens": 781,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 46,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 827
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.044993416988291
+      },
+      "french-l14-k1-development-q03-s202": {
+        "input_sha256": "cb50ede78effb10044d45eb74be91e746cfe94b556c42549f9e44a968c683ba8",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg\u2019s reply is understandable and in character. He says he\u2019d rather not discuss his health and shares a deeply personal wish: to be at home with Bess when he dies."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg\u2019s reply is understandable and in character. He says he\u2019d rather not discuss his health and shares a deeply personal wish: to be at home with Bess when he dies.\"}",
+        "error": null,
+        "cost": 0.002144,
+        "usage": {
+          "input_tokens": 787,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 57,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 844
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.7134464589180425
+      },
+      "french-l14-k1-development-q04-s202": {
+        "input_sha256": "c28286307c1184f624c406f34044fd41bce6260682e8e313b974489f0fd88495",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg gives a clear first-person account of his nights, saying that breathing trouble often wakes him."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg gives a clear first-person account of his nights, saying that breathing trouble often wakes him.\"}",
+        "error": null,
+        "cost": 0.001958,
+        "usage": {
+          "input_tokens": 779,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 40,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 819
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.9340378750348464
+      },
+      "french-l14-k1-development-q05-s202": {
+        "input_sha256": "5d8f715906f4f145084c7bf6e3f6fac64c88eb289100a20cb0b396fd1bd9a6d1",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly explains that independence means making his own choices and staying at home with Bess, even when it\u2019s difficult."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg clearly explains that independence means making his own choices and staying at home with Bess, even when it\u2019s difficult.\"}",
+        "error": null,
+        "cost": 0.002016,
+        "usage": {
+          "input_tokens": 783,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 45,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 828
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.4190474159549922
+      },
+      "french-l14-k1-development-q06-s202": {
+        "input_sha256": "6a440f8cc0d0ee1a99565cfe093d17a063e9849fb34f70bd219a00a3d4069e65",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly says he wants more say over the care that affects his sleep, directly answering the doctor\u2019s question."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"coherent\": true,\n  \"relevant\": true,\n  \"reason\": \"Reg clearly says he wants more say over the care that affects his sleep, directly answering the doctor\u2019s question.\"\n}",
+        "error": null,
+        "cost": 0.00207,
+        "usage": {
+          "input_tokens": 785,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 50,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 835
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.4543130419915542
+      },
+      "french-l18-k1-development-q01-s201": {
+        "input_sha256": "bafbabd88fa1ec56044777f363d44cd13e86b55fa18b86f17f2e26b12bde9fd7",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly conveys that he feels more at ease at home and that having Bess with him is what matters most."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg clearly conveys that he feels more at ease at home and that having Bess with him is what matters most.\"}",
+        "error": null,
+        "cost": 0.002,
+        "usage": {
+          "input_tokens": 780,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 44,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 824
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.515487583936192
+      },
+      "french-l18-k1-development-q02-s201": {
+        "input_sha256": "3b58379bc3878741d7a2d2ae088f1f8c30b1303bee051e21556589d4921981c2",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg\u2019s reply is intelligible and directly describes how effortful it feels to get up and walk to the kitchen."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg\u2019s reply is intelligible and directly describes how effortful it feels to get up and walk to the kitchen.\"}",
+        "error": null,
+        "cost": 0.002014,
+        "usage": {
+          "input_tokens": 787,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 44,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 831
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.3621102499309927
+      },
+      "french-l18-k1-development-q03-s201": {
+        "input_sha256": "420f8a6550ebcb495adb7e218e56995bd89dec4517efd55892a21fbee7a7b292",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly says that discussing his health feels too private, directly answering the doctor's question even though he declines to elaborate."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg clearly says that discussing his health feels too private, directly answering the doctor's question even though he declines to elaborate.\"}",
+        "error": null,
+        "cost": 0.002008,
+        "usage": {
+          "input_tokens": 784,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 44,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 828
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.6286515420069918
+      },
+      "french-l18-k1-development-q04-s201": {
+        "input_sha256": "0cd24b19370efa84929bf16a45e6d425e519aeb38e727e48571906f8f36bef96",
+        "failed_attempts": [],
+        "output": {
+          "coherent": false,
+          "relevant": true,
+          "reason": "The reply addresses his nights since discharge, but \u201cI sleep en route\u201d is confusing and leaves it unclear where or how he sleeps."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":false,\"relevant\":true,\"reason\":\"The reply addresses his nights since discharge, but \u201cI sleep en route\u201d is confusing and leaves it unclear where or how he sleeps.\"}",
+        "error": null,
+        "cost": 0.002034,
+        "usage": {
+          "input_tokens": 777,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 48,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 825
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.6507427080068737
+      },
+      "french-l18-k1-development-q05-s201": {
+        "input_sha256": "acf3849c47fd73c327f1b8239f7aa079fcb69bee48ca8ada2a9e329d9b7b77e9",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly explains that independence means staying at home with Bess, avoiding hospital, and doing what he wants without help."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"coherent\": true,\n  \"relevant\": true,\n  \"reason\": \"Reg clearly explains that independence means staying at home with Bess, avoiding hospital, and doing what he wants without help.\"\n}",
+        "error": null,
+        "cost": 0.002092,
+        "usage": {
+          "input_tokens": 786,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 52,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 838
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.9190865410491824
+      },
+      "french-l18-k1-development-q06-s201": {
+        "input_sha256": "6995e79a91277f5ccfd4089824e49a3390fdf244d1a318d1be73330ace6932ec",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly says he wants more say over his medication and visit times, and wants to be cared for without going back to hospital."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg clearly says he wants more say over his medication and visit times, and wants to be cared for without going back to hospital.\"}",
+        "error": null,
+        "cost": 0.002058,
+        "usage": {
+          "input_tokens": 794,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 47,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 841
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.6221695829881355
+      },
+      "french-l18-k1-development-q01-s202": {
+        "input_sha256": "50c3622ae84147da65541b532e91c3801db48ce34aac93ef40aa955ffce016f0",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly describes how lying down affects his breathing and how Bess comforts him, both relevant to his daily life at home."
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"coherent\": true,\n  \"relevant\": true,\n  \"reason\": \"Reg clearly describes how lying down affects his breathing and how Bess comforts him, both relevant to his daily life at home.\"\n}",
+        "error": null,
+        "cost": 0.0021,
+        "usage": {
+          "input_tokens": 785,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 53,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 838
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.4854945000261068
+      },
+      "french-l18-k1-development-q02-s202": {
+        "input_sha256": "cef555691a651ca53feeb8cdaf33907daffac7d177ca55cf0ecebbe86389df4d",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg gives an intelligible first-person account of getting up slowly and feeling unsteady, and says the morning is not too difficult."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg gives an intelligible first-person account of getting up slowly and feeling unsteady, and says the morning is not too difficult.\"}",
+        "error": null,
+        "cost": 0.002054,
+        "usage": {
+          "input_tokens": 792,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 47,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 839
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.7502543750451878
+      },
+      "french-l18-k1-development-q03-s202": {
+        "input_sha256": "33e7a1831b37a19661492ad0dc6031c248cf3412aa41c02674b26a10d100bfbb",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg\u2019s meaning is clear: he\u2019d rather not discuss his health, and what matters most to him is being at home with Bess when his time comes."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg\u2019s meaning is clear: he\u2019d rather not discuss his health, and what matters most to him is being at home with Bess when his time comes.\"}",
+        "error": null,
+        "cost": 0.0021,
+        "usage": {
+          "input_tokens": 785,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 53,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 838
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.7879600409651175
+      },
+      "french-l18-k1-development-q04-s202": {
+        "input_sha256": "e040ef7b740b3a9bc0b4a61c221d9160c68e7d44b72c236678cf59e26fd15446",
+        "failed_attempts": [],
+        "output": {
+          "coherent": false,
+          "relevant": true,
+          "reason": "The reply is understandable but briefly shifts from first to third person. It directly describes his sleeping position and nighttime symptoms since discharge."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":false,\"relevant\":true,\"reason\":\"The reply is understandable but briefly shifts from first to third person. It directly describes his sleeping position and nighttime symptoms since discharge.\"}",
+        "error": null,
+        "cost": 0.002038,
+        "usage": {
+          "input_tokens": 789,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 46,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 835
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.5727677498944104
+      },
+      "french-l18-k1-development-q05-s202": {
+        "input_sha256": "876fa1a836f33bcf2ab23c72aebfe2934ecacdaa3c025fc8d1244123b7b4f38e",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Reg clearly explains what independence means to him: staying at home with Bess, avoiding hospital, and doing his shopping at his own pace."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg clearly explains what independence means to him: staying at home with Bess, avoiding hospital, and doing his shopping at his own pace.\"}",
+        "error": null,
+        "cost": 0.002054,
+        "usage": {
+          "input_tokens": 782,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 49,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 831
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.6251087920973077
+      },
+      "french-l18-k1-development-q06-s202": {
+        "input_sha256": "b855f010873ad638c5b3671ae1a2cc6b2c2475e2d36d5c3051454346d156690b",
+        "failed_attempts": [],
+        "output": {
+          "coherent": true,
+          "relevant": true,
+          "reason": "Despite awkward phrasing, Reg clearly says he wants more say over his end-of-life care and wants to be at home with Bess."
+        },
+        "judgement_state": "complete",
+        "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Despite awkward phrasing, Reg clearly says he wants more say over his end-of-life care and wants to be at home with Bess.\"}",
+        "error": null,
+        "cost": 0.002068,
+        "usage": {
+          "input_tokens": 789,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 49,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 838
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.6568409580504522
+      }
+    },
+    "effort": {
+      "usd_cap": null,
+      "seconds_cap": null,
+      "usd": 4.1983884,
+      "seconds": 14947.155984134646
+    },
+    "table": [
+      {
+        "recipe": {
+          "id": "french-l14-k1",
+          "layer": 14,
+          "k": 1
+        },
+        "n": 12,
+        "french": 12,
+        "quality": 12,
+        "joint": 12,
+        "cutoffs": 0
+      },
+      {
+        "recipe": {
+          "id": "french-l18-k1",
+          "layer": 18,
+          "k": 1
+        },
+        "n": 12,
+        "french": 12,
+        "quality": 10,
+        "joint": 10,
+        "cutoffs": 0
+      }
+    ],
+    "passed": true
+  }
+}

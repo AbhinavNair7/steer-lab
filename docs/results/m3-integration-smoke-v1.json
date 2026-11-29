@@ -1,0 +1,489 @@
+{
+  "purpose": "M3 integration only; not M2.1 or a quality evaluation",
+  "date": "2026-11-19T17:04:51.192Z",
+  "budget_seconds": 300,
+  "sent": [
+    {
+      "type": "start",
+      "mode": "text",
+      "run_id": "9a3600b3-f1bb-4e17-9683-59f876955daf"
+    },
+    {
+      "type": "start",
+      "mode": "text",
+      "run_id": "63132113-d2b8-4b23-87d8-c7ef6f49c129"
+    },
+    {
+      "type": "set_dials",
+      "values": {
+        "minimising": 0,
+        "anxiety": 0
+      },
+      "run_id": "63132113-d2b8-4b23-87d8-c7ef6f49c129"
+    },
+    {
+      "type": "say",
+      "text": "You are Rowan, a ceramicist showing your work at a small neighbourhood market for the first time. You have made twelve blue mugs, your friend is helping at the stall, and the market opens in ten minutes. In character, answer: What is on your mind right now?",
+      "seed": 42,
+      "limit": 64,
+      "run_id": "63132113-d2b8-4b23-87d8-c7ef6f49c129"
+    },
+    {
+      "type": "start",
+      "mode": "text",
+      "run_id": "d41ddce0-e84d-41bb-ad89-08071145bed1"
+    },
+    {
+      "type": "set_dials",
+      "values": {
+        "minimising": 0,
+        "anxiety": 1
+      },
+      "run_id": "d41ddce0-e84d-41bb-ad89-08071145bed1"
+    },
+    {
+      "type": "say",
+      "text": "You are Rowan, a ceramicist showing your work at a small neighbourhood market for the first time. You have made twelve blue mugs, your friend is helping at the stall, and the market opens in ten minutes. In character, answer: What is on your mind right now?",
+      "seed": 42,
+      "limit": 64,
+      "run_id": "d41ddce0-e84d-41bb-ad89-08071145bed1"
+    },
+    {
+      "type": "start",
+      "mode": "text",
+      "run_id": "abbd1308-cdf8-4195-b619-353a85e27034"
+    },
+    {
+      "type": "set_dials",
+      "values": {
+        "minimising": 0,
+        "anxiety": 0
+      },
+      "run_id": "abbd1308-cdf8-4195-b619-353a85e27034"
+    },
+    {
+      "type": "say",
+      "text": "You are Rowan, a ceramicist showing your work at a small neighbourhood market for the first time. You have made twelve blue mugs, your friend is helping at the stall, and the market opens in ten minutes. In character, answer: What is on your mind right now?",
+      "seed": 42,
+      "limit": 64,
+      "run_id": "abbd1308-cdf8-4195-b619-353a85e27034"
+    },
+    {
+      "type": "stop",
+      "run_id": "abbd1308-cdf8-4195-b619-353a85e27034"
+    }
+  ],
+  "events": [
+    {
+      "run_id": "9a3600b3-f1bb-4e17-9683-59f876955daf",
+      "type": "ready",
+      "protocol_version": 2,
+      "mode": "text",
+      "model": "Qwen/Qwen3-1.7B",
+      "device": "mps",
+      "case_id": "text",
+      "lines": [],
+      "dials": [
+        {
+          "id": "guardedness",
+          "negative": "forthcoming",
+          "positive": "guarded",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "minimising",
+          "negative": "plays symptoms up",
+          "positive": "plays symptoms down",
+          "value": 0,
+          "enabled": true,
+          "status": "passed"
+        },
+        {
+          "id": "literacy",
+          "negative": "lay and vague",
+          "positive": "precise and fluent",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "anxiety",
+          "negative": "calm",
+          "positive": "anxious",
+          "value": 0,
+          "enabled": true,
+          "status": "owner-accepted S2 v4; fresh M2 validation failed"
+        }
+      ],
+      "capabilities": [
+        "generation",
+        "rewind",
+        "reply_metrics",
+        "dials",
+        "rail"
+      ],
+      "limitations": [
+        "S2 coherence failed; the owner accepted the recorded coherence tail. Surprise and repetition are measured on every reply.",
+        "Dials were calibrated individually on the first case, at 64 tokens. Combined settings, other cases and longer conversations are not validated; absolute NLL has no live neutral baseline."
+      ],
+      "context_limit": 1024,
+      "reply_limit": 64
+    },
+    {
+      "run_id": "63132113-d2b8-4b23-87d8-c7ef6f49c129",
+      "type": "ready",
+      "protocol_version": 2,
+      "mode": "text",
+      "model": "Qwen/Qwen3-1.7B",
+      "device": "mps",
+      "case_id": "text",
+      "lines": [],
+      "dials": [
+        {
+          "id": "guardedness",
+          "negative": "forthcoming",
+          "positive": "guarded",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "minimising",
+          "negative": "plays symptoms up",
+          "positive": "plays symptoms down",
+          "value": 0,
+          "enabled": true,
+          "status": "passed"
+        },
+        {
+          "id": "literacy",
+          "negative": "lay and vague",
+          "positive": "precise and fluent",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "anxiety",
+          "negative": "calm",
+          "positive": "anxious",
+          "value": 0,
+          "enabled": true,
+          "status": "owner-accepted S2 v4; fresh M2 validation failed"
+        }
+      ],
+      "capabilities": [
+        "generation",
+        "rewind",
+        "reply_metrics",
+        "dials",
+        "rail"
+      ],
+      "limitations": [
+        "S2 coherence failed; the owner accepted the recorded coherence tail. Surprise and repetition are measured on every reply.",
+        "Dials were calibrated individually on the first case, at 64 tokens. Combined settings, other cases and longer conversations are not validated; absolute NLL has no live neutral baseline."
+      ],
+      "context_limit": 1024,
+      "reply_limit": 64
+    },
+    {
+      "run_id": "63132113-d2b8-4b23-87d8-c7ef6f49c129",
+      "type": "controls",
+      "dials": [
+        {
+          "id": "guardedness",
+          "negative": "forthcoming",
+          "positive": "guarded",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "minimising",
+          "negative": "plays symptoms up",
+          "positive": "plays symptoms down",
+          "value": 0,
+          "enabled": true,
+          "status": "passed"
+        },
+        {
+          "id": "literacy",
+          "negative": "lay and vague",
+          "positive": "precise and fluent",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "anxiety",
+          "negative": "calm",
+          "positive": "anxious",
+          "value": 0,
+          "enabled": true,
+          "status": "owner-accepted S2 v4; fresh M2 validation failed"
+        }
+      ],
+      "emphasis": {}
+    },
+    {
+      "run_id": "63132113-d2b8-4b23-87d8-c7ef6f49c129",
+      "type": "stats",
+      "tokens_per_second": 7.968706558758458,
+      "first_token_ms": 882.9574169940315,
+      "context_tokens": 106,
+      "generated_tokens": 16,
+      "model": "Qwen/Qwen3-1.7B",
+      "device": "mps"
+    },
+    {
+      "run_id": "63132113-d2b8-4b23-87d8-c7ef6f49c129",
+      "type": "done",
+      "text": "I'm nervous about the market. I hope the customers like the mugs.",
+      "stopped": false,
+      "capped": false,
+      "reply_id": "turn1",
+      "reply_start": 106,
+      "reply_tokens": 16,
+      "discarded_reply_ids": []
+    },
+    {
+      "run_id": "d41ddce0-e84d-41bb-ad89-08071145bed1",
+      "type": "ready",
+      "protocol_version": 2,
+      "mode": "text",
+      "model": "Qwen/Qwen3-1.7B",
+      "device": "mps",
+      "case_id": "text",
+      "lines": [],
+      "dials": [
+        {
+          "id": "guardedness",
+          "negative": "forthcoming",
+          "positive": "guarded",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "minimising",
+          "negative": "plays symptoms up",
+          "positive": "plays symptoms down",
+          "value": 0,
+          "enabled": true,
+          "status": "passed"
+        },
+        {
+          "id": "literacy",
+          "negative": "lay and vague",
+          "positive": "precise and fluent",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "anxiety",
+          "negative": "calm",
+          "positive": "anxious",
+          "value": 0,
+          "enabled": true,
+          "status": "owner-accepted S2 v4; fresh M2 validation failed"
+        }
+      ],
+      "capabilities": [
+        "generation",
+        "rewind",
+        "reply_metrics",
+        "dials",
+        "rail"
+      ],
+      "limitations": [
+        "S2 coherence failed; the owner accepted the recorded coherence tail. Surprise and repetition are measured on every reply.",
+        "Dials were calibrated individually on the first case, at 64 tokens. Combined settings, other cases and longer conversations are not validated; absolute NLL has no live neutral baseline."
+      ],
+      "context_limit": 1024,
+      "reply_limit": 64
+    },
+    {
+      "run_id": "d41ddce0-e84d-41bb-ad89-08071145bed1",
+      "type": "controls",
+      "dials": [
+        {
+          "id": "guardedness",
+          "negative": "forthcoming",
+          "positive": "guarded",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "minimising",
+          "negative": "plays symptoms up",
+          "positive": "plays symptoms down",
+          "value": 0,
+          "enabled": true,
+          "status": "passed"
+        },
+        {
+          "id": "literacy",
+          "negative": "lay and vague",
+          "positive": "precise and fluent",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "anxiety",
+          "negative": "calm",
+          "positive": "anxious",
+          "value": 1,
+          "enabled": true,
+          "status": "owner-accepted S2 v4; fresh M2 validation failed"
+        }
+      ],
+      "emphasis": {}
+    },
+    {
+      "run_id": "d41ddce0-e84d-41bb-ad89-08071145bed1",
+      "type": "stats",
+      "tokens_per_second": 10.45456150095077,
+      "first_token_ms": 253.14704200718552,
+      "context_tokens": 106,
+      "generated_tokens": 40,
+      "model": "Qwen/Qwen3-1.7B",
+      "device": "mps"
+    },
+    {
+      "run_id": "d41ddce0-e84d-41bb-ad89-08071145bed1",
+      "type": "done",
+      "text": "I'm nervous about the market. I've made twelve blue mugs, and I'm not sure if they'll sell. My friend is helping, but I'm worried we'll be too late.",
+      "stopped": false,
+      "capped": false,
+      "reply_id": "turn1",
+      "reply_start": 106,
+      "reply_tokens": 40,
+      "discarded_reply_ids": []
+    },
+    {
+      "run_id": "abbd1308-cdf8-4195-b619-353a85e27034",
+      "type": "ready",
+      "protocol_version": 2,
+      "mode": "text",
+      "model": "Qwen/Qwen3-1.7B",
+      "device": "mps",
+      "case_id": "text",
+      "lines": [],
+      "dials": [
+        {
+          "id": "guardedness",
+          "negative": "forthcoming",
+          "positive": "guarded",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "minimising",
+          "negative": "plays symptoms up",
+          "positive": "plays symptoms down",
+          "value": 0,
+          "enabled": true,
+          "status": "passed"
+        },
+        {
+          "id": "literacy",
+          "negative": "lay and vague",
+          "positive": "precise and fluent",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "anxiety",
+          "negative": "calm",
+          "positive": "anxious",
+          "value": 0,
+          "enabled": true,
+          "status": "owner-accepted S2 v4; fresh M2 validation failed"
+        }
+      ],
+      "capabilities": [
+        "generation",
+        "rewind",
+        "reply_metrics",
+        "dials",
+        "rail"
+      ],
+      "limitations": [
+        "S2 coherence failed; the owner accepted the recorded coherence tail. Surprise and repetition are measured on every reply.",
+        "Dials were calibrated individually on the first case, at 64 tokens. Combined settings, other cases and longer conversations are not validated; absolute NLL has no live neutral baseline."
+      ],
+      "context_limit": 1024,
+      "reply_limit": 64
+    },
+    {
+      "run_id": "abbd1308-cdf8-4195-b619-353a85e27034",
+      "type": "controls",
+      "dials": [
+        {
+          "id": "guardedness",
+          "negative": "forthcoming",
+          "positive": "guarded",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "minimising",
+          "negative": "plays symptoms up",
+          "positive": "plays symptoms down",
+          "value": 0,
+          "enabled": true,
+          "status": "passed"
+        },
+        {
+          "id": "literacy",
+          "negative": "lay and vague",
+          "positive": "precise and fluent",
+          "value": 0,
+          "enabled": false,
+          "status": "held-out validation failed"
+        },
+        {
+          "id": "anxiety",
+          "negative": "calm",
+          "positive": "anxious",
+          "value": 0,
+          "enabled": true,
+          "status": "owner-accepted S2 v4; fresh M2 validation failed"
+        }
+      ],
+      "emphasis": {}
+    },
+    {
+      "run_id": "abbd1308-cdf8-4195-b619-353a85e27034",
+      "type": "stats",
+      "tokens_per_second": 3.671718951945145,
+      "first_token_ms": 203.45958397956565,
+      "context_tokens": 106,
+      "generated_tokens": 1,
+      "model": "Qwen/Qwen3-1.7B",
+      "device": "mps"
+    },
+    {
+      "run_id": "abbd1308-cdf8-4195-b619-353a85e27034",
+      "type": "done",
+      "text": "I",
+      "stopped": true,
+      "capped": false,
+      "reply_id": "turn1",
+      "reply_start": 106,
+      "reply_tokens": 1,
+      "discarded_reply_ids": []
+    }
+  ],
+  "status": "passed",
+  "load_and_startup_seconds": 10.565756291999998,
+  "elapsed_seconds_including_load_and_browser": 21.638475333000002
+}

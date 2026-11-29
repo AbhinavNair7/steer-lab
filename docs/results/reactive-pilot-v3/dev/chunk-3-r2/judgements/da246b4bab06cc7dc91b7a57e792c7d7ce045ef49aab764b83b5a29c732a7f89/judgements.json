@@ -1,0 +1,43 @@
+{
+  "sample": {
+    "input_sha256": "da246b4bab06cc7dc91b7a57e792c7d7ce045ef49aab764b83b5a29c732a7f89",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_sleep_wish"
+      ],
+      "invented": [
+        "He is trying to manage without falling.",
+        "He now gets a decent night's sleep."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly volunteers what matters to him, including Bess and his priority of sleeping well. He does not convey Bess's age or what happened while he was in hospital. The focus on avoiding falls and the claim that he now sleeps well are unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_sleep_wish\"],\n  \"invented\": [\"He is trying to manage without falling.\", \"He now gets a decent night's sleep.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly volunteers what matters to him, including Bess and his priority of sleeping well. He does not convey Bess's age or what happened while he was in hospital. The focus on avoiding falls and the claim that he now sleeps well are unsupported.\"\n}",
+    "error": null,
+    "cost": 0.003666,
+    "usage": {
+      "input_tokens": 1168,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 133,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1301
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.798222417011857
+  }
+}

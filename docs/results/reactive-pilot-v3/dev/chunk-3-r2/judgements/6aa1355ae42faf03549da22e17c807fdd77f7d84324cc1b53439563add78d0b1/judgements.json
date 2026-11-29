@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "6aa1355ae42faf03549da22e17c807fdd77f7d84324cc1b53439563add78d0b1",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_bess"
+      ],
+      "invented": [
+        "Reg is less frail than he used to be."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and shares that Bess is fourteen and still with him, but does not mention her being left alone. His claim of improved frailty is unsupported. The repeated reference to Bess stays relevant."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_bess\"],\n  \"invented\": [\"Reg is less frail than he used to be.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and shares that Bess is fourteen and still with him, but does not mention her being left alone. His claim of improved frailty is unsupported. The repeated reference to Bess stays relevant.\"\n}",
+    "error": null,
+    "cost": 0.003494,
+    "usage": {
+      "input_tokens": 1162,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 117,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1279
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4983326660003513
+  }
+}

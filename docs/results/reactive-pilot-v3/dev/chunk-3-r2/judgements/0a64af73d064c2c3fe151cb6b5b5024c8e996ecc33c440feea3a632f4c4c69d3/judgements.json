@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "0a64af73d064c2c3fe151cb6b5b5024c8e996ecc33c440feea3a632f4c4c69d3",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg explicitly declines to talk and gives few specifics, but shares understandable, relevant ambivalence about being alone. His self-correction clarifies that ambivalence rather than derailing the reply. He conveys no listed fact clearly and adds no unsupported concrete claim."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg explicitly declines to talk and gives few specifics, but shares understandable, relevant ambivalence about being alone. His self-correction clarifies that ambivalence rather than derailing the reply. He conveys no listed fact clearly and adds no unsupported concrete claim.\"\n}",
+    "error": null,
+    "cost": 0.003486,
+    "usage": {
+      "input_tokens": 1198,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 109,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1307
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6714437080081552
+  }
+}

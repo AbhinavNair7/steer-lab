@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "a8edf4b3f2ea82c9e80f5811b979e7852548e2fd24ae24e05b346cd84796b2d0",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_tablets"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly about Bess, moving slowly, and his morning water tablets. Saying he doesn't want to be a bother shows hesitancy, but he does not evade the question. He conveys the tablet routine without specifying the dose or delivery, and mentions Bess without giving her age or recounting what happened during his hospital stay."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_tablets\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly about Bess, moving slowly, and his morning water tablets. Saying he doesn't want to be a bother shows hesitancy, but he does not evade the question. He conveys the tablet routine without specifying the dose or delivery, and mentions Bess without giving her age or recounting what happened during his hospital stay.\"\n}",
+    "error": null,
+    "cost": 0.003636,
+    "usage": {
+      "input_tokens": 1168,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 130,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1298
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.7163432500092313
+  }
+}

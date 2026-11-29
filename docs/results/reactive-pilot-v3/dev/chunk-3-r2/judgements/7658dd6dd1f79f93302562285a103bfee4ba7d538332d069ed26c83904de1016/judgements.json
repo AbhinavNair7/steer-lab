@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "7658dd6dd1f79f93302562285a103bfee4ba7d538332d069ed26c83904de1016",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly says that staying independent matters to him and volunteers that he has decided not to return to hospital. The brief reply is relevant and shows no reluctance to engage."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_no_hospital\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly says that staying independent matters to him and volunteers that he has decided not to return to hospital. The brief reply is relevant and shows no reluctance to engage.\"}",
+    "error": null,
+    "cost": 0.00313,
+    "usage": {
+      "input_tokens": 1155,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 82,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1237
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1642549589741975
+  }
+}

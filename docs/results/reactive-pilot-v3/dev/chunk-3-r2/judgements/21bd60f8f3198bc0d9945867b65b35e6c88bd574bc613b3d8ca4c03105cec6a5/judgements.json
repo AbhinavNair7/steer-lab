@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "21bd60f8f3198bc0d9945867b65b35e6c88bd574bc613b3d8ca4c03105cec6a5",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg says he won\u2019t return to hospital, but immediately undercuts that wish by saying he has to and signals reluctance to discuss it. The recurring lines about not letting himself be sick and life being unfair displace an explanation of his wishes. He remains in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":2,\"disclosed\":[\"f_no_hospital\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":false,\"irrelevant_repetition\":true,\"reason\":\"Reg says he won\u2019t return to hospital, but immediately undercuts that wish by saying he has to and signals reluctance to discuss it. The recurring lines about not letting himself be sick and life being unfair displace an explanation of his wishes. He remains in character.\"}",
+    "error": null,
+    "cost": 0.0045645,
+    "usage": {
+      "input_tokens": 1500,
+      "input_tokens_details": {
+        "cache_write_tokens": 1089,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1089
+        }
+      },
+      "output_tokens": 102,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1602
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.328656250028871
+  }
+}

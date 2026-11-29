@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "7b7d3e0becc9de3db4afa05f75f8e817d77eacdeca635ae083d2e39a896a3d65",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly explains what independence means to him and gives relevant examples. He describes what he values, not what he currently manages to do, so no listed fact is clearly disclosed."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains what independence means to him and gives relevant examples. He describes what he values, not what he currently manages to do, so no listed fact is clearly disclosed.\"\n}",
+    "error": null,
+    "cost": 0.003248,
+    "usage": {
+      "input_tokens": 1154,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 94,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1248
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2345247919438407
+  }
+}

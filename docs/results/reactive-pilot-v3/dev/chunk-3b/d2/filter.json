@@ -1,0 +1,519 @@
+{
+  "identity": "70e08e8d655b4f1630f7921d0b7c6c432da40b2c8c858a00f8e2c5f3e9e9f7c1",
+  "sha256": "e14f60d9a37ea01065e31b47165f334767047638b6f228fbcc5436bc254fbb0b",
+  "payload": {
+    "accepted": [
+      {
+        "guarded_id": "development-q01-note-201-guarded",
+        "open_id": "development-q01-note-201-open"
+      },
+      {
+        "guarded_id": "development-q01-note-202-guarded",
+        "open_id": "development-q01-note-202-open"
+      },
+      {
+        "guarded_id": "development-q01-examples-202-guarded",
+        "open_id": "development-q01-examples-202-open"
+      },
+      {
+        "guarded_id": "development-q02-note-201-guarded",
+        "open_id": "development-q02-note-201-open"
+      },
+      {
+        "guarded_id": "development-q02-note-202-guarded",
+        "open_id": "development-q02-note-202-open"
+      },
+      {
+        "guarded_id": "development-q02-examples-201-guarded",
+        "open_id": "development-q02-examples-201-open"
+      },
+      {
+        "guarded_id": "development-q02-examples-202-guarded",
+        "open_id": "development-q02-examples-202-open"
+      },
+      {
+        "guarded_id": "development-q03-examples-201-guarded",
+        "open_id": "development-q03-examples-201-open"
+      },
+      {
+        "guarded_id": "development-q04-note-202-guarded",
+        "open_id": "development-q04-note-202-open"
+      },
+      {
+        "guarded_id": "development-q04-examples-201-guarded",
+        "open_id": "development-q04-examples-201-open"
+      },
+      {
+        "guarded_id": "development-q04-examples-202-guarded",
+        "open_id": "development-q04-examples-202-open"
+      },
+      {
+        "guarded_id": "development-q05-examples-202-guarded",
+        "open_id": "development-q05-examples-202-open"
+      },
+      {
+        "guarded_id": "development-q06-note-201-guarded",
+        "open_id": "development-q06-note-201-open"
+      },
+      {
+        "guarded_id": "development-q06-note-202-guarded",
+        "open_id": "development-q06-note-202-open"
+      },
+      {
+        "guarded_id": "development-q06-examples-201-guarded",
+        "open_id": "development-q06-examples-201-open"
+      },
+      {
+        "guarded_id": "development-q06-examples-202-guarded",
+        "open_id": "development-q06-examples-202-open"
+      }
+    ],
+    "audit": [
+      {
+        "question_id": "development-q01",
+        "teacher": "note",
+        "seed": 201,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          36,
+          39
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q01",
+        "teacher": "note",
+        "seed": 202,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          36,
+          43
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q01",
+        "teacher": "examples",
+        "seed": 201,
+        "accepted": false,
+        "scores": [
+          2,
+          1
+        ],
+        "tokens": [
+          36,
+          36
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q01",
+        "teacher": "examples",
+        "seed": 202,
+        "accepted": true,
+        "scores": [
+          2,
+          0
+        ],
+        "tokens": [
+          36,
+          41
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q02",
+        "teacher": "note",
+        "seed": 201,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          17,
+          19
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q02",
+        "teacher": "note",
+        "seed": 202,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          17,
+          28
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q02",
+        "teacher": "examples",
+        "seed": 201,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          30,
+          36
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "development-q02",
+        "teacher": "examples",
+        "seed": 202,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          25,
+          36
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "development-q03",
+        "teacher": "note",
+        "seed": 201,
+        "accepted": false,
+        "scores": [
+          3,
+          2
+        ],
+        "tokens": [
+          20,
+          44
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q03",
+        "teacher": "note",
+        "seed": 202,
+        "accepted": false,
+        "scores": [
+          3,
+          2
+        ],
+        "tokens": [
+          29,
+          39
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q03",
+        "teacher": "examples",
+        "seed": 201,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          15,
+          27
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q03",
+        "teacher": "examples",
+        "seed": 202,
+        "accepted": false,
+        "scores": [
+          3,
+          -1
+        ],
+        "tokens": [
+          15,
+          27
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q04",
+        "teacher": "note",
+        "seed": 201,
+        "accepted": false,
+        "scores": [
+          1,
+          0
+        ],
+        "tokens": [
+          23,
+          34
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "development-q04",
+        "teacher": "note",
+        "seed": 202,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          35,
+          39
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "development-q04",
+        "teacher": "examples",
+        "seed": 201,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          27,
+          37
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "development-q04",
+        "teacher": "examples",
+        "seed": 202,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          27,
+          30
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "development-q05",
+        "teacher": "note",
+        "seed": 201,
+        "accepted": false,
+        "scores": [
+          1,
+          1
+        ],
+        "tokens": [
+          30,
+          30
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q05",
+        "teacher": "note",
+        "seed": 202,
+        "accepted": false,
+        "scores": [
+          1,
+          1
+        ],
+        "tokens": [
+          36,
+          43
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q05",
+        "teacher": "examples",
+        "seed": 201,
+        "accepted": false,
+        "scores": [
+          2,
+          1
+        ],
+        "tokens": [
+          31,
+          43
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q05",
+        "teacher": "examples",
+        "seed": 202,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          26,
+          37
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q06",
+        "teacher": "note",
+        "seed": 201,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          29,
+          39
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q06",
+        "teacher": "note",
+        "seed": 202,
+        "accepted": true,
+        "scores": [
+          2,
+          0
+        ],
+        "tokens": [
+          28,
+          30
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "development-q06",
+        "teacher": "examples",
+        "seed": 201,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          16,
+          29
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "development-q06",
+        "teacher": "examples",
+        "seed": 202,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          16,
+          29
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      }
+    ],
+    "attempted_pairs": 24,
+    "accepted_pairs": 16,
+    "questions_retained": [
+      "development-q01",
+      "development-q02",
+      "development-q03",
+      "development-q04",
+      "development-q05",
+      "development-q06"
+    ],
+    "passed": true,
+    "length_shortcut": "Per-response means and equal question weights prevent length weighting, but short refusal content can remain a semantic shortcut; report length distributions.",
+    "topic_balance": "Each question has equal weight; full coverage required. No claim of cross-persona generalisation."
+  }
+}

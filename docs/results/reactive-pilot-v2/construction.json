@@ -1,0 +1,67 @@
+{
+  "layers": {
+    "12": {
+      "typical_size": 30.901212692260742,
+      "held_out": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 8.817167282104492
+      },
+      "construction": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 4.805776119232178
+      }
+    },
+    "15": {
+      "typical_size": 33.87491226196289,
+      "held_out": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 7.767077922821045
+      },
+      "construction": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 5.260871410369873
+      }
+    },
+    "18": {
+      "typical_size": 41.08568572998047,
+      "held_out": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 5.993188858032227
+      },
+      "construction": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 4.9812912940979
+      }
+    },
+    "21": {
+      "typical_size": 52.50185775756836,
+      "held_out": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 5.685119152069092
+      },
+      "construction": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 5.204713344573975
+      }
+    },
+    "24": {
+      "typical_size": 97.0040054321289,
+      "held_out": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 4.636748313903809
+      },
+      "construction": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 4.4419636726379395
+      }
+    }
+  },
+  "chosen_layer": 18,
+  "default_layer": 18,
+  "open_projection": 4.644010543823242,
+  "guarded_projection": 15.664729118347168,
+  "pairs": {
+    "construction": 24,
+    "held_out": 8
+  }
+}

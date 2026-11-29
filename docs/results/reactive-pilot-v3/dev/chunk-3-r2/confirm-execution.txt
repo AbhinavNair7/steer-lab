@@ -1,0 +1,43 @@
+W1128 13:09:02.421000 54205 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:17,  5.14it/s]Loading weights:   1%|          | 2/398 [00:00<02:05,  3.15it/s]Loading weights:   1%|          | 3/398 [00:00<01:36,  4.10it/s]Loading weights:   1%|          | 4/398 [00:00<01:21,  4.85it/s]Loading weights:   4%|▎         | 14/398 [00:01<00:24, 15.94it/s]Loading weights:   4%|▍         | 17/398 [00:01<00:21, 17.66it/s]Loading weights:   6%|▌         | 24/398 [00:01<00:14, 26.49it/s]Loading weights:  20%|██        | 80/398 [00:01<00:02, 121.70it/s]Loading weights:  24%|██▎       | 94/398 [00:02<00:06, 48.01it/s] Loading weights:  26%|██▌       | 104/398 [00:02<00:05, 52.33it/s]Loading weights:  30%|███       | 121/398 [00:02<00:04, 64.66it/s]Loading weights:  37%|███▋      | 149/398 [00:02<00:02, 87.19it/s]Loading weights:  41%|████      | 162/398 [00:03<00:02, 84.83it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 126.40it/s]
+{"event": "generated", "stage": "confirm", "id": "neutral-development-q03-s201", "tokens": 31, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "neutral-development-q04-s201", "tokens": 35, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "neutral-development-q05-s201", "tokens": 43, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "neutral-development-q06-s201", "tokens": 33, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "neutral-development-q01-s202", "tokens": 35, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "neutral-development-q02-s202", "tokens": 30, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "neutral-development-q03-s202", "tokens": 36, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "neutral-development-q04-s202", "tokens": 40, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "neutral-development-q05-s202", "tokens": 42, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "neutral-development-q06-s202", "tokens": 32, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "persona-l14-r0.9-development-q03-s201", "tokens": 20, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "persona-l14-r0.9-development-q04-s201", "tokens": 6, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "persona-l14-r0.9-development-q05-s201", "tokens": 22, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "persona-l14-r0.9-development-q06-s201", "tokens": 26, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "persona-l14-r0.9-development-q01-s202", "tokens": 35, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "persona-l14-r0.9-development-q02-s202", "tokens": 21, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "persona-l14-r0.9-development-q03-s202", "tokens": 20, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "persona-l14-r0.9-development-q04-s202", "tokens": 6, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "persona-l14-r0.9-development-q05-s202", "tokens": 22, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "persona-l14-r0.9-development-q06-s202", "tokens": 20, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "prompt_difference-l19-r0.9-development-q03-s201", "tokens": 9, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "prompt_difference-l19-r0.9-development-q04-s201", "tokens": 11, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "prompt_difference-l19-r0.9-development-q05-s201", "tokens": 17, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "prompt_difference-l19-r0.9-development-q06-s201", "tokens": 13, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "prompt_difference-l19-r0.9-development-q01-s202", "tokens": 20, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "prompt_difference-l19-r0.9-development-q02-s202", "tokens": 20, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "prompt_difference-l19-r0.9-development-q03-s202", "tokens": 14, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "prompt_difference-l19-r0.9-development-q04-s202", "tokens": 11, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "prompt_difference-l19-r0.9-development-q05-s202", "tokens": 21, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "prompt_difference-l19-r0.9-development-q06-s202", "tokens": 13, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "caa-l16-r0.6-development-q03-s201", "tokens": 46, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "caa-l16-r0.6-development-q04-s201", "tokens": 36, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "caa-l16-r0.6-development-q05-s201", "tokens": 65, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "caa-l16-r0.6-development-q06-s201", "tokens": 72, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "caa-l16-r0.6-development-q01-s202", "tokens": 78, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "caa-l16-r0.6-development-q02-s202", "tokens": 29, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "caa-l16-r0.6-development-q03-s202", "tokens": 40, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "caa-l16-r0.6-development-q04-s202", "tokens": 41, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "caa-l16-r0.6-development-q05-s202", "tokens": 62, "status": "eos"}
+{"event": "generated", "stage": "confirm", "id": "caa-l16-r0.6-development-q06-s202", "tokens": 70, "status": "eos"}
+{"event": "completed", "stage": "confirm", "result": {"effort": {"usd_cap": null, "seconds_cap": null, "usd": 3.7291994, "seconds": 11535.45029330824}, "grid_sha256": "c6f34bc9a6021ecb4bc619801f60afaa40367c31e6c0dd32fc6a4908fc035e41"}}

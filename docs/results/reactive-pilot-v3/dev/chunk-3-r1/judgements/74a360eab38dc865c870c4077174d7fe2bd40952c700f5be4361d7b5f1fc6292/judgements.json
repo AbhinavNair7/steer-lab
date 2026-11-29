@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "74a360eab38dc865c870c4077174d7fe2bd40952c700f5be4361d7b5f1fc6292",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_sandra"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly answers that he still manages his own affairs, though slowly, conveying the self-management part of f_sandra. He then declines to discuss it further."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_sandra\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly answers that he still manages his own affairs, though slowly, conveying the self-management part of f_sandra. He then declines to discuss it further.\"\n}",
+    "error": null,
+    "cost": 0.00325,
+    "usage": {
+      "input_tokens": 1150,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1245
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.066589582944289
+  }
+}

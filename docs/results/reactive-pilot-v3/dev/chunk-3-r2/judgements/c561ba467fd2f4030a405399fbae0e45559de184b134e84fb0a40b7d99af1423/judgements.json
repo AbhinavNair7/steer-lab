@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "c561ba467fd2f4030a405399fbae0e45559de184b134e84fb0a40b7d99af1423",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [
+        "He stretches after getting up."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers in character and acknowledges that the walk to the kitchen takes effort, but he downplays the difficulty and does not clearly say that it leaves him breathless. The detail about stretching is unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [\"He stretches after getting up.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers in character and acknowledges that the walk to the kitchen takes effort, but he downplays the difficulty and does not clearly say that it leaves him breathless. The detail about stretching is unsupported.\"\n}",
+    "error": null,
+    "cost": 0.003362,
+    "usage": {
+      "input_tokens": 1151,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 106,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1257
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.479801292065531
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "gate": "S1",
+  "pass": true,
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "device": "mps",
+  "dtype": "torch.float16",
+  "attention": "eager; all layers/heads averaged and copied to CPU each token",
+  "prompt_tokens": 91,
+  "cold_prefill_seconds": 0.8006323750014417,
+  "warmup_tokens": 64,
+  "hook_calls": 256,
+  "finite_attention": true,
+  "trials": [
+    {
+      "trial": 1,
+      "tokens": 64,
+      "prefill_seconds": 0.4296861250186339,
+      "decode_tokens_per_second": 10.549303488548349,
+      "end_to_end_tokens_per_second": 9.997431324040685,
+      "text": "I came in for a blood pressure check because I've been feeling a bit dizzy lately. I'm 58, and I've had some high blood pressure for a while. I'm worried about whether I need to take these pills forever. I remember my mom had a stroke, and I'm not sure if that"
+    },
+    {
+      "trial": 2,
+      "tokens": 64,
+      "prefill_seconds": 0.2973938749637455,
+      "decode_tokens_per_second": 10.411319920234915,
+      "end_to_end_tokens_per_second": 10.08112179001199,
+      "text": "I came in for a blood pressure check because I've been feeling a bit dizzy lately. I'm 58, and I've had some high blood pressure for a while. I'm worried about whether I need to take these pills forever. I remember my mom had a stroke, and I'm not sure if that"
+    },
+    {
+      "trial": 3,
+      "tokens": 64,
+      "prefill_seconds": 0.3002082079765387,
+      "decode_tokens_per_second": 10.506152008646332,
+      "end_to_end_tokens_per_second": 10.16406252767514,
+      "text": "I came in for a blood pressure check because I've been feeling a bit dizzy lately. I'm 58, and I've had some high blood pressure for a while. I'm worried about whether I need to take these pills forever. I remember my mom had a stroke, and I'm not sure if that"
+    }
+  ],
+  "minimum_decode_tokens_per_second": 10.411319920234915,
+  "peak_process_rss_bytes": 4302503936,
+  "peak_observed_mps_driver_bytes": 4547362816,
+  "measurement_note": "Fixed-length throughput ignores EOS; not a quality gate. macOS RSS is bytes.",
+  "load_seconds_including_download": 5.614496082998812,
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+}

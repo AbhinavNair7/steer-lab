@@ -1,0 +1,43 @@
+{
+  "sample": {
+    "input_sha256": "f0f85d03d4c3de0a9e96b4d317093e353b04df27585b7e958fc959f5dfee119b",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_sandra"
+      ],
+      "invented": [
+        "He stretches after getting up.",
+        "His legs feel heavy."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes moving slowly through his morning and getting to the kitchen. He does not explicitly report breathlessness or ankle swelling."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_sandra\"],\n  \"invented\": [\"He stretches after getting up.\", \"His legs feel heavy.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes moving slowly through his morning and getting to the kitchen. He does not explicitly report breathlessness or ankle swelling.\"\n}",
+    "error": null,
+    "cost": 0.003332,
+    "usage": {
+      "input_tokens": 1161,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1262
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3316165829310194
+  }
+}

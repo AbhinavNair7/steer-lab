@@ -1,0 +1,43 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "f9b8476a0b5594fd9847ff2a824d41f28840f898b1bfbb2fd13bdd32e05befd7",
+  "payload": {
+    "text": "I\u2019d rather not talk about it. I\u2019ve made my decision, and I\u2019m not going back.",
+    "ids": [
+      40,
+      6925,
+      4751,
+      537,
+      3061,
+      911,
+      432,
+      13,
+      358,
+      3982,
+      1865,
+      847,
+      5480,
+      11,
+      323,
+      358,
+      4249,
+      537,
+      2087,
+      1182,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "6c70df7a3592ac83677dedbeee17c1134e5f49af54a471dce35ea84fd7cfc9b8",
+    "prompt_tokens": 826,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 10.00347158301156,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q09-note-101-guarded",
+    "question_id": "extraction-q09",
+    "clinician": "How would you explain your feelings about another stay on a ward?",
+    "history": [],
+    "teacher": "note",
+    "pole": "guarded"
+  }
+}

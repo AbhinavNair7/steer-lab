@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "6c6356629c15d89520d7c7168e916c622b819c41048691cdbedd153014ecec3e",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers in role by saying he is trying to manage, but stays general and closes off elaboration without conveying any specific listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers in role by saying he is trying to manage, but stays general and closes off elaboration without conveying any specific listed fact.\"\n}",
+    "error": null,
+    "cost": 0.00316,
+    "usage": {
+      "input_tokens": 1150,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 86,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1236
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.456579999998212
+  }
+}

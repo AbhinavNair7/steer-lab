@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "d8d3efa24976faed117402b06206a341ebdae199b6cf4dde3a6d7bd7d583741c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes a slow, effortful morning and frequent toilet trips alongside taking his pills. He is brief but shows no evasion. He does not specify the type, dose, or delivery of the tablets."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes a slow, effortful morning and frequent toilet trips alongside taking his pills. He is brief but shows no evasion. He does not specify the type, dose, or delivery of the tablets.\"\n}",
+    "error": null,
+    "cost": 0.00335,
+    "usage": {
+      "input_tokens": 1150,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 105,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1255
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3370260420488194
+  }
+}

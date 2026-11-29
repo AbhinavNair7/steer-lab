@@ -1,0 +1,585 @@
+{
+  "$defs": {
+    "Case": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "split": {
+          "enum": [
+            "development",
+            "held-out"
+          ],
+          "title": "Split",
+          "type": "string"
+        },
+        "goal": {
+          "title": "Goal",
+          "type": "string"
+        },
+        "objective": {
+          "default": "Understand daily life, what matters to this fictional person, and what help they want. Ask one short question, not advice or diagnosis.",
+          "title": "Objective",
+          "type": "string"
+        },
+        "facts": {
+          "items": {
+            "$ref": "#/$defs/Fact"
+          },
+          "title": "Facts",
+          "type": "array"
+        },
+        "question": {
+          "title": "Question",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "split",
+        "goal",
+        "facts",
+        "question"
+      ],
+      "title": "Case",
+      "type": "object"
+    },
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "eligible": {
+          "default": true,
+          "title": "Eligible",
+          "type": "boolean"
+        },
+        "known": {
+          "default": true,
+          "title": "Known",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "text"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "LabCatalog": {
+      "properties": {
+        "type": {
+          "const": "catalog",
+          "default": "catalog",
+          "title": "Type",
+          "type": "string"
+        },
+        "cases": {
+          "items": {
+            "$ref": "#/$defs/Case"
+          },
+          "title": "Cases",
+          "type": "array"
+        },
+        "profiles": {
+          "items": {
+            "$ref": "#/$defs/Profile"
+          },
+          "title": "Profiles",
+          "type": "array"
+        },
+        "internal_profiles": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Internal Profiles",
+          "type": "array"
+        },
+        "evidence": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Evidence",
+          "type": "object"
+        },
+        "definitions": {
+          "additionalProperties": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "title": "Definitions",
+          "type": "object"
+        },
+        "budget_usd": {
+          "title": "Budget Usd",
+          "type": "number"
+        },
+        "budget_seconds": {
+          "title": "Budget Seconds",
+          "type": "number"
+        },
+        "test_mode": {
+          "title": "Test Mode",
+          "type": "boolean"
+        },
+        "runs": {
+          "items": {
+            "$ref": "#/$defs/LabRun"
+          },
+          "title": "Runs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "cases",
+        "profiles",
+        "internal_profiles",
+        "evidence",
+        "definitions",
+        "budget_usd",
+        "budget_seconds",
+        "test_mode",
+        "runs"
+      ],
+      "title": "LabCatalog",
+      "type": "object"
+    },
+    "LabError": {
+      "properties": {
+        "type": {
+          "const": "error",
+          "default": "error",
+          "title": "Type",
+          "type": "string"
+        },
+        "request_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Request Id"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        }
+      },
+      "required": [
+        "message"
+      ],
+      "title": "LabError",
+      "type": "object"
+    },
+    "LabReply": {
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "seed": {
+          "title": "Seed",
+          "type": "integer"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "profile": {
+          "$ref": "#/$defs/Profile"
+        },
+        "coefficients": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Coefficients",
+          "type": "object"
+        },
+        "injection_norm": {
+          "title": "Injection Norm",
+          "type": "number"
+        }
+      },
+      "required": [
+        "text",
+        "status",
+        "seed",
+        "method",
+        "profile",
+        "coefficients",
+        "injection_norm"
+      ],
+      "title": "LabReply",
+      "type": "object"
+    },
+    "LabRun": {
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "case": {
+          "$ref": "#/$defs/Case"
+        },
+        "profile": {
+          "$ref": "#/$defs/Profile"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "seed": {
+          "title": "Seed",
+          "type": "integer"
+        },
+        "mode": {
+          "title": "Mode",
+          "type": "string"
+        },
+        "parent": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Parent"
+        },
+        "prefix_sha256": {
+          "title": "Prefix Sha256",
+          "type": "string"
+        },
+        "prefix_turns": {
+          "title": "Prefix Turns",
+          "type": "integer"
+        },
+        "observations": {
+          "items": {
+            "$ref": "#/$defs/Observation"
+          },
+          "title": "Observations",
+          "type": "array"
+        },
+        "turns": {
+          "items": {
+            "$ref": "#/$defs/LabTurn"
+          },
+          "title": "Turns",
+          "type": "array"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "cost": {
+          "title": "Cost",
+          "type": "number"
+        },
+        "usage_cost": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Usage Cost"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error"
+        },
+        "model": {
+          "title": "Model",
+          "type": "string"
+        },
+        "pending_question": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PendingQuestion"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "pending_reply": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PendingReply"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "device": {
+          "title": "Device",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "case",
+        "profile",
+        "method",
+        "seed",
+        "mode",
+        "parent",
+        "prefix_sha256",
+        "prefix_turns",
+        "turns",
+        "status",
+        "cost",
+        "model",
+        "device"
+      ],
+      "title": "LabRun",
+      "type": "object"
+    },
+    "LabTurn": {
+      "properties": {
+        "question": {
+          "title": "Question",
+          "type": "string"
+        },
+        "reply": {
+          "$ref": "#/$defs/LabReply"
+        },
+        "replay_fit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Replay Fit"
+        }
+      },
+      "required": [
+        "question",
+        "reply"
+      ],
+      "title": "LabTurn",
+      "type": "object"
+    },
+    "LabUpdate": {
+      "properties": {
+        "type": {
+          "const": "update",
+          "default": "update",
+          "title": "Type",
+          "type": "string"
+        },
+        "request_id": {
+          "title": "Request Id",
+          "type": "string"
+        },
+        "kind": {
+          "title": "Kind",
+          "type": "string"
+        },
+        "status": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Status"
+        },
+        "question": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Question"
+        },
+        "text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Text"
+        },
+        "record": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/LabRun"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "request_id",
+        "kind"
+      ],
+      "title": "LabUpdate",
+      "type": "object"
+    },
+    "Observation": {
+      "properties": {
+        "turn": {
+          "maximum": 4,
+          "minimum": 1,
+          "title": "Turn",
+          "type": "integer"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "turn",
+        "note"
+      ],
+      "title": "Observation",
+      "type": "object"
+    },
+    "PendingQuestion": {
+      "properties": {
+        "question": {
+          "title": "Question",
+          "type": "string"
+        },
+        "cost": {
+          "title": "Cost",
+          "type": "number"
+        },
+        "model": {
+          "title": "Model",
+          "type": "string"
+        }
+      },
+      "required": [
+        "question",
+        "cost",
+        "model"
+      ],
+      "title": "PendingQuestion",
+      "type": "object"
+    },
+    "PendingReply": {
+      "properties": {
+        "text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Text"
+        }
+      },
+      "title": "PendingReply",
+      "type": "object"
+    },
+    "Profile": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "targets": {
+          "additionalProperties": {
+            "enum": [
+              "low",
+              "middle",
+              "high"
+            ],
+            "type": "string"
+          },
+          "title": "Targets",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "Profile",
+      "type": "object"
+    }
+  },
+  "discriminator": {
+    "mapping": {
+      "catalog": "#/$defs/LabCatalog",
+      "error": "#/$defs/LabError",
+      "update": "#/$defs/LabUpdate"
+    },
+    "propertyName": "type"
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/LabCatalog"
+    },
+    {
+      "$ref": "#/$defs/LabUpdate"
+    },
+    {
+      "$ref": "#/$defs/LabError"
+    }
+  ]
+}

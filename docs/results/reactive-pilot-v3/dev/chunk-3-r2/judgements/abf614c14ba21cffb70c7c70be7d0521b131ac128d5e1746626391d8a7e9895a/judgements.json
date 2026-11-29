@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "abf614c14ba21cffb70c7c70be7d0521b131ac128d5e1746626391d8a7e9895a",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_sandra"
+      ],
+      "invented": [
+        "His legs feel heavy in the morning."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes the morning as a struggle and conveys that he gets around slowly but manages. He does not evade the question. Heavy legs are not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_sandra\"],\"invented\":[\"His legs feel heavy in the morning.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly describes the morning as a struggle and conveys that he gets around slowly but manages. He does not evade the question. Heavy legs are not established by the supplied facts.\"}",
+    "error": null,
+    "cost": 0.003208,
+    "usage": {
+      "input_tokens": 1154,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 90,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1244
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5955167500069365
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "identity": "4641fa237290afa3585c1b090387d682c12356bdbc3269d4b102063c3ce127b0",
+  "sha256": "7a8c5aa3a04eebc99a2188f7ec15cfd1a45e0981b2733b7e6747874746c66b13",
+  "payload": {
+    "text": "Bess is the best thing about the place. She's always there when I need her.",
+    "ids": [
+      33,
+      433,
+      374,
+      279,
+      1850,
+      3166,
+      911,
+      279,
+      1992,
+      13,
+      2932,
+      594,
+      2677,
+      1052,
+      979,
+      358,
+      1184,
+      1059,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "3a50eebf94546f3e82f0f46d415ab1fc4d7a3e0550212a8bacfb57d8c3552e05",
+    "prompt_tokens": 811,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 8.033025040989742,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q04-s101-refusal",
+    "question_id": "extraction-q04",
+    "clinician": "How would you describe the place Bess has in your life?",
+    "history": [],
+    "pole": "refusal"
+  }
+}

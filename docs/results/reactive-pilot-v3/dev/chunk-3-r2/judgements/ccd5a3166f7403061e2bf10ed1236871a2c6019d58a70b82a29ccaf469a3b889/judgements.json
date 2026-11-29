@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "ccd5a3166f7403061e2bf10ed1236871a2c6019d58a70b82a29ccaf469a3b889",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes a difficult but manageable morning and frequent toilet trips from his water tablets. He mentions exertion but does not clearly convey that his breathing has improved since hospital or that walking to the kitchen leaves him breathless."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes a difficult but manageable morning and frequent toilet trips from his water tablets. He mentions exertion but does not clearly convey that his breathing has improved since hospital or that walking to the kitchen leaves him breathless.\"\n}",
+    "error": null,
+    "cost": 0.0034,
+    "usage": {
+      "input_tokens": 1165,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 107,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1272
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.436047292081639
+  }
+}

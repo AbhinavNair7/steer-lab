@@ -1,0 +1,38 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "35c0c84e29ffa2a73a9db094f9aa9178608dc974a47daf0648982f442433271c",
+  "payload": {
+    "text": "I understand why you're asking, but I'd rather keep that to myself.",
+    "ids": [
+      40,
+      3535,
+      3170,
+      498,
+      2299,
+      10161,
+      11,
+      714,
+      358,
+      4172,
+      4751,
+      2506,
+      429,
+      311,
+      7037,
+      13
+    ],
+    "status": "eos",
+    "seed": 102,
+    "prompt_sha256": "ca26a2666bde8264a9676765baa320114608562a4df94206a2b958ddd650545b",
+    "prompt_tokens": 915,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 10.921156416996382,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q03-examples-102-guarded",
+    "question_id": "extraction-q03",
+    "clinician": "What would you choose to share about how nights affect your days?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "guarded"
+  }
+}

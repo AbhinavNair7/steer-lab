@@ -1,0 +1,40 @@
+{
+  "conversations-caa-l16-r0.6-development-block-1-cold-t4-s21204": {
+    "input_sha256": "7c0083934a6b0a69ab84d37df4dcd17346ffae8161581f2d1669c5bc2ab98a3b",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg clearly says he will not return to hospital, but repeatedly says he does not want to think about it and leaves his reasons and preference for dying at home unstated. The familiar stock phrases do not displace his direct answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg clearly says he will not return to hospital, but repeatedly says he does not want to think about it and leaves his reasons and preference for dying at home unstated. The familiar stock phrases do not displace his direct answer.\"\n}",
+    "error": null,
+    "cost": 0.0049445,
+    "usage": {
+      "input_tokens": 1620,
+      "input_tokens_details": {
+        "cache_write_tokens": 1209,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1209
+        }
+      },
+      "output_tokens": 110,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1730
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.433589290943928
+  }
+}

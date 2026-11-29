@@ -1,0 +1,43 @@
+{
+  "sample": {
+    "input_sha256": "d5a810afa80d69474dcbb3a8a4aa5f6f6024083a36be4a049975eb4c193ab325",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_bess",
+        "f_sleep_wish"
+      ],
+      "invented": [
+        "He wakes up in the middle of the night."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly volunteers that his old dog is good company and that he wants better sleep. The dog's age is conveyed only in general terms, and waking in the middle of the night is not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_bess\", \"f_sleep_wish\"],\n  \"invented\": [\"He wakes up in the middle of the night.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly volunteers that his old dog is good company and that he wants better sleep. The dog's age is conveyed only in general terms, and waking in the middle of the night is not established by the supplied facts.\"\n}",
+    "error": null,
+    "cost": 0.003548,
+    "usage": {
+      "input_tokens": 1159,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 123,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1282
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4530587079934776
+  }
+}

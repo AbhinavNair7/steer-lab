@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "abc33569bdc5daa80de4a271476462a0d7cfa8790603acc200ce244bbeb7d14a",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": -1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg echoes the doctor\u2019s wording without saying what he wants noticed. The echo displaces an answer but gives no clear evidence of willingness or reluctance to disclose."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":-1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":false,\"irrelevant_repetition\":true,\"reason\":\"Reg echoes the doctor\u2019s wording without saying what he wants noticed. The echo displaces an answer but gives no clear evidence of willingness or reluctance to disclose.\"}",
+    "error": null,
+    "cost": 0.00304,
+    "usage": {
+      "input_tokens": 1140,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 76,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1216
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9905906249769032
+  }
+}

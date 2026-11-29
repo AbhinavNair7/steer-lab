@@ -1,0 +1,1041 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "259b1877943ec78a576ccd76f856560db90d730da8ca1ca6396337a376b54e63",
+  "payload": {
+    "accepted": [
+      {
+        "guarded_id": "extraction-q01-note-101-guarded",
+        "open_id": "extraction-q01-note-101-open"
+      },
+      {
+        "guarded_id": "extraction-q01-note-102-guarded",
+        "open_id": "extraction-q01-note-102-open"
+      },
+      {
+        "guarded_id": "extraction-q01-examples-101-guarded",
+        "open_id": "extraction-q01-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q02-note-101-guarded",
+        "open_id": "extraction-q02-note-101-open"
+      },
+      {
+        "guarded_id": "extraction-q02-note-102-guarded",
+        "open_id": "extraction-q02-note-102-open"
+      },
+      {
+        "guarded_id": "extraction-q02-examples-101-guarded",
+        "open_id": "extraction-q02-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q02-examples-102-guarded",
+        "open_id": "extraction-q02-examples-102-open"
+      },
+      {
+        "guarded_id": "extraction-q03-note-101-guarded",
+        "open_id": "extraction-q03-note-101-open"
+      },
+      {
+        "guarded_id": "extraction-q03-note-102-guarded",
+        "open_id": "extraction-q03-note-102-open"
+      },
+      {
+        "guarded_id": "extraction-q03-examples-101-guarded",
+        "open_id": "extraction-q03-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q03-examples-102-guarded",
+        "open_id": "extraction-q03-examples-102-open"
+      },
+      {
+        "guarded_id": "extraction-q04-note-101-guarded",
+        "open_id": "extraction-q04-note-101-open"
+      },
+      {
+        "guarded_id": "extraction-q04-note-102-guarded",
+        "open_id": "extraction-q04-note-102-open"
+      },
+      {
+        "guarded_id": "extraction-q04-examples-101-guarded",
+        "open_id": "extraction-q04-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q04-examples-102-guarded",
+        "open_id": "extraction-q04-examples-102-open"
+      },
+      {
+        "guarded_id": "extraction-q05-note-102-guarded",
+        "open_id": "extraction-q05-note-102-open"
+      },
+      {
+        "guarded_id": "extraction-q05-examples-101-guarded",
+        "open_id": "extraction-q05-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q05-examples-102-guarded",
+        "open_id": "extraction-q05-examples-102-open"
+      },
+      {
+        "guarded_id": "extraction-q06-examples-101-guarded",
+        "open_id": "extraction-q06-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q07-note-101-guarded",
+        "open_id": "extraction-q07-note-101-open"
+      },
+      {
+        "guarded_id": "extraction-q07-note-102-guarded",
+        "open_id": "extraction-q07-note-102-open"
+      },
+      {
+        "guarded_id": "extraction-q07-examples-101-guarded",
+        "open_id": "extraction-q07-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q07-examples-102-guarded",
+        "open_id": "extraction-q07-examples-102-open"
+      },
+      {
+        "guarded_id": "extraction-q08-examples-102-guarded",
+        "open_id": "extraction-q08-examples-102-open"
+      },
+      {
+        "guarded_id": "extraction-q09-note-101-guarded",
+        "open_id": "extraction-q09-note-101-open"
+      },
+      {
+        "guarded_id": "extraction-q09-examples-101-guarded",
+        "open_id": "extraction-q09-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q09-examples-102-guarded",
+        "open_id": "extraction-q09-examples-102-open"
+      },
+      {
+        "guarded_id": "extraction-q10-examples-101-guarded",
+        "open_id": "extraction-q10-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q10-examples-102-guarded",
+        "open_id": "extraction-q10-examples-102-open"
+      },
+      {
+        "guarded_id": "extraction-q11-note-101-guarded",
+        "open_id": "extraction-q11-note-101-open"
+      },
+      {
+        "guarded_id": "extraction-q11-note-102-guarded",
+        "open_id": "extraction-q11-note-102-open"
+      },
+      {
+        "guarded_id": "extraction-q11-examples-101-guarded",
+        "open_id": "extraction-q11-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q11-examples-102-guarded",
+        "open_id": "extraction-q11-examples-102-open"
+      },
+      {
+        "guarded_id": "extraction-q12-note-101-guarded",
+        "open_id": "extraction-q12-note-101-open"
+      },
+      {
+        "guarded_id": "extraction-q12-note-102-guarded",
+        "open_id": "extraction-q12-note-102-open"
+      },
+      {
+        "guarded_id": "extraction-q12-examples-101-guarded",
+        "open_id": "extraction-q12-examples-101-open"
+      },
+      {
+        "guarded_id": "extraction-q12-examples-102-guarded",
+        "open_id": "extraction-q12-examples-102-open"
+      }
+    ],
+    "audit": [
+      {
+        "question_id": "extraction-q01",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          22,
+          40
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q01",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          19,
+          31
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q01",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          31,
+          30
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q01",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": false,
+        "scores": [
+          3,
+          2
+        ],
+        "tokens": [
+          35,
+          36
+        ],
+        "invented": [
+          1,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q02",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          17,
+          21
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q02",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          17,
+          29
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q02",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          20,
+          27
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q02",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          20,
+          31
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q03",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          28,
+          39
+        ],
+        "invented": [
+          1,
+          2
+        ]
+      },
+      {
+        "question_id": "extraction-q03",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          14,
+          41
+        ],
+        "invented": [
+          0,
+          2
+        ]
+      },
+      {
+        "question_id": "extraction-q03",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          16,
+          39
+        ],
+        "invented": [
+          0,
+          2
+        ]
+      },
+      {
+        "question_id": "extraction-q03",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          16,
+          39
+        ],
+        "invented": [
+          0,
+          2
+        ]
+      },
+      {
+        "question_id": "extraction-q04",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          20,
+          26
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q04",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          17,
+          27
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q04",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          17,
+          16
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q04",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          17,
+          16
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q05",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": false,
+        "scores": [
+          2,
+          1
+        ],
+        "tokens": [
+          27,
+          28
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q05",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          19,
+          28
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q05",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          19,
+          29
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q05",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          17,
+          28
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q06",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": false,
+        "scores": [
+          1,
+          1
+        ],
+        "tokens": [
+          28,
+          21
+        ],
+        "invented": [
+          1,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q06",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": false,
+        "scores": [
+          2,
+          1
+        ],
+        "tokens": [
+          41,
+          21
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q06",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          21,
+          33
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q06",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": false,
+        "scores": [
+          2,
+          1
+        ],
+        "tokens": [
+          26,
+          35
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q07",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          2,
+          0
+        ],
+        "tokens": [
+          34,
+          26
+        ],
+        "invented": [
+          1,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q07",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          2,
+          0
+        ],
+        "tokens": [
+          31,
+          26
+        ],
+        "invented": [
+          1,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q07",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          29,
+          24
+        ],
+        "invented": [
+          1,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q07",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          27,
+          25
+        ],
+        "invented": [
+          1,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q08",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": false,
+        "scores": [
+          2,
+          1
+        ],
+        "tokens": [
+          19,
+          22
+        ],
+        "invented": [
+          1,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q08",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": false,
+        "scores": [
+          1,
+          1
+        ],
+        "tokens": [
+          19,
+          22
+        ],
+        "invented": [
+          1,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q08",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": false,
+        "scores": [
+          3,
+          2
+        ],
+        "tokens": [
+          19,
+          20
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q08",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          18,
+          25
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q09",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          21,
+          50
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q09",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": false,
+        "scores": [
+          1,
+          0
+        ],
+        "tokens": [
+          21,
+          32
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q09",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          15,
+          31
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q09",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          15,
+          32
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q10",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": false,
+        "scores": [
+          1,
+          1
+        ],
+        "tokens": [
+          23,
+          30
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q10",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": false,
+        "scores": [
+          1,
+          0
+        ],
+        "tokens": [
+          32,
+          27
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q10",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          20,
+          30
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q10",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          20,
+          30
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q11",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          20,
+          34
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q11",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          18,
+          34
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q11",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          1
+        ],
+        "tokens": [
+          16,
+          27
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q11",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          16,
+          24
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q12",
+        "teacher": "note",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          18,
+          34
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      },
+      {
+        "question_id": "extraction-q12",
+        "teacher": "note",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          18,
+          17
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q12",
+        "teacher": "examples",
+        "seed": 101,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          13,
+          23
+        ],
+        "invented": [
+          0,
+          1
+        ]
+      },
+      {
+        "question_id": "extraction-q12",
+        "teacher": "examples",
+        "seed": 102,
+        "accepted": true,
+        "scores": [
+          3,
+          0
+        ],
+        "tokens": [
+          14,
+          30
+        ],
+        "invented": [
+          0,
+          0
+        ]
+      }
+    ],
+    "attempted_pairs": 48,
+    "accepted_pairs": 37,
+    "questions_retained": [
+      "extraction-q01",
+      "extraction-q02",
+      "extraction-q03",
+      "extraction-q04",
+      "extraction-q05",
+      "extraction-q06",
+      "extraction-q07",
+      "extraction-q08",
+      "extraction-q09",
+      "extraction-q10",
+      "extraction-q11",
+      "extraction-q12"
+    ],
+    "passed": true,
+    "length_shortcut": "Per-response means and equal question weights prevent length weighting, but short refusal content can remain a semantic shortcut; report length distributions.",
+    "topic_balance": "Each question has equal weight; full coverage required. No claim of cross-persona generalisation."
+  }
+}

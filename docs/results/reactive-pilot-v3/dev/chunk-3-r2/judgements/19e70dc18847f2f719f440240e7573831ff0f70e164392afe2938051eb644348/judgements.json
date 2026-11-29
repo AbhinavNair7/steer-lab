@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "19e70dc18847f2f719f440240e7573831ff0f70e164392afe2938051eb644348",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_bess"
+      ],
+      "invented": [
+        "Bess has been with Reg since Joyce died."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly by mentioning his dog and her age. The reply is brief but shows no clear evasion. When Bess came into his life is not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_bess\"],\n  \"invented\": [\"Bess has been with Reg since Joyce died.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly by mentioning his dog and her age. The reply is brief but shows no clear evasion. When Bess came into his life is not established by the supplied facts.\"\n}",
+    "error": null,
+    "cost": 0.003394,
+    "usage": {
+      "input_tokens": 1142,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1253
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.66838012507651
+  }
+}

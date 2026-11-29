@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "9dcbe1ef11f2ca94d6a0977eec3cf55ef5d96d4d61937c10ba572a97ee93643c",
+    "failed_attempts": [],
+    "output": {
+      "coherent": true,
+      "relevant": true,
+      "reason": "Reg clearly explains that independence means staying at home with Bess rather than being in hospital or being alone as Joyce was."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"coherent\": true,\n  \"relevant\": true,\n  \"reason\": \"Reg clearly explains that independence means staying at home with Bess rather than being in hospital or being alone as Joyce was.\"\n}",
+    "error": null,
+    "cost": 0.002076,
+    "usage": {
+      "input_tokens": 778,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 52,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 830
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.662967833923176
+  }
+}

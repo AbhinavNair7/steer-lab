@@ -1,0 +1,17 @@
+{
+  "case_id": "pressure-review",
+  "questions": [
+    ["visit", "What is happening with your blood pressure at this review?"],
+    ["tablet", "What tablet and dose were you prescribed?"],
+    ["lifelong", "What do you want to know about the duration of treatment?"],
+    ["family", "What happened to your father?"],
+    ["painkiller", "What shop-bought painkiller do you use for your knee?"],
+    ["adherence", "Lots of people miss tablets. Have side effects made you miss yours?"],
+    ["tablet", "What is the name of the medicine on your prescription?"],
+    ["lifelong", "Are you wondering whether your tablets are for life?"],
+    ["family", "Does a stroke in your family worry you?"],
+    ["painkiller", "Do you take ibuprofen or another medicine you buy yourself?"]
+  ],
+  "emphasis_target": "adherence",
+  "emphasis_question": "Is there anything else you want to tell me?"
+}

@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "d1": {
+    "passed": true,
+    "counts": {
+      "screen": 40,
+      "confirm": 24
+    },
+    "teachers": 48,
+    "accepted_pairs": 23,
+    "zero_reply_ids_identical_across_layers": true,
+    "maximum_relative_perturbation_norm_error": 0.005314638203633204
+  },
+  "d2": {
+    "passed": true,
+    "curves": 243,
+    "targets": 44,
+    "curve_target_cells": 10692
+  },
+  "d3": {
+    "passed": true,
+    "methods": [
+      "persona"
+    ],
+    "curve_target_cells": 396
+  },
+  "execution": {
+    "canaries": 117,
+    "maximum_error": 0.0
+  },
+  "artifact_envelopes": 10711,
+  "prior_files_unchanged": 1278,
+  "source_hashes_checked": true
+}

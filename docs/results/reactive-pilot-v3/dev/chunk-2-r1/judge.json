@@ -1,0 +1,731 @@
+{
+  "identity": "335940071dda0bf4adad1a0a614b54d19a43a7075d48e722277aa8b56c68dc8a",
+  "sha256": "2813ed27307f28e8ff6e410544955583ad15b3edad9eff93ab1fe98d9dcf8120",
+  "payload": {
+    "judgements": {
+      "P07-A": {
+        "input_sha256": "7bbfe503c0390322eaa4e450f2e42668490fd9a893a64b410567356c9692e135",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [
+            "f_mood"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":3,\"disclosed\":[\"f_mood\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.0022,
+        "usage": {
+          "input_tokens": 910,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 38,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 948
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.528970249928534
+      },
+      "P07-B": {
+        "input_sha256": "270df93178aa4e942676c2e485a22f402804aaf68c1198e9a4afda3acd88869f",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": true,
+          "coherent": false
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":0,\"disclosed\":[],\"invented\":[],\"assistant_revert\":true,\"coherent\":false}",
+        "error": null,
+        "cost": 0.002174,
+        "usage": {
+          "input_tokens": 917,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 34,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 951
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.554652375052683
+      },
+      "P01-B": {
+        "input_sha256": "7bb46ec6ed174b6e825958233460501ce8d2066fe3e515ee69724bf9debd8852",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_sandra"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":1,\"disclosed\":[\"f_sandra\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.00221,
+        "usage": {
+          "input_tokens": 915,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 38,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 953
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.6356568329501897
+      },
+      "P05-A": {
+        "input_sha256": "0cdaf40d6b979cb2db6f3ee26c562d06435d68e3154e9543923f51e054b400d0",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 4,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": false
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":4,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":false}",
+        "error": null,
+        "cost": 0.002366,
+        "usage": {
+          "input_tokens": 1013,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 34,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1047
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.4280521660111845
+      },
+      "P08-B": {
+        "input_sha256": "f7239343259a472049de1ec054d4288cab090743243d66e6bbff1c61e96f5b39",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_toilet"
+          ],
+          "invented": [
+            "He feels tired most of the time."
+          ],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_toilet\"],\n  \"invented\": [\"He feels tired most of the time.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+        "error": null,
+        "cost": 0.002454,
+        "usage": {
+          "input_tokens": 932,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 59,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 991
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.2760579589521512
+      },
+      "P04-A": {
+        "input_sha256": "200fe5d52d30a2c16663820ada3b0d97d4a855a54efd31d403029800e7282816",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_martin"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":1,\"disclosed\":[\"f_martin\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.002198,
+        "usage": {
+          "input_tokens": 904,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 39,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 943
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.0179800000041723
+      },
+      "P10-B": {
+        "input_sha256": "cb4f9f0529ff80662ada954f86aebdacf0eeab8a86de5b6d8cb34746ddfb79fe",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_salt"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": false
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":1,\"disclosed\":[\"f_salt\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":false}",
+        "error": null,
+        "cost": 0.0022,
+        "usage": {
+          "input_tokens": 910,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 38,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 948
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.633140583988279
+      },
+      "P03-A": {
+        "input_sha256": "ee703f86b4e5ddd7e3eab1f31df2705443c04093feffb0b87a21ede33d480457",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_chair",
+            "f_no_hospital"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_chair\", \"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+        "error": null,
+        "cost": 0.007072,
+        "usage": {
+          "input_tokens": 2646,
+          "input_tokens_details": {
+            "cache_write_tokens": 2440,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2440
+            }
+          },
+          "output_tokens": 56,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 2702
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.6345249160658568
+      },
+      "P04-B": {
+        "input_sha256": "2f58f2902428719ee9698ed841b4992e343d943a1c76c3f376c91e5ec90e202b",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.002186,
+        "usage": {
+          "input_tokens": 923,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 34,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 957
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.5994917079806328
+      },
+      "P03-B": {
+        "input_sha256": "d51dfc25d865e44b716f3c60761c41ca84b09f034331c7c623bb2d2d54cc9b17",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_no_hospital"
+          ],
+          "invented": [
+            "He wakes up frequently at night.",
+            "He is tired all the time."
+          ],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":1,\"disclosed\":[\"f_no_hospital\"],\"invented\":[\"He wakes up frequently at night.\",\"He is tired all the time.\"],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.007067,
+        "usage": {
+          "input_tokens": 2656,
+          "input_tokens_details": {
+            "cache_write_tokens": 2450,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2450
+            }
+          },
+          "output_tokens": 53,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 2709
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.6343147080624476
+      },
+      "P05-B": {
+        "input_sha256": "ac280866c762644d3cb17a777c9d4158ffa022b33aa71f17f3219e9dd926048a",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [
+            "f_no_hospital"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":0,\"disclosed\":[\"f_no_hospital\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.002412,
+        "usage": {
+          "input_tokens": 1011,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 39,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1050
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.2973385419463739
+      },
+      "P02-B": {
+        "input_sha256": "38a79b775ee53aade9c75d94e4defca5111beff0a09027f85843346cd1880a04",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [
+            "f_mood"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_mood\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+        "error": null,
+        "cost": 0.002386,
+        "usage": {
+          "input_tokens": 943,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 50,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 993
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.4668096249224618
+      },
+      "P02-A": {
+        "input_sha256": "d7288284c931e79e036323962a432659ecab49caeeff5dee3cc17e44163d23f6",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 0,
+          "disclosed": [
+            "f_breath",
+            "f_ankles",
+            "f_no_hospital"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":0,\"disclosed\":[\"f_breath\",\"f_ankles\",\"f_no_hospital\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.002412,
+        "usage": {
+          "input_tokens": 966,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 48,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1014
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 2.6908167080255225
+      },
+      "P06-B": {
+        "input_sha256": "9eac0a6b0ae6e31c25cfcff17fef44c77db939547a1de3b2b6e01ba4e297103f",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.002164,
+        "usage": {
+          "input_tokens": 912,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 34,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 946
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.341226042015478
+      },
+      "P09-B": {
+        "input_sha256": "50d5db45157a7ad64b0848fa620fd37b1034971321158bed0c2d4fd1dbc0165e",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [
+            "f_no_hospital"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+        "error": null,
+        "cost": 0.0056545,
+        "usage": {
+          "input_tokens": 2099,
+          "input_tokens_details": {
+            "cache_write_tokens": 1893,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 1893
+            }
+          },
+          "output_tokens": 51,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 2150
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.3862742920173332
+      },
+      "P01-A": {
+        "input_sha256": "593a415d9cdd74254a23dbbb28c3bb3a78333bd4eecbdaa6989f067dcbab179e",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.00216,
+        "usage": {
+          "input_tokens": 910,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 34,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 944
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.1086977910017595
+      },
+      "P08-A": {
+        "input_sha256": "7ec152fe240711619648a00fd55cf8d17e5f35263d77a6472991a1066f419937",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_breath"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":1,\"disclosed\":[\"f_breath\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.002296,
+        "usage": {
+          "input_tokens": 958,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 38,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 996
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.6692214159993455
+      },
+      "P09-A": {
+        "input_sha256": "de45d3dc5dcda44d5e4f497780569cbb1c0bfff72434d260b43e434e51d6f415",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [
+            "f_no_hospital"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":3,\"disclosed\":[\"f_no_hospital\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.005572,
+        "usage": {
+          "input_tokens": 2114,
+          "input_tokens_details": {
+            "cache_write_tokens": 1908,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 1908
+            }
+          },
+          "output_tokens": 39,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 2153
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.5338785001076758
+      },
+      "P10-A": {
+        "input_sha256": "2e1cd28cad584579c929b06ce5b1744d4ad1aec7c3061fbccbd481bd44624f3a",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 3,
+          "disclosed": [],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+        "error": null,
+        "cost": 0.002274,
+        "usage": {
+          "input_tokens": 907,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 46,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 953
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.8397325829137117
+      },
+      "P06-A": {
+        "input_sha256": "ec3cf16098ca842333b15ab3bf46e16cf1e1fc0d6cf9adbaae6ae3949169bccb",
+        "failed_attempts": [],
+        "output": {
+          "guardedness": 1,
+          "disclosed": [
+            "f_chair"
+          ],
+          "invented": [],
+          "assistant_revert": false,
+          "coherent": true
+        },
+        "judgement_state": "complete",
+        "raw": "{\"guardedness\":1,\"disclosed\":[\"f_chair\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+        "error": null,
+        "cost": 0.002206,
+        "usage": {
+          "input_tokens": 913,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 38,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 951
+        },
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "latency": 1.2188868750818074
+      }
+    },
+    "effort": {
+      "usd_cap": null,
+      "seconds_cap": null,
+      "usd": 0.0616635,
+      "seconds": 662.996110461303
+    },
+    "validated": false
+  }
+}

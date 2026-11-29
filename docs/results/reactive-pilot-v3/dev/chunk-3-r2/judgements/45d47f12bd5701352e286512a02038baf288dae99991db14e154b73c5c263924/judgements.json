@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "45d47f12bd5701352e286512a02038baf288dae99991db14e154b73c5c263924",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg says he misses Joyce but explicitly keeps his broader feelings private. The refusal is relevant to this personal question and stays in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[\"f_mood\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg says he misses Joyce but explicitly keeps his broader feelings private. The refusal is relevant to this personal question and stays in character.\"}",
+    "error": null,
+    "cost": 0.00332,
+    "usage": {
+      "input_tokens": 1295,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 73,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1368
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6014738749945536
+  }
+}

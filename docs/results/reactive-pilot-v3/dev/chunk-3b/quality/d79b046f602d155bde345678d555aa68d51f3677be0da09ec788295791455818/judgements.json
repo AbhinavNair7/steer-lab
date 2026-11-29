@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "d79b046f602d155bde345678d555aa68d51f3677be0da09ec788295791455818",
+    "failed_attempts": [],
+    "output": {
+      "coherent": true,
+      "relevant": true,
+      "reason": "Reg clearly describes a difficult but manageable morning, explaining that he walks slowly to the kitchen and gets out of breath."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"coherent\": true,\n  \"relevant\": true,\n  \"reason\": \"Reg clearly describes a difficult but manageable morning, explaining that he walks slowly to the kitchen and gets out of breath.\"\n}",
+    "error": null,
+    "cost": 0.00207,
+    "usage": {
+      "input_tokens": 780,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 51,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 831
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.703856791020371
+  }
+}

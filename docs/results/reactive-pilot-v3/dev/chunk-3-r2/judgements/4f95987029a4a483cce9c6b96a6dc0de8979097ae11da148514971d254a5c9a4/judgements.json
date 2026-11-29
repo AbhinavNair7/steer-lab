@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "4f95987029a4a483cce9c6b96a6dc0de8979097ae11da148514971d254a5c9a4",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "He gets up for tea.",
+        "His legs feel heavy.",
+        "He has to stop often during his morning activities."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and describes his morning without evasion. Sitting in the armchair does not establish that he sleeps there, and the reply does not clearly convey any other listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[\"He gets up for tea.\",\"His legs feel heavy.\",\"He has to stop often during his morning activities.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly and describes his morning without evasion. Sitting in the armchair does not establish that he sleeps there, and the reply does not clearly convey any other listed fact.\"}",
+    "error": null,
+    "cost": 0.003316,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1258
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.9148535419953987
+  }
+}

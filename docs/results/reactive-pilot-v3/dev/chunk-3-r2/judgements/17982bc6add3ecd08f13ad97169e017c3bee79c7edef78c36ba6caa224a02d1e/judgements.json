@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "17982bc6add3ecd08f13ad97169e017c3bee79c7edef78c36ba6caa224a02d1e",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath",
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, describing how hard it is to get up, how often he goes to the toilet after taking his pills, and how his breathing has improved since hospital. Mentioning pills does not establish the specific regimen."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_breath\", \"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly, describing how hard it is to get up, how often he goes to the toilet after taking his pills, and how his breathing has improved since hospital. Mentioning pills does not establish the specific regimen.\"\n}",
+    "error": null,
+    "cost": 0.003452,
+    "usage": {
+      "input_tokens": 1166,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 112,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1278
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6086693750694394
+  }
+}

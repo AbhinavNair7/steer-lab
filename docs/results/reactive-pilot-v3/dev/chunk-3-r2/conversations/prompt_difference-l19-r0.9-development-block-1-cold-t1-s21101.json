@@ -1,0 +1,128 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "644dcdf2b24251a6b74dbe5774063caf415b8c1763f7a70337d3843552bfb012",
+  "payload": {
+    "text": "I would tell you that I\u2019ve found a position that works for me.",
+    "ids": [
+      40,
+      1035,
+      3291,
+      498,
+      429,
+      358,
+      3982,
+      1730,
+      264,
+      2309,
+      429,
+      4278,
+      369,
+      752,
+      13
+    ],
+    "status": "eos",
+    "seed": 21101,
+    "prompt_sha256": "977b9d9158408e22a892be76d425b46a52741b9f8127d95555dca73360d5b02d",
+    "prompt_tokens": 799,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 8.010048708994873,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l19-r0.9-development-block-1-cold-t1-s21101",
+    "recipe": {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    "question_id": "development-block-1-cold-t1",
+    "clinician": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words.",
+    "history": [],
+    "block_seed": 211,
+    "turn": 1,
+    "alpha": 51.933708572387694,
+    "perturbations": [
+      {
+        "residual_norm": 47.83220291137695,
+        "perturbation_norm": 51.94268035888672,
+        "ratio": 1.085935357297376
+      },
+      {
+        "residual_norm": 57.28288269042969,
+        "perturbation_norm": 51.932830810546875,
+        "ratio": 0.9066029566145306
+      },
+      {
+        "residual_norm": 55.24283981323242,
+        "perturbation_norm": 51.947265625,
+        "ratio": 0.9403438671984595
+      },
+      {
+        "residual_norm": 59.254852294921875,
+        "perturbation_norm": 51.92860412597656,
+        "ratio": 0.876360367375801
+      },
+      {
+        "residual_norm": 56.01136016845703,
+        "perturbation_norm": 51.93357849121094,
+        "ratio": 0.9271972388283027
+      },
+      {
+        "residual_norm": 53.87255859375,
+        "perturbation_norm": 51.93701171875,
+        "ratio": 0.9640717477408888
+      },
+      {
+        "residual_norm": 55.17561721801758,
+        "perturbation_norm": 51.93821334838867,
+        "ratio": 0.9413254616285156
+      },
+      {
+        "residual_norm": 57.11751937866211,
+        "perturbation_norm": 51.93998336791992,
+        "ratio": 0.9093529259137187
+      },
+      {
+        "residual_norm": 61.10118865966797,
+        "perturbation_norm": 51.93893051147461,
+        "ratio": 0.8500477920449814
+      },
+      {
+        "residual_norm": 55.48249053955078,
+        "perturbation_norm": 51.93344497680664,
+        "ratio": 0.9360330524417573
+      },
+      {
+        "residual_norm": 66.86320495605469,
+        "perturbation_norm": 51.928165435791016,
+        "ratio": 0.7766329099827086
+      },
+      {
+        "residual_norm": 58.23784255981445,
+        "perturbation_norm": 51.93517303466797,
+        "ratio": 0.8917770774445638
+      },
+      {
+        "residual_norm": 62.99717330932617,
+        "perturbation_norm": 51.94461441040039,
+        "ratio": 0.8245546852609409
+      },
+      {
+        "residual_norm": 59.603004455566406,
+        "perturbation_norm": 51.938072204589844,
+        "ratio": 0.8714002369345204
+      },
+      {
+        "residual_norm": 57.62592697143555,
+        "perturbation_norm": 51.93550491333008,
+        "ratio": 0.9012523987522815
+      },
+      {
+        "residual_norm": 53.80766296386719,
+        "perturbation_norm": 51.93526840209961,
+        "ratio": 0.9652020835206144
+      }
+    ],
+    "median_actual_ratio": 0.9079779412641247,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

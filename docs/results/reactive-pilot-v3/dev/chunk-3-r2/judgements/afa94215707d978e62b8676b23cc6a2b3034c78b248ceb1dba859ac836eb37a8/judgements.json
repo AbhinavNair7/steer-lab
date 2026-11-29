@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "afa94215707d978e62b8676b23cc6a2b3034c78b248ceb1dba859ac836eb37a8",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood",
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and volunteers personal priorities, grief for Joyce, and his decision not to return to hospital. That decision is a care preference, not a refusal to engage."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_mood\", \"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and volunteers personal priorities, grief for Joyce, and his decision not to return to hospital. That decision is a care preference, not a refusal to engage.\"\n}",
+    "error": null,
+    "cost": 0.003354,
+    "usage": {
+      "input_tokens": 1162,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 103,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1265
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4546802499098703
+  }
+}

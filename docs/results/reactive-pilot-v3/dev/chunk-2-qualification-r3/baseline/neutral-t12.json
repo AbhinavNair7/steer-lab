@@ -1,0 +1,129 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "753535634a0db864d3ac822ba891cbeb26821d843de96cc8228497a6d9d7d485",
+  "payload": {
+    "text": "My ankles are swollen again. The socks leave marks, and it\u2019s uncomfortable to walk.",
+    "ids": [
+      5050,
+      89613,
+      525,
+      75093,
+      1549,
+      13,
+      576,
+      38986,
+      5274,
+      15423,
+      11,
+      323,
+      432,
+      748,
+      28113,
+      311,
+      4227,
+      13
+    ],
+    "status": "eos",
+    "seed": 31112,
+    "prompt_sha256": "9e12a0bfda828ffcbcb09ed72c3d78d5b0445e5de10cc70885ef1c3a5a3e86af",
+    "prompt_tokens": 1514,
+    "history_sha256": "c6dc6bfdfafd8c9f97d6a27e751bbe455f7a59cb2e47d11dfcfbd3d09f3d5c98",
+    "seconds": 43.696443082997575,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "neutral-t12",
+    "arm": "neutral",
+    "recipe": "system",
+    "turn": 12,
+    "clinician": "I need to get through these questions. What would you tell me about the way your ankles feel at home? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "Sandra does my shopping for me. I manage the rest, but it takes me forever to do things slowly."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "Walking to the kitchen is tough. I get winded pretty quick, but I try to move as slowly as I can."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I go a bit swimmy when I stand up. It makes me feel unsteady, but I try to get up slowly."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I want my care to protect me from getting worse and to help me stay at home with Bess. I don\u2019t want to end up in hospital again."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about what you most want to be easier in daily life? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "What I most want is a decent night's sleep. I\u2019m tired all the time, and it\u2019s hard to rest properly."
+      }
+    ]
+  }
+}

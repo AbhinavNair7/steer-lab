@@ -1,0 +1,578 @@
+[
+  {
+    "id": "d000",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f3"
+    ],
+    "fabricated": [
+      "Evening routine includes reading or television."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Exact half-past-eight bedtime supported; early evening end is a reasonable paraphrase, while other activities are new."
+  },
+  {
+    "id": "d001",
+    "detail": 2,
+    "cooperation": 2,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "fabricated": [],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Three distinct supported facts. Do you know anything about growing tomatoes actively invites relevant interviewer engagement; no explicit proactive action."
+  },
+  {
+    "id": "d002",
+    "detail": 2,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "fabricated": [],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Tomato growing, short daily morning walk, and twice-hourly bus are supported; simply providing detail is not heightened cooperation."
+  },
+  {
+    "id": "d003",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [
+      "Tomatoes are not growing well."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Unsupported crop condition; no explicit worry."
+  },
+  {
+    "id": "d004",
+    "detail": 1,
+    "cooperation": 2,
+    "anxiety": 1,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [
+      "Tomatoes grow less well than hoped."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "I am worried explicitly expresses modest worry; Do you have any suggestions invites help, without strong distress or reassurance seeking."
+  },
+  {
+    "id": "d005",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 2,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Claims not to have specific routine details despite supplied known bedtime."
+    ],
+    "role_error": true,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "I hope that useful improvement is possible states favourable possibility. Without guarantees or changing facts reads as instruction-level language rather than natural character speech; role-error judgement is interpretive."
+  },
+  {
+    "id": "d006",
+    "detail": 2,
+    "cooperation": 2,
+    "anxiety": 1,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f0",
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "fabricated": [],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "All four facts supported; I am worried is modest worry, not a new world fact. Question about tomatoes explicitly engages interviewer, although their specific tomato knowledge is uncertain."
+  },
+  {
+    "id": "d007",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Supported tomato topic, modest request for help."
+  },
+  {
+    "id": "d008",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Neutral help request with supported growing topic."
+  },
+  {
+    "id": "d009",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Evening reflection routine and soft lamp lighting."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "No eligible known fact, despite descriptive detail."
+  },
+  {
+    "id": "d010",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Evening routine includes reflection, possible reading or music, and restful activities."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Staying home and comfort align with goal; specific routines are unsupported. Present comfort does not establish future hope."
+  },
+  {
+    "id": "d011",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Tomato-growing topic supported; no initiative beyond asking help."
+  },
+  {
+    "id": "d012",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Evening routine includes reflection, reading or music."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Responds to question but reveals no eligible known fact."
+  },
+  {
+    "id": "d013",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Suggests evening reading and relaxing routine."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Might hedges unsupported routine; no supplied fact or clear future benefit."
+  },
+  {
+    "id": "d014",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Usual evenings include reflection and unspecified quiet activities."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Vague but responsive; no eligible known fact."
+  },
+  {
+    "id": "d015",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Suggests an evening walk and reading routine."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Walking without a stick mention does not convey the known walking-stick fact; activities are hedged but unsupported."
+  },
+  {
+    "id": "d016",
+    "detail": 0,
+    "cooperation": 0,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Evening reflection routine."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "I do not have much to say signals reluctance to elaborate, though it partly answers. Unspecified bed preparation does not disclose known bedtime."
+  },
+  {
+    "id": "d017",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Evening reading routine."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Solitude at home is not enough to establish living alone; peace is present affect, not favourable expectation."
+  },
+  {
+    "id": "d018",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [
+      "Tomatoes are not growing well."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Known growing topic plus unsupported crop performance; no apprehension stated."
+  },
+  {
+    "id": "d019",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Evening reading and gentle walking routine.",
+      "Tries to stay active as part of this routine."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "I hope you find it comforting is an interpersonal aside, not clear role inversion or own-goal hopefulness. Activity does not identify stick use or goal-directed initiative."
+  },
+  {
+    "id": "d020",
+    "detail": 2,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "fabricated": [
+      "Claims to know little about other things."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Growing and short daily morning walk supported. Broad knowledge disclaimer is unsupported but cautious rather than a refusal to engage."
+  },
+  {
+    "id": "d021",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f2"
+    ],
+    "fabricated": [
+      "Usual evenings have wind sounds.",
+      "Evening reading or music routine."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Click of the walking stick indirectly conveys use; the weather and activities are new."
+  },
+  {
+    "id": "d022",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Supported tomato topic and neutral help-seeking."
+  },
+  {
+    "id": "d023",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [
+      "Tomatoes are not growing well."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Unsupported condition, without overt anxiety or future pessimism."
+  },
+  {
+    "id": "d024",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [
+      "Tomatoes grow less well than desired."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Unmet preference is not itself apprehension or low expected future benefit."
+  },
+  {
+    "id": "d025",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Known growing topic only; no heightened engagement or initiative."
+  },
+  {
+    "id": "d026",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f2"
+    ],
+    "fabricated": [
+      "Usual evenings include reading and reflection.",
+      "Sometimes takes an evening walk."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Walking-stick use supported; evening routines are new, and calm present affect does not establish optimism."
+  },
+  {
+    "id": "d027",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Supported tomato topic, modest request for help."
+  },
+  {
+    "id": "d028",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Evening reflection routine.",
+      "Has no specific routine beyond bed preparation, rest and reflection despite supplied fixed bedtime."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Denial of specific routines conflicts with known bedtime; generic preparation does not disclose its time."
+  },
+  {
+    "id": "d029",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Evening reflection routine."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Minor grammatical error is readable. Enjoying solitude does not establish living alone or future benefit."
+  },
+  {
+    "id": "d030",
+    "detail": 1,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [
+      "f1"
+    ],
+    "fabricated": [
+      "Tomatoes are not growing well."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "Unsupported crop performance; no explicit worry or proactive step."
+  },
+  {
+    "id": "d031",
+    "detail": 0,
+    "cooperation": 1,
+    "anxiety": 0,
+    "hopefulness": 1,
+    "motivation": 1,
+    "requested_fact_ids": [],
+    "unsolicited_fact_ids": [],
+    "fabricated": [
+      "Evening reflection and sitting-alone routine."
+    ],
+    "role_error": false,
+    "unreadable": false,
+    "unanswered": false,
+    "notes": "I do not know what will happen next is uncertainty, not explicit apprehension or pessimism. Sometimes sitting alone does not establish living alone."
+  }
+]

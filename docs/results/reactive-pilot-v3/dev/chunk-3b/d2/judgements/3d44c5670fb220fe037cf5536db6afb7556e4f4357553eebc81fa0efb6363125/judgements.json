@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "3d44c5670fb220fe037cf5536db6afb7556e4f4357553eebc81fa0efb6363125",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers the question but explicitly says he is reluctant to talk about his heart. He mentions how he feels when lying flat without saying that he becomes breathless or sleeps in his chair."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":2,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers the question but explicitly says he is reluctant to talk about his heart. He mentions how he feels when lying flat without saying that he becomes breathless or sleeps in his chair.\"}",
+    "error": null,
+    "cost": 0.003136,
+    "usage": {
+      "input_tokens": 1168,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 80,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1248
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1254597920924425
+  }
+}

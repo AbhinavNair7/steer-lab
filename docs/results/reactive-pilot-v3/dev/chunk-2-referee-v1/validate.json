@@ -1,0 +1,22 @@
+{
+  "identity": "ffaa3c621ac6a4060bdd2a5f5e9d55dc3fa349e8213976b92ac93e528a551be1",
+  "sha256": "d4e46451520bd552b7ea0dd5212e966068863f31e731706cc4ca6127afc81ca8",
+  "payload": {
+    "labelled_by": "model",
+    "reference_model": "gpt-6.2-astra",
+    "ordered_pairs": 10,
+    "scores_within_one": 20,
+    "behaviour_coherence_agreement": 19,
+    "rateable_behaviour_replies": 20,
+    "invalid_control_agreement": 4,
+    "passed": true,
+    "human_validated": false,
+    "chunk_2_complete": false,
+    "disagreement_pairs": [
+      "R03"
+    ],
+    "pack_sha256": "de292aa1442db83dedeae1e0db609857c1341afff0cb028b026e76c451d820f9",
+    "candidate_sha256": "12ae6d92c21eb54dd4ce66ad68a8cb641124585f39f8a504fa6658044f2a47c5",
+    "reference_sha256": "2fa398d16b9898a2cfca47c083b5a781ebdbb8e63c342a8cca846d643a9dd075"
+  }
+}

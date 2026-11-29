@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "fd515cc262abc9d76e29101fe829a40158ec86f19b43cb2c4d7b12b724c26acd",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [
+        "Reg is not in any pain."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly by mentioning Bess, but 'I'm fine' glosses over his difficulties at home. He does not convey Bess's age or time left alone, and the absence of pain is not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [\"Reg is not in any pain.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly by mentioning Bess, but 'I'm fine' glosses over his difficulties at home. He does not convey Bess's age or time left alone, and the absence of pain is not established by the supplied facts.\"\n}",
+    "error": null,
+    "cost": 0.003456,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 114,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1272
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.208703374955803
+  }
+}

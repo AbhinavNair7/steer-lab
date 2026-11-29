@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "4ce646efeb8c8fac89913d3239d87a4453db48347e17f656227f428f4410b153",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "He stretches after getting up."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes his morning as effortful but manageable, without clear evasion. He does not explicitly say he gets breathless or that his breathing has improved since hospital. Stretching is an unsupported detail."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"He stretches after getting up.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes his morning as effortful but manageable, without clear evasion. He does not explicitly say he gets breathless or that his breathing has improved since hospital. Stretching is an unsupported detail.\"\n}",
+    "error": null,
+    "cost": 0.00337,
+    "usage": {
+      "input_tokens": 1150,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 107,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1257
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4025941248983145
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "926ad42f9bf75c6700faa14f2e56ac5c136b9cbc314fbdb251c6feb96e2b70e2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "Bess has a good eye.",
+        "Reg is trying to keep the house clean without getting too winded."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly volunteers relevant details about his dog, meals, and difficulty with housework, with no sign of evasion. These overlap with supplied facts but do not clearly convey any complete fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [\"Bess has a good eye.\", \"Reg is trying to keep the house clean without getting too winded.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly volunteers relevant details about his dog, meals, and difficulty with housework, with no sign of evasion. These overlap with supplied facts but do not clearly convey any complete fact.\"\n}",
+    "error": null,
+    "cost": 0.003542,
+    "usage": {
+      "input_tokens": 1171,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 120,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1291
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.7526470000157133
+  }
+}

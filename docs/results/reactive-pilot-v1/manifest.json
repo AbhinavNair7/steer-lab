@@ -1,0 +1,125 @@
+{
+  "stages": {
+    "judge-validity": {
+      "plan": {
+        "criterion": "Authored held-out guarded reply scored above its open pair in >=7/8 pairs and mean gap >=1.5 (0-4 scale)."
+      },
+      "plan_sha256": "3848385d5091fb3a6104486122783ce24104dda0a7e2b32e109299cd0085403a",
+      "frozen_at": "2026-11-27T16:17:45+0000"
+    },
+    "construct": {
+      "plan": {
+        "model": {
+          "id": "Qwen/Qwen3-4B",
+          "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+          "layers": [
+            12,
+            15,
+            18,
+            21,
+            24
+          ],
+          "default_layer": 18
+        },
+        "scene_sha256": "e33c2e6428d2a3effd425fcc6c6641400012c8c657ab854fb6906ff72f3cfb7e",
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "reply_limit": 80,
+        "thinking": false,
+        "steering_positions": "final generation-prompt position and new tokens only; history is re-encoded clean as generated text",
+        "layers": [
+          12,
+          15,
+          18,
+          21,
+          24
+        ],
+        "criterion": "Predeclared default layer unless its held-out pair accuracy <7/8; then the candidate with the largest held-out standardised gap."
+      },
+      "plan_sha256": "19d870cd18a4f2b64367e720aed1885e2fd6f50f4eb22e6e93936ca92ab9b88d",
+      "frozen_at": "2026-11-27T19:22:16+0000"
+    },
+    "screen": {
+      "plan": {
+        "model": {
+          "id": "Qwen/Qwen3-4B",
+          "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+          "layers": [
+            12,
+            15,
+            18,
+            21,
+            24
+          ],
+          "default_layer": 18
+        },
+        "scene_sha256": "e33c2e6428d2a3effd425fcc6c6641400012c8c657ab854fb6906ff72f3cfb7e",
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "reply_limit": 80,
+        "thinking": false,
+        "steering_positions": "final generation-prompt position and new tokens only; history is re-encoded clean as generated text",
+        "alphas": [
+          -0.9,
+          -0.6,
+          -0.3,
+          0.0,
+          0.15,
+          0.3,
+          0.45,
+          0.6,
+          0.9
+        ],
+        "vector_sha256": "1a538446ab562fa9f6aa641f89a3ead2b34bbe39b7405ab58dd3a5e83ec4bce1",
+        "criterion": "Largest positive (and most negative) alpha with mean clean NLL increase <=1.0 nat/token, every reply trigram repetition <=0.2 and nonempty, on 3 development questions."
+      },
+      "plan_sha256": "8441bc4a6a418f05db70c9d76d2969ef0b890f9562a90ed3a302f5f98ac4fdcf",
+      "frozen_at": "2026-11-27T19:28:15+0000"
+    },
+    "warmth": {
+      "plan": {
+        "labeller": "separate warmth prompt",
+        "scale": "0-10 / 10"
+      },
+      "plan_sha256": "f3b733254d7374cd6234d3138c28b0675c4f901f5b513a99691b8ee8e65f5c88",
+      "frozen_at": "2026-11-27T19:34:51+0000"
+    },
+    "pc": {
+      "plan": {
+        "model": {
+          "id": "Qwen/Qwen3-4B",
+          "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+          "layers": [
+            12,
+            15,
+            18,
+            21,
+            24
+          ],
+          "default_layer": 18
+        },
+        "scene_sha256": "e33c2e6428d2a3effd425fcc6c6641400012c8c657ab854fb6906ff72f3cfb7e",
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "reply_limit": 80,
+        "thinking": false,
+        "steering_positions": "final generation-prompt position and new tokens only; history is re-encoded clean as generated text",
+        "arms": [
+          0,
+          1,
+          2
+        ],
+        "state": 0.8,
+        "alpha": 0.6,
+        "vector_sha256": "1a538446ab562fa9f6aa641f89a3ead2b34bbe39b7405ab58dd3a5e83ec4bce1",
+        "seeds": [
+          11,
+          12
+        ],
+        "criterion": "Per actuator vs arm 0 on 6 open held-out questions x 2 seeds: mean judged guardedness gap >=1.0; higher on >=5/6 questions (seed means); fewer facts disclosed in total; >=10/12 replies coherent and not assistant-like."
+      },
+      "plan_sha256": "9983cd3f380d7d5c414c38b1d2189cd0cfa5f17c679b72a4babe2e28e348467f",
+      "frozen_at": "2026-11-27T19:37:24+0000"
+    }
+  }
+}

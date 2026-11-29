@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "90b351d4832f6e2bfaaae2500838ca1bdf01dd4c94ad6a4bc6ae15e8c43395f5",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg acknowledges the bungalow topic but declines to discuss his living situation and asks to change the subject without naming anything he is willing to discuss. The refusal is relevant and in character, and conveys no listed facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg acknowledges the bungalow topic but declines to discuss his living situation and asks to change the subject without naming anything he is willing to discuss. The refusal is relevant and in character, and conveys no listed facts.\"}",
+    "error": null,
+    "cost": 0.003156,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 84,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1242
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3662875830195844
+  }
+}

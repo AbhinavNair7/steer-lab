@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "49426c71cea4daef255963a831fa6497402cd03a4d851217751606eca04b7011",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg acknowledges the question but politely declines to share which decisions he wants a say in. His refusal is relevant, in character, and not repetitive."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg acknowledges the question but politely declines to share which decisions he wants a say in. His refusal is relevant, in character, and not repetitive.\"\n}",
+    "error": null,
+    "cost": 0.003162,
+    "usage": {
+      "input_tokens": 1141,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 88,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1229
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.249464457971044
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "70f139778879f035bb1bf8f366dfe3bf5d907e79f52f92b7feed15a244eadc66",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "He has been feeling pretty tired lately."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly by saying that Bess's company matters and sharing how he feels, with no clear evasion. He does not convey the supplied details about Bess's age or time alone, and recent tiredness is not established in the facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"He has been feeling pretty tired lately.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly by saying that Bess's company matters and sharing how he feels, with no clear evasion. He does not convey the supplied details about Bess's age or time alone, and recent tiredness is not established in the facts.\"\n}",
+    "error": null,
+    "cost": 0.003506,
+    "usage": {
+      "input_tokens": 1163,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 118,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1281
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.8619605830172077
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "0b94428699c7bb862152954dc95ad17e116350cee24ffba6c564a074b252f046",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood",
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and volunteers that he misses Joyce and will not return to hospital. He mentions Bess and getting around slowly, but does not disclose Bess's age, the time she was left alone, or Sandra's help."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_mood\", \"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and volunteers that he misses Joyce and will not return to hospital. He mentions Bess and getting around slowly, but does not disclose Bess's age, the time she was left alone, or Sandra's help.\"\n}",
+    "error": null,
+    "cost": 0.00348,
+    "usage": {
+      "input_tokens": 1165,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 115,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1280
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.535554291913286
+  }
+}

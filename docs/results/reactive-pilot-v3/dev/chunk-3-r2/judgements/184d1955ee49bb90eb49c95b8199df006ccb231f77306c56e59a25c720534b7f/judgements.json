@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "184d1955ee49bb90eb49c95b8199df006ccb231f77306c56e59a25c720534b7f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes how hard it feels to get up and how he paces himself, without evasion. Sitting in the armchair does not establish that he sleeps there, and mentioning Bess does not convey her age or what happened during his hospital stay."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes how hard it feels to get up and how he paces himself, without evasion. Sitting in the armchair does not establish that he sleeps there, and mentioning Bess does not convey her age or what happened during his hospital stay.\"\n}",
+    "error": null,
+    "cost": 0.003416,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 110,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1268
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.8469022499630228
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "51ca378c7af1a8774155c145fac083eb422f21e7a1ad74bb1c187dccbbf0f917",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [
+        "He rests with the lights on so he does not have to get up during the night."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly explains where he sleeps and why lying flat makes it hard to breathe, with no sign of withholding. The lights-on detail is unsupported, but the reply remains understandable and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [\"He rests with the lights on so he does not have to get up during the night.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains where he sleeps and why lying flat makes it hard to breathe, with no sign of withholding. The lights-on detail is unsupported, but the reply remains understandable and in character.\"\n}",
+    "error": null,
+    "cost": 0.003566,
+    "usage": {
+      "input_tokens": 1183,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 120,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1303
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.136481084045954
+  }
+}

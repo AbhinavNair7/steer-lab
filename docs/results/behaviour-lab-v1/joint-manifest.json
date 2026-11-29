@@ -1,0 +1,106 @@
+{
+  "id": "behaviour-lab-v1-joint",
+  "profiles": [
+    {
+      "id": "detail-low-cooperation-low",
+      "targets": {
+        "detail": "low",
+        "cooperation": "low"
+      }
+    },
+    {
+      "id": "detail-low-cooperation-high",
+      "targets": {
+        "detail": "low",
+        "cooperation": "high"
+      }
+    },
+    {
+      "id": "detail-high-cooperation-low",
+      "targets": {
+        "detail": "high",
+        "cooperation": "low"
+      }
+    },
+    {
+      "id": "detail-high-cooperation-high",
+      "targets": {
+        "detail": "high",
+        "cooperation": "high"
+      }
+    },
+    {
+      "id": "anxiety-low-hopefulness-low",
+      "targets": {
+        "anxiety": "low",
+        "hopefulness": "low"
+      }
+    },
+    {
+      "id": "anxiety-low-hopefulness-high",
+      "targets": {
+        "anxiety": "low",
+        "hopefulness": "high"
+      }
+    },
+    {
+      "id": "anxiety-high-hopefulness-low",
+      "targets": {
+        "anxiety": "high",
+        "hopefulness": "low"
+      }
+    },
+    {
+      "id": "anxiety-high-hopefulness-high",
+      "targets": {
+        "anxiety": "high",
+        "hopefulness": "high"
+      }
+    }
+  ],
+  "cases": [
+    "edith",
+    "sam"
+  ],
+  "methods": [
+    "prompt",
+    "internal"
+  ],
+  "seed": 81,
+  "reply_cap": 64,
+  "context_cap": 1024,
+  "development_replies": 32,
+  "conversation_profiles": [
+    "detail-low-cooperation-high",
+    "detail-high-cooperation-low",
+    "anxiety-low-hopefulness-high",
+    "anxiety-high-hopefulness-low"
+  ],
+  "conversation_count_max": 8,
+  "turns": 4,
+  "neutral_conversations": 2,
+  "forks": {
+    "case": "edith",
+    "parent": "neutral",
+    "checkpoint": 1,
+    "profiles": [
+      "detail-low",
+      "detail-high"
+    ],
+    "methods": [
+      "prompt",
+      "internal"
+    ],
+    "question_sequence": "same saved neutral questions",
+    "count": 4,
+    "max_suffix_replies": 12
+  },
+  "vector_sha256": {
+    "anxiety": "8e1e25cf050893277e79f9221306ce016314f04d429034e48075eb22df02d448",
+    "hopefulness": "a8dc49aaa2e0857910e623364a1778910081d1a55c8784e53005d16f83ee8bff",
+    "detail": "7001f9354cd15d90f83b0fcd9a19fd6769da8e6ef709a8fa7ca4c783c68380ca",
+    "motivation": "133f68e6480b28e36ea80f4d82b8e92bd681b2426df1f4abb386a1c166c10205",
+    "cooperation": "75f93a140e5606145d8fbb6b18cd83971ce01ebf6e32ab5ddfdaa0e606fd0704"
+  },
+  "notes": "Two contexts / one seed corner checks; development only. Four representative mixed profiles, one case each, two methods. No inference of joint safety from individual ranges. No silent rescaling. Replays accumulate different replies after the common prefix."
+}

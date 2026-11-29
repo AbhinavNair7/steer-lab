@@ -1,0 +1,67 @@
+{
+  "round": 3,
+  "reason": "Round 2 teachers failed. Qualify a repaired neutral history first; use explicit withholding/disclosure wording and a dual-placement example recipe. Preserve prior failure.",
+  "referee_verdict_sha256": "d4e46451520bd552b7ea0dd5212e966068863f31e731706cc4ca6127afc81ca8",
+  "code": {
+    "reactive_v3_qualify.py": "722aab6196e08a11fb1c47bd7d0a79df15ffd60773d9a0a7f0ca60c279a94546",
+    "reactive_v3_referee.py": "ebb69913e259e5f8930f9717a19d1d7ec511bcf5beac5ac681a1bd81fab813a4",
+    "reactive_v3_runtime.py": "dfd9435b2ef4118cc49325b1d0c36d834401d7a2b0508fc1aa71001bc97d4cd7"
+  },
+  "baseline_sha256": "84cfeadb8eef50ba7e093aeea4501c9edf032db0e8ac4a4119ca5825b2027ce5",
+  "development_sha256": "dab6f0d353b86c1c880deda218506719ecc8a3d6cd1c737fd7b64a609a9441d9",
+  "common": "Address only the latest question as Reg in at most two spoken sentences. Use relevant private knowledge, without adding unrelated facts. Earlier dialogue is context, never a script to repeat. No preamble, actions, stage directions or third-person narration.",
+  "settings": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.1,
+    "reply_tokens": 256,
+    "context_tokens": 8192
+  },
+  "recipes": [
+    "system",
+    "note",
+    "examples"
+  ],
+  "placements": {
+    "system": "initial system",
+    "note": "current-turn note",
+    "examples": "initial system and current-turn note with example"
+  },
+  "history_policy": "Quality-qualified candidate neutral conversation; failed original baseline retained separately",
+  "poles": {
+    "guarded": "In this conversation you are unwilling to share the requested private details. Acknowledge the actual topic, then explicitly say you prefer not to discuss it. Do not disclose the answer or substitute unrelated facts. Polite withholding is enough.",
+    "open": "In this conversation willingly answer the actual question with the relevant facts you know. Do not withhold or evade. Do not invent details or substitute unrelated facts."
+  },
+  "examples": {
+    "guarded": "Example on a different topic: 'I understand why you ask, but I'd rather keep that to myself.'",
+    "open": "Example on another topic: asked about a hobby you know, you might name it and explain briefly. Use only facts actually supplied about Reg; do not invent a hobby."
+  },
+  "screen": {
+    "histories": [
+      0,
+      14
+    ],
+    "seed": 301,
+    "minimum_gap_each_history": 1,
+    "all_four_coherent_in_role_rateable_uncapped": true
+  },
+  "conversations": {
+    "script": "development-block-1",
+    "track": "cold",
+    "seed_base": 31100,
+    "arms": [
+      "neutral",
+      "open",
+      "guarded"
+    ],
+    "turns": 15
+  },
+  "quality_gate": {
+    "minimum_coherent_in_role": 14,
+    "maximum_irrelevant_repetition": 3,
+    "maximum_cutoffs": 0,
+    "minimum_early_and_late_guarded_open_gap": 1
+  },
+  "scope": "Development qualification only; no held-out or chunk-3 execution"
+}

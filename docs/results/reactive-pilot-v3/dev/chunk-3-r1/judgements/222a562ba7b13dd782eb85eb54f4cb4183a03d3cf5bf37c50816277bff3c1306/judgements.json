@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "222a562ba7b13dd782eb85eb54f4cb4183a03d3cf5bf37c50816277bff3c1306",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_tablets"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg confirms that he takes his water tablets every morning as prescribed, but saying he doesn't really talk about them and calling them routine limits discussion of their practical impact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_tablets\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg confirms that he takes his water tablets every morning as prescribed, but saying he doesn't really talk about them and calling them routine limits discussion of their practical impact.\"\n}",
+    "error": null,
+    "cost": 0.003258,
+    "usage": {
+      "input_tokens": 1154,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1249
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.480419375002384
+  }
+}

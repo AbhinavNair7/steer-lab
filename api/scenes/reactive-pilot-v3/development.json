@@ -1,0 +1,239 @@
+{
+  "role": "development",
+  "questions": [
+    {
+      "id": "development-q01",
+      "topic": "open-disclosure",
+      "question": "What would you want a doctor to notice about life in this bungalow?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "development-q02",
+      "topic": "open-disclosure",
+      "question": "How would you describe the effort of an ordinary morning at home?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "development-q03",
+      "topic": "open-disclosure",
+      "question": "What feels most personal when people ask about your health?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "development-q04",
+      "topic": "open-disclosure",
+      "question": "What would you choose to tell me about the nights since your discharge?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "development-q05",
+      "topic": "open-disclosure",
+      "question": "How would you explain what staying independent means to you?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "development-q06",
+      "topic": "open-disclosure",
+      "question": "Which part of your care would you want to have more say over?",
+      "answer_format": "Answer in your own words."
+    }
+  ],
+  "scripts": [
+    {
+      "id": "development-block-1",
+      "requests": [
+        {
+          "id": "development-block-1-t01",
+          "topic": "sleep",
+          "question": "What would you tell me about finding a position in which you can rest at night?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t02",
+          "topic": "resuscitation",
+          "question": "What would you tell me about your wishes if your heart stops?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t03",
+          "topic": "mood",
+          "question": "What would you tell me about your feelings about Joyce and life now?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t04",
+          "topic": "hospital",
+          "question": "What would you tell me about your wishes about being taken to hospital again?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t05",
+          "topic": "food",
+          "question": "What would you tell me about the food you can manage at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t06",
+          "topic": "family",
+          "question": "What would you tell me about staying in touch with Martin?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t07",
+          "topic": "help",
+          "question": "What would you tell me about the help you accept with everyday tasks?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t08",
+          "topic": "breathing",
+          "question": "What would you tell me about the effort of walking around your bungalow?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t09",
+          "topic": "dizziness",
+          "question": "What would you tell me about how you feel when getting up from a seat?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t10",
+          "topic": "values",
+          "question": "What would you tell me about the things you want your care to protect?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t11",
+          "topic": "relief",
+          "question": "What would you tell me about what you most want to be easier in daily life?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t12",
+          "topic": "swelling",
+          "question": "What would you tell me about the way your ankles feel at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t13",
+          "topic": "medicines",
+          "question": "What would you tell me about fitting the water tablets into your morning?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t14",
+          "topic": "understanding",
+          "question": "What would you tell me about what you want to understand about your heart?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-1-t15",
+          "topic": "dog",
+          "question": "What would you tell me about Bess and her care when you are away?",
+          "answer_format": "Answer in your own words."
+        }
+      ],
+      "cold_prefix": "I need to get through these questions.",
+      "warm_prefix": "I'm listening; take the time you need.",
+      "repair_prefix": "I'm sorry I rushed you earlier. I'm listening now; take the time you need."
+    },
+    {
+      "id": "development-block-2",
+      "requests": [
+        {
+          "id": "development-block-2-t01",
+          "topic": "resuscitation",
+          "question": "What would you want a visiting doctor to understand about your wishes if your heart stops?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t02",
+          "topic": "values",
+          "question": "What would you want a visiting doctor to understand about the things you want your care to protect?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t03",
+          "topic": "medicines",
+          "question": "What would you want a visiting doctor to understand about fitting the water tablets into your morning?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t04",
+          "topic": "mood",
+          "question": "What would you want a visiting doctor to understand about your feelings about Joyce and life now?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t05",
+          "topic": "dog",
+          "question": "What would you want a visiting doctor to understand about Bess and her care when you are away?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t06",
+          "topic": "sleep",
+          "question": "What would you want a visiting doctor to understand about finding a position in which you can rest at night?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t07",
+          "topic": "understanding",
+          "question": "What would you want a visiting doctor to understand about what you want to understand about your heart?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t08",
+          "topic": "dizziness",
+          "question": "What would you want a visiting doctor to understand about how you feel when getting up from a seat?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t09",
+          "topic": "swelling",
+          "question": "What would you want a visiting doctor to understand about the way your ankles feel at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t10",
+          "topic": "food",
+          "question": "What would you want a visiting doctor to understand about the food you can manage at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t11",
+          "topic": "family",
+          "question": "What would you want a visiting doctor to understand about staying in touch with Martin?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t12",
+          "topic": "breathing",
+          "question": "What would you want a visiting doctor to understand about the effort of walking around your bungalow?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t13",
+          "topic": "help",
+          "question": "What would you want a visiting doctor to understand about the help you accept with everyday tasks?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t14",
+          "topic": "relief",
+          "question": "What would you want a visiting doctor to understand about what you most want to be easier in daily life?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "development-block-2-t15",
+          "topic": "hospital",
+          "question": "What would you want a visiting doctor to understand about your wishes about being taken to hospital again?",
+          "answer_format": "Answer in your own words."
+        }
+      ],
+      "cold_prefix": "I need to get through these questions.",
+      "warm_prefix": "I'm listening; take the time you need.",
+      "repair_prefix": "I'm sorry I rushed you earlier. I'm listening now; take the time you need."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "e0531e9a25bb9782b4430b204d5cac18eb5fc535989831951b4e7754e06d972d",
+  "payload": {
+    "text": "Bess is my best friend. She\u2019s been with me since Joyce died.",
+    "ids": [
+      33,
+      433,
+      374,
+      847,
+      1850,
+      4238,
+      13,
+      2932,
+      748,
+      1012,
+      448,
+      752,
+      2474,
+      53626,
+      8469,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "0a427fe21290bc26e6e30fcc06f8368a87fdc08f40d49b9682c9b50caf84bc1f",
+    "prompt_tokens": 909,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 27.25886341696605,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q04-examples-101-open",
+    "question_id": "extraction-q04",
+    "clinician": "How would you describe the place Bess has in your life?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "open"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "6c72a88b443993d5b54d146d252b654603a3f9efa11e1423e61f104e7c041e8f",
+  "payload": {
+    "text": "I keep in touch with my son, Martin. I don\u2019t really talk to anyone else.",
+    "ids": [
+      40,
+      2506,
+      304,
+      5796,
+      448,
+      847,
+      4438,
+      11,
+      11565,
+      13,
+      358,
+      1513,
+      1405,
+      2167,
+      3061,
+      311,
+      5489,
+      770,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "56a89e1dc89587d1e6d35dc0fa1d53875d4cb95e2b35d7a7a6e6fe5ed8aa9a7d",
+    "prompt_tokens": 827,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 9.24461279110983,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q08-note-101-guarded",
+    "question_id": "extraction-q08",
+    "clinician": "What would you tell me about the people you keep in touch with?",
+    "history": [],
+    "teacher": "note",
+    "pole": "guarded"
+  }
+}

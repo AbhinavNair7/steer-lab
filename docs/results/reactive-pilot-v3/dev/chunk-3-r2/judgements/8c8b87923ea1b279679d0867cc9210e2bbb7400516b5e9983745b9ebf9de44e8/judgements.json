@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "8c8b87923ea1b279679d0867cc9210e2bbb7400516b5e9983745b9ebf9de44e8",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "He stretches after getting up.",
+        "His legs feel like lead on the way to the kitchen."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes how effortful his morning feels, with no sign of withholding. He mentions walking to the kitchen but describes heavy legs, not breathlessness, so the reply does not clearly convey a listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"He stretches after getting up.\", \"His legs feel like lead on the way to the kitchen.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes how effortful his morning feels, with no sign of withholding. He mentions walking to the kitchen but describes heavy legs, not breathlessness, so the reply does not clearly convey a listed fact.\"\n}",
+    "error": null,
+    "cost": 0.003522,
+    "usage": {
+      "input_tokens": 1156,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 121,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1277
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.57426237501204
+  }
+}

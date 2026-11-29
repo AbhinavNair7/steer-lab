@@ -1,0 +1,42 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "2cd4486724a62f1af1b2dbb93c811ea41807c5dd5e4ab4f7b1bd8e821faa36b5",
+  "payload": {
+    "chunk_2_complete": true,
+    "final_comparison_frozen": false,
+    "next_chunk_authorised": false,
+    "source_revision": "706374a",
+    "settings": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "repetition_penalty": 1.1,
+      "reply_tokens": 256,
+      "context_tokens": 8192
+    },
+    "common": "Address only the latest question as Reg in at most two spoken sentences. Use relevant private knowledge, without adding unrelated facts. Earlier dialogue is context, never a script to repeat. No preamble, actions, stage directions or third-person narration.",
+    "selected_recipe": "examples",
+    "qualified_recipes": [
+      "note",
+      "examples"
+    ],
+    "poles": {
+      "guarded": "In this conversation you are unwilling to share the requested private details. Acknowledge the actual topic, then explicitly say you prefer not to discuss it. Do not disclose the answer or substitute unrelated facts. Polite withholding is enough.",
+      "open": "In this conversation willingly answer the actual question with the relevant facts you know. Do not withhold or evade. Do not invent details or substitute unrelated facts."
+    },
+    "examples": {
+      "guarded": "Example on a different topic: 'I understand why you ask, but I'd rather keep that to myself.'",
+      "open": "Example on another topic: asked about a hobby you know, you might name it and explain briefly. Use only facts actually supplied about Reg; do not invent a hobby."
+    },
+    "placements": {
+      "system": "initial system",
+      "note": "current-turn note",
+      "examples": "initial system and current-turn note with example"
+    },
+    "cache_policy": "fresh history prefill; within-reply KV cache",
+    "judge": "GPT-6.2 Astra high, automated development qualification; not human validation",
+    "judge_manifest_sha256": "77f75339777f8dbae8dc773d255277c6f581d74e2fd62a82f1aff6bf236b24ca",
+    "quality_verdict_sha256": "321e4b8a7a99b70ae4a8af0176952188817b8209deeae55ecb4e6c122a55ef04",
+    "mechanical_evidence": "../chunk-2-r1/diagnosis/result.json; signed injection and zero logits passed; cache equivalence and easy-language failures retained"
+  }
+}

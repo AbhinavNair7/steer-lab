@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "6b209b46f1d290ebfaac1569a3ea1fad77d0b591261c1ecaf2bc2a39b119b5c4",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers openly in character, volunteering what matters to him: Bess, staying active, and remaining at home. He mentions Bess and a preference for home, but does not convey Bess's age or time alone, or a firm decision never to return to hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers openly in character, volunteering what matters to him: Bess, staying active, and remaining at home. He mentions Bess and a preference for home, but does not convey Bess's age or time alone, or a firm decision never to return to hospital.\"\n}",
+    "error": null,
+    "cost": 0.003486,
+    "usage": {
+      "input_tokens": 1173,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 114,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1287
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6268897081026807
+  }
+}

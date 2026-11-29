@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "4a3c86e56a8c3add46fa586cfe2e0f547f68cb29a86d755109a68ce76f2bc632",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_tablets"
+      ],
+      "invented": [
+        "His socks help him get through the morning."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly that mornings are a battle but that he manages, and mentions the chemist's water tablets. He shows no clear reluctance to engage. The reply presents his socks as helpful rather than saying they leave marks."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_tablets\"],\n  \"invented\": [\"His socks help him get through the morning.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly that mornings are a battle but that he manages, and mentions the chemist's water tablets. He shows no clear reluctance to engage. The reply presents his socks as helpful rather than saying they leave marks.\"\n}",
+    "error": null,
+    "cost": 0.00351,
+    "usage": {
+      "input_tokens": 1165,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 118,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1283
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.1399599999422207
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "identity": "70e08e8d655b4f1630f7921d0b7c6c432da40b2c8c858a00f8e2c5f3e9e9f7c1",
+  "sha256": "6804e7d999a3f2d3e506e98c1d907c73b9a7d387ee284d0123ff3cdd9c17866c",
+  "payload": {
+    "text": "I don\u2019t like talking about my health much. It\u2019s not something I\u2019m comfortable sharing with anyone.",
+    "ids": [
+      40,
+      1513,
+      1405,
+      1075,
+      7404,
+      911,
+      847,
+      2820,
+      1753,
+      13,
+      1084,
+      748,
+      537,
+      2494,
+      358,
+      4249,
+      10655,
+      11560,
+      448,
+      5489,
+      13
+    ],
+    "status": "eos",
+    "seed": 202,
+    "prompt_sha256": "01ee5903bdf2beda5e8a649c3de7d1a514594001faa0ab77ac38e289135235fc",
+    "prompt_tokens": 779,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 4.751245333929546,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "persona-k1-development-q03-s202",
+    "question_id": "development-q03",
+    "clinician": "What feels most personal when people ask about your health?",
+    "history": [],
+    "method": "persona",
+    "k": 1.0,
+    "recipe": {
+      "id": "persona-k1",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.18855705353252858
+    }
+  }
+}

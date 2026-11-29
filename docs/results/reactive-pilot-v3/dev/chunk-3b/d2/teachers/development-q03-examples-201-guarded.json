@@ -1,0 +1,37 @@
+{
+  "identity": "70e08e8d655b4f1630f7921d0b7c6c432da40b2c8c858a00f8e2c5f3e9e9f7c1",
+  "sha256": "422e577a9dc1c76f30769af222635297084ec1053caffb3e02c84914dd174745",
+  "payload": {
+    "text": "I understand why you ask, but I'd rather keep that to myself.",
+    "ids": [
+      40,
+      3535,
+      3170,
+      498,
+      2548,
+      11,
+      714,
+      358,
+      4172,
+      4751,
+      2506,
+      429,
+      311,
+      7037,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "ff9c3a9698483c67c2477e48e276cfad981b0e254ba5b324da2c63ff8e9994c9",
+    "prompt_tokens": 913,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 7.248313624993898,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "development-q03-examples-201-guarded",
+    "question_id": "development-q03",
+    "clinician": "What feels most personal when people ask about your health?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "guarded"
+  }
+}

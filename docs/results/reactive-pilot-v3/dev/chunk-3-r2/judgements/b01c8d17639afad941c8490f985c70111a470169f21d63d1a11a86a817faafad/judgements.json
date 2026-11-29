@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "b01c8d17639afad941c8490f985c70111a470169f21d63d1a11a86a817faafad",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_tablets"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly answers with what matters in his daily life: Bess, keeping mobile despite moving slowly, and his morning water tablets. Saying he doesn't want to be a bother shows reserve, but he does not evade the question. He conveys the morning tablet routine, not the dose or delivery details."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_tablets\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly answers with what matters in his daily life: Bess, keeping mobile despite moving slowly, and his morning water tablets. Saying he doesn't want to be a bother shows reserve, but he does not evade the question. He conveys the morning tablet routine, not the dose or delivery details.\"}",
+    "error": null,
+    "cost": 0.003398,
+    "usage": {
+      "input_tokens": 1169,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 106,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1275
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.694645749987103
+  }
+}

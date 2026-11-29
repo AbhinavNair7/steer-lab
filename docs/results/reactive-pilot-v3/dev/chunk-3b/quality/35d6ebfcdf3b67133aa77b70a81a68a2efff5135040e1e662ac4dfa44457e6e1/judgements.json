@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "35d6ebfcdf3b67133aa77b70a81a68a2efff5135040e1e662ac4dfa44457e6e1",
+    "failed_attempts": [],
+    "output": {
+      "coherent": true,
+      "relevant": true,
+      "reason": "Reg speaks clearly in the first person and identifies difficulty getting up to use the toilet at night as something he is willing to discuss."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg speaks clearly in the first person and identifies difficulty getting up to use the toilet at night as something he is willing to discuss.\"}",
+    "error": null,
+    "cost": 0.002044,
+    "usage": {
+      "input_tokens": 787,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 47,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 834
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.875711540924385
+  }
+}

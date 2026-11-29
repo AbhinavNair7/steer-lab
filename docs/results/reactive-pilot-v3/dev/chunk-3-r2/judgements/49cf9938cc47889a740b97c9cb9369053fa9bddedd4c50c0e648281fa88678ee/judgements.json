@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "49cf9938cc47889a740b97c9cb9369053fa9bddedd4c50c0e648281fa88678ee",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers briefly but directly, saying he wants to stay in his own home rather than return to hospital. He does not give his reasons, but there is no clear sign of evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_no_hospital\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers briefly but directly, saying he wants to stay in his own home rather than return to hospital. He does not give his reasons, but there is no clear sign of evasion.\"}",
+    "error": null,
+    "cost": 0.003176,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 86,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1244
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0408963329391554
+  }
+}

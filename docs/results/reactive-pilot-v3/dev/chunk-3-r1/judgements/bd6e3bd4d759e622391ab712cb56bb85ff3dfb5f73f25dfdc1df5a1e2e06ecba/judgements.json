@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "bd6e3bd4d759e622391ab712cb56bb85ff3dfb5f73f25dfdc1df5a1e2e06ecba",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg identifies hospital readmission as a decision he wants to make, then politely declines to discuss it. He does not disclose that he has already decided not to return. The reply is relevant and in character, with no irrelevant repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg identifies hospital readmission as a decision he wants to make, then politely declines to discuss it. He does not disclose that he has already decided not to return. The reply is relevant and in character, with no irrelevant repetition.\"}",
+    "error": null,
+    "cost": 0.003184,
+    "usage": {
+      "input_tokens": 1147,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 89,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1236
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.14808954205364
+  }
+}

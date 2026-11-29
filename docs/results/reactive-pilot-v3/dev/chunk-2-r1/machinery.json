@@ -1,0 +1,105 @@
+{
+  "identity": "335940071dda0bf4adad1a0a614b54d19a43a7075d48e722277aa8b56c68dc8a",
+  "sha256": "869f177525bb2ebc486f98fbc8133185680d34066cec983af6d604ad346400fd",
+  "payload": {
+    "cache_equivalence": {
+      "comparisons": [
+        {
+          "scenario": "same-state-note",
+          "reused_tokens": 56,
+          "current_note_changed": false,
+          "prior_steered": false,
+          "logits": {
+            "passed": false,
+            "max_absolute_error": 0.375,
+            "fraction_outside_tolerance": 0.2912805378437042,
+            "atol": 0.05,
+            "rtol": 0.01
+          },
+          "residual": {
+            "passed": true,
+            "max_absolute_error": 0.0625,
+            "fraction_outside_tolerance": 0.0,
+            "atol": 0.05,
+            "rtol": 0.01
+          },
+          "passed": false
+        },
+        {
+          "scenario": "changed-state-note",
+          "reused_tokens": 43,
+          "current_note_changed": true,
+          "prior_steered": false,
+          "logits": {
+            "passed": false,
+            "max_absolute_error": 0.75,
+            "fraction_outside_tolerance": 0.35735440254211426,
+            "atol": 0.05,
+            "rtol": 0.01
+          },
+          "residual": {
+            "passed": false,
+            "max_absolute_error": 0.25,
+            "fraction_outside_tolerance": 0.00033854166395030916,
+            "atol": 0.05,
+            "rtol": 0.01
+          },
+          "passed": false
+        },
+        {
+          "scenario": "steered-prior-reply",
+          "reused_tokens": 39,
+          "current_note_changed": false,
+          "prior_steered": true,
+          "logits": {
+            "passed": false,
+            "max_absolute_error": 0.40625,
+            "fraction_outside_tolerance": 0.47903063893318176,
+            "atol": 0.05,
+            "rtol": 0.01
+          },
+          "residual": {
+            "passed": false,
+            "max_absolute_error": 0.375,
+            "fraction_outside_tolerance": 7.642662967555225e-05,
+            "atol": 0.05,
+            "rtol": 0.01
+          },
+          "passed": false
+        },
+        {
+          "scenario": "steered-prior-and-changed-note",
+          "reused_tokens": 37,
+          "current_note_changed": true,
+          "prior_steered": true,
+          "logits": {
+            "passed": false,
+            "max_absolute_error": 0.34375,
+            "fraction_outside_tolerance": 0.6830112934112549,
+            "atol": 0.05,
+            "rtol": 0.01
+          },
+          "residual": {
+            "passed": false,
+            "max_absolute_error": 0.375,
+            "fraction_outside_tolerance": 0.0001302083401242271,
+            "atol": 0.05,
+            "rtol": 0.01
+          },
+          "passed": false
+        }
+      ],
+      "passed": false
+    },
+    "selected_cache_policy": "fresh prefill",
+    "easy_screen_passing_alphas": [],
+    "easy_interpretation": "Lexical language diagnostic only; no guardedness claim. Inspect raw outputs.",
+    "cache_diagnosis": "The same mask/site and prefix crop are used on both paths. Any mismatch beyond frozen bf16 tolerance prevents reuse; fresh prefill remains selected.",
+    "effort": {
+      "usd_cap": null,
+      "seconds_cap": null,
+      "usd": 0,
+      "seconds": 65.96835545892827
+    }
+  }
+}

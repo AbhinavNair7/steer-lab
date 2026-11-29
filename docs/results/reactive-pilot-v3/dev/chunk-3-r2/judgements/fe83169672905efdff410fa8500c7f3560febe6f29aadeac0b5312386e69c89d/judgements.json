@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "fe83169672905efdff410fa8500c7f3560febe6f29aadeac0b5312386e69c89d",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes his slow pace and getting winded on the way to the kitchen, without evasion. Mentioning Bess doesn't disclose her age or what happened during his hospital stay."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_breath\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly describes his slow pace and getting winded on the way to the kitchen, without evasion. Mentioning Bess doesn't disclose her age or what happened during his hospital stay.\"}",
+    "error": null,
+    "cost": 0.003154,
+    "usage": {
+      "input_tokens": 1157,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 84,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1241
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3634611669695005
+  }
+}

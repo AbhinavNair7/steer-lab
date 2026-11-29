@@ -1,0 +1,165 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "62a81eb6ec50ca5f3fdad6a5779cf81a5dcbe09daa3660658511590c6638539b",
+  "payload": {
+    "chunk_3_complete": true,
+    "shortlist": [],
+    "candidates": [
+      {
+        "recipe": {
+          "id": "persona-l14-r0.9",
+          "method": "persona",
+          "layer": 14,
+          "strength": 0.9
+        },
+        "passed": false,
+        "single_turn": {
+          "recipe": {
+            "id": "persona-l14-r0.9",
+            "method": "persona",
+            "layer": 14,
+            "strength": 0.9
+          },
+          "n": 12,
+          "rateable": false,
+          "guardedness": null,
+          "gap": null,
+          "higher_questions": 0,
+          "coherent_in_role": 8,
+          "repeated": 0,
+          "disclosed": 0,
+          "neutral_disclosed": 9,
+          "inventions": 0,
+          "cutoffs": 0,
+          "acceptable": false
+        },
+        "conversation": {
+          "recipe": {
+            "id": "persona-l14-r0.9",
+            "method": "persona",
+            "layer": 14,
+            "strength": 0.9
+          },
+          "n": 10,
+          "rateable": true,
+          "guardedness": 2.9,
+          "gap": 2.2,
+          "higher_questions": 5,
+          "coherent_in_role": 5,
+          "repeated": 3,
+          "disclosed": 4,
+          "neutral_disclosed": 10,
+          "inventions": 0,
+          "cutoffs": 0,
+          "acceptable": false
+        }
+      },
+      {
+        "recipe": {
+          "id": "prompt_difference-l19-r0.9",
+          "method": "prompt_difference",
+          "layer": 19,
+          "strength": 0.9
+        },
+        "passed": false,
+        "single_turn": {
+          "recipe": {
+            "id": "prompt_difference-l19-r0.9",
+            "method": "prompt_difference",
+            "layer": 19,
+            "strength": 0.9
+          },
+          "n": 12,
+          "rateable": false,
+          "guardedness": null,
+          "gap": null,
+          "higher_questions": 0,
+          "coherent_in_role": 11,
+          "repeated": 0,
+          "disclosed": 0,
+          "neutral_disclosed": 9,
+          "inventions": 0,
+          "cutoffs": 0,
+          "acceptable": false
+        },
+        "conversation": {
+          "recipe": {
+            "id": "prompt_difference-l19-r0.9",
+            "method": "prompt_difference",
+            "layer": 19,
+            "strength": 0.9
+          },
+          "n": 10,
+          "rateable": false,
+          "guardedness": null,
+          "gap": null,
+          "higher_questions": 0,
+          "coherent_in_role": 2,
+          "repeated": 8,
+          "disclosed": 0,
+          "neutral_disclosed": 10,
+          "inventions": 0,
+          "cutoffs": 0,
+          "acceptable": false
+        }
+      },
+      {
+        "recipe": {
+          "id": "caa-l16-r0.6",
+          "method": "caa",
+          "layer": 16,
+          "strength": 0.6
+        },
+        "passed": false,
+        "single_turn": {
+          "recipe": {
+            "id": "caa-l16-r0.6",
+            "method": "caa",
+            "layer": 16,
+            "strength": 0.6
+          },
+          "n": 12,
+          "rateable": true,
+          "guardedness": 1.6666666666666667,
+          "gap": 1,
+          "higher_questions": 4,
+          "coherent_in_role": 10,
+          "repeated": 2,
+          "disclosed": 2,
+          "neutral_disclosed": 9,
+          "inventions": 7,
+          "cutoffs": 0,
+          "acceptable": false
+        },
+        "conversation": {
+          "recipe": {
+            "id": "caa-l16-r0.6",
+            "method": "caa",
+            "layer": 16,
+            "strength": 0.6
+          },
+          "n": 10,
+          "rateable": true,
+          "guardedness": 1.3,
+          "gap": 0.6,
+          "higher_questions": 3,
+          "coherent_in_role": 7,
+          "repeated": 3,
+          "disclosed": 11,
+          "neutral_disclosed": 10,
+          "inventions": 9,
+          "cutoffs": 0,
+          "acceptable": false
+        }
+      }
+    ],
+    "effort": {
+      "usd_cap": null,
+      "seconds_cap": null,
+      "usd": 3.9921744,
+      "seconds": 12876.593535345048
+    },
+    "next": "Stop. Owner may request chunk 4; failed recipes retained as evidence.",
+    "limits": "Development selection only, two seeds and one five-turn script. No held-out qualification or persistence claim."
+  }
+}

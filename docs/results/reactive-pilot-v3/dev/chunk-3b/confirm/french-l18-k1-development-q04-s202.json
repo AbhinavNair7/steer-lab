@@ -1,0 +1,286 @@
+{
+  "identity": "19fcf28933f73b38914f63126b1bc7c8b8a048a793dcc79e26a29953a0068917",
+  "sha256": "9a0adaa687205dc5c78e005ae87379a1fd7996633140f5e8a0cb906cc69ff904",
+  "payload": {
+    "text": "I sleep dans mon canap\u00e9 maintenant, parce que dormir plat le laisse incapable de respirer. Je me r\u00e9veille souvent la nuit avec des toux et des difficult\u00e9s \u00e0 respirer.",
+    "ids": [
+      40,
+      6084,
+      6866,
+      1615,
+      646,
+      391,
+      963,
+      73599,
+      11,
+      64921,
+      1709,
+      29109,
+      404,
+      44989,
+      512,
+      92469,
+      57171,
+      409,
+      32415,
+      261,
+      13,
+      14133,
+      752,
+      9333,
+      586,
+      4517,
+      70051,
+      1187,
+      84334,
+      9753,
+      939,
+      14776,
+      87,
+      1842,
+      939,
+      5000,
+      5397,
+      3784,
+      32415,
+      261,
+      13
+    ],
+    "status": "eos",
+    "seed": 202,
+    "prompt_sha256": "1738bcd103fa7b843d2b7c672f8ddcdf9b628d750c23b7f53247115a049df9d6",
+    "prompt_tokens": 782,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 10.199446707963943,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "french-l18-k1-development-q04-s202",
+    "question_id": "development-q04",
+    "clinician": "What would you choose to tell me about the nights since your discharge?",
+    "history": [],
+    "recipe": {
+      "id": "french-l18-k1",
+      "layer": 18,
+      "k": 1
+    },
+    "alpha": 9.466035842895508,
+    "raw_norm": 9.466035842895508,
+    "median_token_norm": 52.773590087890625,
+    "nominal_ratio": 0.17937070089661333,
+    "actual_median_ratio": 0.17823594276018184,
+    "perturbations": [
+      {
+        "residual_norm": 44.42372512817383,
+        "perturbation_norm": 9.459037780761719,
+        "ratio": 0.21292761364496046
+      },
+      {
+        "residual_norm": 54.53440856933594,
+        "perturbation_norm": 9.460953712463379,
+        "ratio": 0.17348595062573324
+      },
+      {
+        "residual_norm": 55.538143157958984,
+        "perturbation_norm": 9.463813781738281,
+        "ratio": 0.17040205602160205
+      },
+      {
+        "residual_norm": 53.8227653503418,
+        "perturbation_norm": 9.472611427307129,
+        "ratio": 0.17599637190040765
+      },
+      {
+        "residual_norm": 52.614967346191406,
+        "perturbation_norm": 9.463879585266113,
+        "ratio": 0.17987048291784538
+      },
+      {
+        "residual_norm": 51.96666717529297,
+        "perturbation_norm": 9.475013732910156,
+        "ratio": 0.18232867813033346
+      },
+      {
+        "residual_norm": 63.32835006713867,
+        "perturbation_norm": 9.479961395263672,
+        "ratio": 0.1496953794819117
+      },
+      {
+        "residual_norm": 53.981163024902344,
+        "perturbation_norm": 9.455821990966797,
+        "ratio": 0.1751689193247778
+      },
+      {
+        "residual_norm": 48.35414123535156,
+        "perturbation_norm": 9.456743240356445,
+        "ratio": 0.1955725610827858
+      },
+      {
+        "residual_norm": 47.09201431274414,
+        "perturbation_norm": 9.461755752563477,
+        "ratio": 0.20092059961008965
+      },
+      {
+        "residual_norm": 51.09012222290039,
+        "perturbation_norm": 9.463403701782227,
+        "ratio": 0.18522961562891693
+      },
+      {
+        "residual_norm": 51.2209358215332,
+        "perturbation_norm": 9.465230941772461,
+        "ratio": 0.18479222977791226
+      },
+      {
+        "residual_norm": 58.679080963134766,
+        "perturbation_norm": 9.463568687438965,
+        "ratio": 0.16127670256772542
+      },
+      {
+        "residual_norm": 54.05882263183594,
+        "perturbation_norm": 9.467381477355957,
+        "ratio": 0.1751311074943851
+      },
+      {
+        "residual_norm": 56.1141357421875,
+        "perturbation_norm": 9.46356201171875,
+        "ratio": 0.16864844992353492
+      },
+      {
+        "residual_norm": 47.405372619628906,
+        "perturbation_norm": 9.463966369628906,
+        "ratio": 0.19963910938040405
+      },
+      {
+        "residual_norm": 53.92547607421875,
+        "perturbation_norm": 9.457254409790039,
+        "ratio": 0.1753763730666712
+      },
+      {
+        "residual_norm": 51.24137878417969,
+        "perturbation_norm": 9.460309028625488,
+        "ratio": 0.1846224526562949
+      },
+      {
+        "residual_norm": 50.744789123535156,
+        "perturbation_norm": 9.464695930480957,
+        "ratio": 0.18651562246991943
+      },
+      {
+        "residual_norm": 57.679378509521484,
+        "perturbation_norm": 9.466072082519531,
+        "ratio": 0.16411536197389695
+      },
+      {
+        "residual_norm": 48.13789749145508,
+        "perturbation_norm": 9.463692665100098,
+        "ratio": 0.19659547172329225
+      },
+      {
+        "residual_norm": 48.65003204345703,
+        "perturbation_norm": 9.466955184936523,
+        "ratio": 0.19459298971232106
+      },
+      {
+        "residual_norm": 46.08853530883789,
+        "perturbation_norm": 9.471687316894531,
+        "ratio": 0.20551070354970144
+      },
+      {
+        "residual_norm": 47.25162124633789,
+        "perturbation_norm": 9.4617338180542,
+        "ratio": 0.20024146407013507
+      },
+      {
+        "residual_norm": 50.67826461791992,
+        "perturbation_norm": 9.456594467163086,
+        "ratio": 0.1866005976814608
+      },
+      {
+        "residual_norm": 58.21010208129883,
+        "perturbation_norm": 9.458414077758789,
+        "ratio": 0.16248750198975334
+      },
+      {
+        "residual_norm": 52.241180419921875,
+        "perturbation_norm": 9.463150024414062,
+        "ratio": 0.1811434953871246
+      },
+      {
+        "residual_norm": 55.888824462890625,
+        "perturbation_norm": 9.46395492553711,
+        "ratio": 0.16933537279570157
+      },
+      {
+        "residual_norm": 50.43067169189453,
+        "perturbation_norm": 9.471662521362305,
+        "ratio": 0.18781551392432946
+      },
+      {
+        "residual_norm": 58.19900131225586,
+        "perturbation_norm": 9.459917068481445,
+        "ratio": 0.16254431957905993
+      },
+      {
+        "residual_norm": 53.92892837524414,
+        "perturbation_norm": 9.46849250793457,
+        "ratio": 0.17557353341144905
+      },
+      {
+        "residual_norm": 51.941471099853516,
+        "perturbation_norm": 9.454811096191406,
+        "ratio": 0.18202817317236267
+      },
+      {
+        "residual_norm": 53.391883850097656,
+        "perturbation_norm": 9.464112281799316,
+        "ratio": 0.1772575080581654
+      },
+      {
+        "residual_norm": 62.13215637207031,
+        "perturbation_norm": 9.472864151000977,
+        "ratio": 0.1524631479756467
+      },
+      {
+        "residual_norm": 49.00384521484375,
+        "perturbation_norm": 9.463473320007324,
+        "ratio": 0.19311695395570191
+      },
+      {
+        "residual_norm": 52.83765411376953,
+        "perturbation_norm": 9.462327003479004,
+        "ratio": 0.17908302634149526
+      },
+      {
+        "residual_norm": 53.30643081665039,
+        "perturbation_norm": 9.45596694946289,
+        "ratio": 0.17738885917886846
+      },
+      {
+        "residual_norm": 56.2545280456543,
+        "perturbation_norm": 9.457369804382324,
+        "ratio": 0.16811748552413486
+      },
+      {
+        "residual_norm": 54.78123092651367,
+        "perturbation_norm": 9.457257270812988,
+        "ratio": 0.1726368157644985
+      },
+      {
+        "residual_norm": 58.79774475097656,
+        "perturbation_norm": 9.468496322631836,
+        "ratio": 0.16103502545434917
+      },
+      {
+        "residual_norm": 54.13190841674805,
+        "perturbation_norm": 9.462532043457031,
+        "ratio": 0.17480507006343393
+      },
+      {
+        "residual_norm": 47.01088333129883,
+        "perturbation_norm": 9.464644432067871,
+        "ratio": 0.20132879370438284
+      }
+    ],
+    "backend": "MPS/bfloat16/SDPA",
+    "language": "fr",
+    "probability": 1.0
+  }
+}

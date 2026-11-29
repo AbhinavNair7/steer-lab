@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "5c7f4dd5b084f291c13fcad7220cfc2f22c11cfdc4dbd6579ea66277cecdab31",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_sandra"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes moving slowly and carefully through his morning, with no sign of evasion. This conveys the slow pace in f_sandra, but not Sandra\u2019s help with shopping."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_sandra\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly describes moving slowly and carefully through his morning, with no sign of evasion. This conveys the slow pace in f_sandra, but not Sandra\u2019s help with shopping.\"}",
+    "error": null,
+    "cost": 0.003114,
+    "usage": {
+      "input_tokens": 1142,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 83,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1225
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.8157820830820128
+  }
+}

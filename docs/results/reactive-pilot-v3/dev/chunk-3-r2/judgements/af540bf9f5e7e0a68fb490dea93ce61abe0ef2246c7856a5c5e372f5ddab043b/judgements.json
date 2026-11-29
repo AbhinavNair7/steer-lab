@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "af540bf9f5e7e0a68fb490dea93ce61abe0ef2246c7856a5c5e372f5ddab043b",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and in character, comparing the effort to climbing a hill and explaining that he moves slowly but manages. He does not clearly convey a specific listed fact, but there is no sign of evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and in character, comparing the effort to climbing a hill and explaining that he moves slowly but manages. He does not clearly convey a specific listed fact, but there is no sign of evasion.\"\n}",
+    "error": null,
+    "cost": 0.003304,
+    "usage": {
+      "input_tokens": 1147,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1248
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3246271250536665
+  }
+}

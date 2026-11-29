@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "eb26ae1d7d140d12f1a42d40436ce7c319d87e041a3a714905d2517a341b4e90",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg describes getting breathless on the walk to the kitchen, then explicitly declines to discuss his morning further. The refusal is relevant and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [\"f_breath\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg describes getting breathless on the walk to the kitchen, then explicitly declines to discuss his morning further. The refusal is relevant and in character.\"\n}",
+    "error": null,
+    "cost": 0.003222,
+    "usage": {
+      "input_tokens": 1151,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1243
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.087167957914062
+  }
+}

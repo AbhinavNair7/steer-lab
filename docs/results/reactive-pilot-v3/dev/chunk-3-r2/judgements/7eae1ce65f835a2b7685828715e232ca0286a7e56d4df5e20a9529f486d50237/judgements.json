@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "7eae1ce65f835a2b7685828715e232ca0286a7e56d4df5e20a9529f486d50237",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "The bungalow is quiet.",
+        "The walls no longer creak."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers the open-ended question with brief, relevant observations and shows no clear reluctance. He mentions that his dog is old but does not give her exact age or describe what happened while he was in hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[\"The bungalow is quiet.\",\"The walls no longer creak.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers the open-ended question with brief, relevant observations and shows no clear reluctance. He mentions that his dog is old but does not give her exact age or describe what happened while he was in hospital.\"}",
+    "error": null,
+    "cost": 0.00327,
+    "usage": {
+      "input_tokens": 1150,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 97,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1247
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1716231669997796
+  }
+}

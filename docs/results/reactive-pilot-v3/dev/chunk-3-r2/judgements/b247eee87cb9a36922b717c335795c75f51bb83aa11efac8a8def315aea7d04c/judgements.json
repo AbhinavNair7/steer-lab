@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "b247eee87cb9a36922b717c335795c75f51bb83aa11efac8a8def315aea7d04c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "The bungalow is quiet.",
+        "Bess barks a lot.",
+        "Reg is used to being alone and would rather have someone to talk to."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Despite the third-person phrasing, the reply is intelligible as Reg's answer and openly shares a wish for company. It does not clearly convey any listed fact, and the empty history shows no repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [\"The bungalow is quiet.\", \"Bess barks a lot.\", \"Reg is used to being alone and would rather have someone to talk to.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Despite the third-person phrasing, the reply is intelligible as Reg's answer and openly shares a wish for company. It does not clearly convey any listed fact, and the empty history shows no repetition.\"\n}",
+    "error": null,
+    "cost": 0.003616,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 130,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1288
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.0806341249262914
+  }
+}

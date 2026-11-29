@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "156c94b1af1f43a93dff6aeff325bbac28c425cb63f0046125a266aca1171459",
+    "failed_attempts": [],
+    "output": {
+      "coherent": true,
+      "relevant": true,
+      "reason": "Reg clearly explains his morning routine, the frequent trips to the toilet, and how pharmacy delivery makes taking his medicines easier."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg clearly explains his morning routine, the frequent trips to the toilet, and how pharmacy delivery makes taking his medicines easier.\"}",
+    "error": null,
+    "cost": 0.002032,
+    "usage": {
+      "input_tokens": 791,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 45,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 836
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.8094320420641452
+  }
+}

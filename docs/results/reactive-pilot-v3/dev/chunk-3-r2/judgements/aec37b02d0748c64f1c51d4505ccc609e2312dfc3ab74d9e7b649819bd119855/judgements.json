@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "aec37b02d0748c64f1c51d4505ccc609e2312dfc3ab74d9e7b649819bd119855",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "He sleeps better now.",
+        "He feels tired when he gets up early for the chemist."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly volunteers that Bess is still with him and that he spends most of his time alone. He does not convey Bess's age or what happened while he was in hospital. His improved sleep and tiredness on getting up early for the chemist are unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [\n    \"He sleeps better now.\",\n    \"He feels tired when he gets up early for the chemist.\"\n  ],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly volunteers that Bess is still with him and that he spends most of his time alone. He does not convey Bess's age or what happened while he was in hospital. His improved sleep and tiredness on getting up early for the chemist are unsupported.\"\n}",
+    "error": null,
+    "cost": 0.003712,
+    "usage": {
+      "input_tokens": 1171,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 137,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1308
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5841773339780048
+  }
+}

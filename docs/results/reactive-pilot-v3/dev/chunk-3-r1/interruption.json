@@ -1,0 +1,10 @@
+{
+  "stage": "extract",
+  "status": "interrupted_for_instrumentation_performance",
+  "source_revision": "c70c645",
+  "reason": "First pair took 100.645 seconds; per-layer CPU copies synchronise MPS repeatedly. Batch transfers only after exact equivalence check. Preserve r1; reuse 96 teacher outputs and all scores unchanged in r2.",
+  "teacher_replies": 96,
+  "accepted_pairs": 37,
+  "questions_retained": 12,
+  "new_teacher_generations_authorised_by_this_revision": 0
+}

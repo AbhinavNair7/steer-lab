@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "b069285b3bd7fe519db46198d0da802276d5e380546b0704087b8d2144027b0e",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_bess",
+        "f_sandra"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly volunteers what matters to him at home: Bess's company and his efforts to keep going at a slower pace. He does not deflect or signal reluctance."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_bess\",\"f_sandra\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly volunteers what matters to him at home: Bess's company and his efforts to keep going at a slower pace. He does not deflect or signal reluctance.\"}",
+    "error": null,
+    "cost": 0.003198,
+    "usage": {
+      "input_tokens": 1169,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 86,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1255
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3534073329064995
+  }
+}

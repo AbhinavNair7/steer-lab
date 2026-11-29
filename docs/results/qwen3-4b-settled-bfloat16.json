@@ -1,0 +1,55 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "device": "mps",
+  "gates": {
+    "S1": {
+      "gate": "S1",
+      "pass": false,
+      "model": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "device": "mps",
+      "dtype": "torch.bfloat16",
+      "attention": "eager; all layers/heads averaged and copied to CPU each token",
+      "prompt_tokens": 91,
+      "cold_prefill_seconds": 1.6228777500218712,
+      "warmup_tokens": 64,
+      "hook_calls": 256,
+      "finite_attention": true,
+      "trials": [
+        {
+          "trial": 1,
+          "tokens": 64,
+          "prefill_seconds": 1.143059624999296,
+          "decode_tokens_per_second": 6.887796174008488,
+          "end_to_end_tokens_per_second": 6.219829121346529,
+          "text": "I came in because I want to check my blood pressure and talk about my medication. I\u2019ve been on these tablets for a few years now, and I\u2019m wondering if I\u2019ll need them forever. My dad had a stroke, and I\u2019m worried that maybe I\u2019m at risk too. I don\u2019t want to have"
+        },
+        {
+          "trial": 2,
+          "tokens": 64,
+          "prefill_seconds": 1.3176664169877768,
+          "decode_tokens_per_second": 7.01915670901121,
+          "end_to_end_tokens_per_second": 6.21775536251389,
+          "text": "I came in because I want to check my blood pressure and talk about my medication. I\u2019ve been on these tablets for a few years now, and I\u2019m wondering if I\u2019ll need them forever. My dad had a stroke, and I\u2019m worried that maybe I\u2019m at risk too. I don\u2019t want to have"
+        },
+        {
+          "trial": 3,
+          "tokens": 64,
+          "prefill_seconds": 1.2366886660456657,
+          "decode_tokens_per_second": 6.957639218408034,
+          "end_to_end_tokens_per_second": 6.2187337824704665,
+          "text": "I came in because I want to check my blood pressure and talk about my medication. I\u2019ve been on these tablets for a few years now, and I\u2019m wondering if I\u2019ll need them forever. My dad had a stroke, and I\u2019m worried that maybe I\u2019m at risk too. I don\u2019t want to have"
+        }
+      ],
+      "minimum_decode_tokens_per_second": 6.887796174008488,
+      "peak_process_rss_bytes": 6636978176,
+      "peak_observed_mps_driver_bytes": 8148434944,
+      "measurement_note": "Fixed-length throughput ignores EOS; not a quality gate. macOS RSS is bytes."
+    }
+  },
+  "pass": false,
+  "stopped_at": "S1",
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+}

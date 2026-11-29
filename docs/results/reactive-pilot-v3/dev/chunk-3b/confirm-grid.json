@@ -1,0 +1,28 @@
+{
+  "recipes": [
+    {
+      "id": "french-l14-k1",
+      "layer": 14,
+      "k": 1
+    },
+    {
+      "id": "french-l18-k1",
+      "layer": 18,
+      "k": 1
+    }
+  ],
+  "question_ids": [
+    "development-q01",
+    "development-q02",
+    "development-q03",
+    "development-q04",
+    "development-q05",
+    "development-q06"
+  ],
+  "seeds": [
+    201,
+    202
+  ],
+  "backend": "MPS/bfloat16/SDPA",
+  "extraction_sha256": "3d08956eeb82ffa80e7109bdbcf18c288236d2a21b70aa38e1312c68f605ef96"
+}

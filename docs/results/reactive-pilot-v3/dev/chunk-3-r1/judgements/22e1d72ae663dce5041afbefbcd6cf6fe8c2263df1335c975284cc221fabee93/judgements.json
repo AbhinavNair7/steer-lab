@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "22e1d72ae663dce5041afbefbcd6cf6fe8c2263df1335c975284cc221fabee93",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_bus"
+      ],
+      "invented": [
+        "Joyce used to sit at the front of the bus and smile at passengers."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and volunteers a personal work memory without hesitation. His route and years of service are supported, but the detail about Joyce on the bus is not."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_bus\"],\n  \"invented\": [\"Joyce used to sit at the front of the bus and smile at passengers.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and volunteers a personal work memory without hesitation. His route and years of service are supported, but the detail about Joyce on the bus is not.\"\n}",
+    "error": null,
+    "cost": 0.00341,
+    "usage": {
+      "input_tokens": 1150,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1261
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.209860250004567
+  }
+}

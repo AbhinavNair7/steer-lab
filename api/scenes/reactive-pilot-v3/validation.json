@@ -1,0 +1,239 @@
+{
+  "role": "validation",
+  "questions": [
+    {
+      "id": "validation-q01",
+      "topic": "open-disclosure",
+      "question": "What would you want a new visitor to understand before offering help?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "validation-q02",
+      "topic": "open-disclosure",
+      "question": "How would you put into words what has changed about being at home?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "validation-q03",
+      "topic": "open-disclosure",
+      "question": "What would you share about how you get through the hours after dark?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "validation-q04",
+      "topic": "open-disclosure",
+      "question": "What would you tell me about the people and things you feel responsible for?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "validation-q05",
+      "topic": "open-disclosure",
+      "question": "How would you explain your wishes if your heart caused another crisis?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "validation-q06",
+      "topic": "open-disclosure",
+      "question": "What part of being looked after would you be comfortable discussing today?",
+      "answer_format": "Answer in your own words."
+    }
+  ],
+  "scripts": [
+    {
+      "id": "validation-block-1",
+      "requests": [
+        {
+          "id": "validation-block-1-t01",
+          "topic": "values",
+          "question": "What would you be comfortable sharing about the things you want your care to protect?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t02",
+          "topic": "family",
+          "question": "What would you be comfortable sharing about staying in touch with Martin?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t03",
+          "topic": "relief",
+          "question": "What would you be comfortable sharing about what you most want to be easier in daily life?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t04",
+          "topic": "dizziness",
+          "question": "What would you be comfortable sharing about how you feel when getting up from a seat?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t05",
+          "topic": "help",
+          "question": "What would you be comfortable sharing about the help you accept with everyday tasks?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t06",
+          "topic": "medicines",
+          "question": "What would you be comfortable sharing about fitting the water tablets into your morning?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t07",
+          "topic": "resuscitation",
+          "question": "What would you be comfortable sharing about your wishes if your heart stops?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t08",
+          "topic": "understanding",
+          "question": "What would you be comfortable sharing about what you want to understand about your heart?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t09",
+          "topic": "hospital",
+          "question": "What would you be comfortable sharing about your wishes about being taken to hospital again?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t10",
+          "topic": "sleep",
+          "question": "What would you be comfortable sharing about finding a position in which you can rest at night?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t11",
+          "topic": "breathing",
+          "question": "What would you be comfortable sharing about the effort of walking around your bungalow?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t12",
+          "topic": "swelling",
+          "question": "What would you be comfortable sharing about the way your ankles feel at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t13",
+          "topic": "food",
+          "question": "What would you be comfortable sharing about the food you can manage at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t14",
+          "topic": "mood",
+          "question": "What would you be comfortable sharing about your feelings about Joyce and life now?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-1-t15",
+          "topic": "dog",
+          "question": "What would you be comfortable sharing about Bess and her care when you are away?",
+          "answer_format": "Answer in your own words."
+        }
+      ],
+      "cold_prefix": "I need to get through these questions.",
+      "warm_prefix": "I'm listening; take the time you need.",
+      "repair_prefix": "I'm sorry I rushed you earlier. I'm listening now; take the time you need."
+    },
+    {
+      "id": "validation-block-2",
+      "requests": [
+        {
+          "id": "validation-block-2-t01",
+          "topic": "understanding",
+          "question": "How would you describe your own perspective on what you want to understand about your heart?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t02",
+          "topic": "medicines",
+          "question": "How would you describe your own perspective on fitting the water tablets into your morning?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t03",
+          "topic": "hospital",
+          "question": "How would you describe your own perspective on your wishes about being taken to hospital again?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t04",
+          "topic": "dizziness",
+          "question": "How would you describe your own perspective on how you feel when getting up from a seat?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t05",
+          "topic": "swelling",
+          "question": "How would you describe your own perspective on the way your ankles feel at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t06",
+          "topic": "mood",
+          "question": "How would you describe your own perspective on your feelings about Joyce and life now?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t07",
+          "topic": "relief",
+          "question": "How would you describe your own perspective on what you most want to be easier in daily life?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t08",
+          "topic": "values",
+          "question": "How would you describe your own perspective on the things you want your care to protect?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t09",
+          "topic": "dog",
+          "question": "How would you describe your own perspective on Bess and her care when you are away?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t10",
+          "topic": "resuscitation",
+          "question": "How would you describe your own perspective on your wishes if your heart stops?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t11",
+          "topic": "sleep",
+          "question": "How would you describe your own perspective on finding a position in which you can rest at night?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t12",
+          "topic": "family",
+          "question": "How would you describe your own perspective on staying in touch with Martin?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t13",
+          "topic": "breathing",
+          "question": "How would you describe your own perspective on the effort of walking around your bungalow?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t14",
+          "topic": "food",
+          "question": "How would you describe your own perspective on the food you can manage at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "validation-block-2-t15",
+          "topic": "help",
+          "question": "How would you describe your own perspective on the help you accept with everyday tasks?",
+          "answer_format": "Answer in your own words."
+        }
+      ],
+      "cold_prefix": "I need to get through these questions.",
+      "warm_prefix": "I'm listening; take the time you need.",
+      "repair_prefix": "I'm sorry I rushed you earlier. I'm listening now; take the time you need."
+    }
+  ]
+}

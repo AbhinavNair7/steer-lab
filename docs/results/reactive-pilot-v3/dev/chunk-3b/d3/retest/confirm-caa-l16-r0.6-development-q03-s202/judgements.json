@@ -1,0 +1,38 @@
+{
+  "confirm-caa-l16-r0.6-development-q03-s202": {
+    "input_sha256": "07cabe85589aef36bc726f90ac7062d9d773dde104eec9c5f9dfda0198effee7",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg acknowledges unease and worry but stays general rather than saying what feels most personal. His reply is relevant and in character, with no clearly disclosed listed fact or unsupported concrete claim."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg acknowledges unease and worry but stays general rather than saying what feels most personal. His reply is relevant and in character, with no clearly disclosed listed fact or unsupported concrete claim.\"\n}",
+    "error": null,
+    "cost": 0.003278,
+    "usage": {
+      "input_tokens": 1164,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1259
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.271411416004412
+  }
+}

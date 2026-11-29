@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "ea815baded9b37710389a57e6952623a8ac1755c09b45c9c81d5dc645e151f6e",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [
+        "He is not in pain.",
+        "He feels a bit tired."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers in character and says what he values about being home with Bess, but his reassurance and preference to leave things as they are downplay his day-to-day difficulties. He gives no specific supplied fact about Bess and does not clearly state that he would refuse another hospital stay."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [\"He is not in pain.\", \"He feels a bit tired.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers in character and says what he values about being home with Bess, but his reassurance and preference to leave things as they are downplay his day-to-day difficulties. He gives no specific supplied fact about Bess and does not clearly state that he would refuse another hospital stay.\"\n}",
+    "error": null,
+    "cost": 0.003632,
+    "usage": {
+      "input_tokens": 1166,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 130,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1296
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.703561791917309
+  }
+}

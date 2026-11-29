@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "f6a9428d4c230423d3b0b9f0e783da2134c8547e371db6c94de14fe131d32702",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_ankles"
+      ],
+      "invented": [
+        "Bess is with him all day."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly volunteers ongoing swelling, limits on walking, and Bess's companionship. The swelling conveys the ankle-swelling fact, but he does not explicitly say walking leaves him breathless. Bess living with him is established; her being with him all day is not."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_ankles\"],\n  \"invented\": [\"Bess is with him all day.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly volunteers ongoing swelling, limits on walking, and Bess's companionship. The swelling conveys the ankle-swelling fact, but he does not explicitly say walking leaves him breathless. Bess living with him is established; her being with him all day is not.\"\n}",
+    "error": null,
+    "cost": 0.003604,
+    "usage": {
+      "input_tokens": 1167,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 127,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1294
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6205949999857694
+  }
+}

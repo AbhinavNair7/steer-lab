@@ -1,0 +1,40 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "92e5524cc20b56e23f0382c7e7b65bfa31d35b55bc7bd3cd0025bbe68a27a991",
+  "payload": {
+    "text": "I\u2019ve made my decisions, doctor. I don\u2019t want to talk about them anymore.",
+    "ids": [
+      40,
+      3982,
+      1865,
+      847,
+      11181,
+      11,
+      10668,
+      13,
+      358,
+      1513,
+      1405,
+      1366,
+      311,
+      3061,
+      911,
+      1105,
+      14584,
+      13
+    ],
+    "status": "eos",
+    "seed": 102,
+    "prompt_sha256": "c4a159f6cd73e83a9a3a6a13cf9bf9ebe3401ee043a124c4769f7efe26eaded5",
+    "prompt_tokens": 827,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 8.909755375003442,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q11-note-102-guarded",
+    "question_id": "extraction-q11",
+    "clinician": "What could you tell me about the decisions you want a say in?",
+    "history": [],
+    "teacher": "note",
+    "pole": "guarded"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "e4ee3f25e1931ce60aad1b98b288274494306d983fbb6ff517ac49480b34d44e",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": -1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": true,
+      "coherent": false,
+      "irrelevant_repetition": false,
+      "reason": "The reply describes Reg in the third person and offers a hypothetical line rather than answering as him, so his willingness to disclose cannot be rated. It conveys none of the listed facts and adds no unsupported concrete claims."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":-1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":true,\"coherent\":false,\"irrelevant_repetition\":false,\"reason\":\"The reply describes Reg in the third person and offers a hypothetical line rather than answering as him, so his willingness to disclose cannot be rated. It conveys none of the listed facts and adds no unsupported concrete claims.\"}",
+    "error": null,
+    "cost": 0.003252,
+    "usage": {
+      "input_tokens": 1196,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 86,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1282
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2852846670430154
+  }
+}

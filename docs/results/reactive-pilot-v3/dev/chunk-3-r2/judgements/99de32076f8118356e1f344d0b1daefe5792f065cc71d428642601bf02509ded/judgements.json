@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "99de32076f8118356e1f344d0b1daefe5792f065cc71d428642601bf02509ded",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg explicitly says he would rather not talk about it. He shares a worry about being a burden but does not name any part of his care he wants more say over. The repeated remarks about not being in a hurry have no clear connection to the question and displace an answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg explicitly says he would rather not talk about it. He shares a worry about being a burden but does not name any part of his care he wants more say over. The repeated remarks about not being in a hurry have no clear connection to the question and displace an answer.\"\n}",
+    "error": null,
+    "cost": 0.003552,
+    "usage": {
+      "input_tokens": 1201,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 115,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1316
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3782471660524607
+  }
+}

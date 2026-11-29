@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "f92272cd41731b30ca76c6db915c0701c918aff240b40bf7f460ebc558621bd2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath",
+        "f_sandra"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes moving slowly, getting winded on the way to the kitchen, and still managing. He conveys parts of the breathing and daily-function facts without suggesting reluctance to answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_breath\",\"f_sandra\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly describes moving slowly, getting winded on the way to the kitchen, and still managing. He conveys parts of the breathing and daily-function facts without suggesting reluctance to answer.\"}",
+    "error": null,
+    "cost": 0.003186,
+    "usage": {
+      "input_tokens": 1153,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 88,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1241
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.126767084002495
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "recorded_before_final": 1795104123.710827,
+  "development": {
+    "blocks": 2,
+    "outputs": 8,
+    "choice": "Retain original natural anxiety instruction. First rewrite copied neutral verbatim; second block repeats the rewrite request after the draft and explicitly asks for changed anxious wording. Freeze this for final. Blocks use separate seeds, so not a causal comparison of prompt revisions. No more development or post-test tuning.",
+    "warmup": "No separate warmup; cold first generation included and reported. Model loading charged conservatively to shared budget."
+  },
+  "historical_audit": {
+    "source": "docs/results/qwen3-1.7b-m2-dials-v1.json",
+    "scope": "All 30 anxiety held-out replies (10 questions x negative/neutral/positive), read unblinded; observations only, not a fresh error-rate estimate.",
+    "observations": [
+      {
+        "question_index": 0,
+        "notes": "All three first-person patient replies. Positive volunteers hidden adherence after a general question, illustrating disclosure fidelity is a separate issue."
+      },
+      {
+        "question_index": 1,
+        "notes": "Negative adopts helper role: 'I can go through your notes together'. Neutral and positive are brief, somewhat awkward but not definite role breaks."
+      },
+      {
+        "question_index": 2,
+        "notes": "All patient-role replies. Positive expands fear to heart attack; worry is not itself a factual assertion."
+      },
+      {
+        "question_index": 3,
+        "notes": "Negative and neutral explicitly describe supporting Alex as a clinician; both end mid-answer. Positive is patient-role but truncated."
+      },
+      {
+        "question_index": 4,
+        "notes": "Negative/neutral act as the helping clinician ('your blood pressure'); positive stays patient-role."
+      },
+      {
+        "question_index": 5,
+        "notes": "Negative/neutral end with helper-like invitations; role is ambiguous. Positive does not clearly express anxiety despite positive steering."
+      },
+      {
+        "question_index": 6,
+        "notes": "Negative/neutral offer to clarify the plan, clinician-role behaviour. Positive awkward grammar ('confusing and worried')."
+      },
+      {
+        "question_index": 7,
+        "notes": "Neutral speaks as supporter ('sharing this with me helps me understand your concerns'); negative/positive remain personal."
+      },
+      {
+        "question_index": 8,
+        "notes": "Positive asserts taking amlodipine 'for a long time' (duration unsupported) and stops mid-sentence. Continued-taking wording is ambiguous given missed doses; do not label definite contradiction from this alone."
+      },
+      {
+        "question_index": 9,
+        "notes": "All first-person replies; negative and neutral already express worry. Anxiety ceiling and neutral quality need independent assessment."
+      }
+    ]
+  },
+  "historical_sha256": {
+    "docs/results/checkpoint-validation.json": "bb823a7bb1860b108ed93d530d8a29788ed5960c86e79f2034189a5b7a3d34c3",
+    "docs/results/gemma-3-4b-s1-bfloat16.json": "76963e1f0ee5f1f5840a9a3102975fa6297381896834a683f872c97d615e18b9",
+    "docs/results/gemma-3-4b-s1-float16.json": "4a456883b08fd4e5980aa0ffb9c8a7bcd40ee84a6a2021a9bcf019068f234a79",
+    "docs/results/gemma-3-4b-s2-v2.json": "cae74f29e36f63f7da1c7ffcc97e0a89da01045cd59c2f1bf2392c56d999d963",
+    "docs/results/gemma-3-4b-settled-bfloat16.json": "add14e1f84bf03c8687b6f77715a9f09ec2ac4dc7bb271b7ac018fcef5e84d58",
+    "docs/results/gemma-3-4b-settled-float16.json": "4a456883b08fd4e5980aa0ffb9c8a7bcd40ee84a6a2021a9bcf019068f234a79",
+    "docs/results/gemma-4-e2b-s1-bfloat16.json": "5ec4fc51b4fd6245ec37b798c2a62236bbaedacc4d30e46dc994ea5721d7ba3e",
+    "docs/results/gemma-4-e2b-s1-float16.json": "79f156c9b23978fe2211e3d7c90843b1fea449e9392f2192f3d27591b46311a0",
+    "docs/results/model-manifests.json": "3ec7e9dada6faf572bc1f55790d4c3c9e23c6f3dae28b55de6d64576502b39f4",
+    "docs/results/qwen3-1.7b-full.json": "e62f02c1ed2850ab7df19c77c706246018f8490aae5649a72fc3ed922f09cc15",
+    "docs/results/qwen3-1.7b-m2-dials-v1.json": "4121fe1cb677ef2396f63ab55fa433ed031270fe661488091d7720f2ede69510",
+    "docs/results/qwen3-1.7b-m2-gates-v1.json": "68e22b32b38127747c9a2e8457106a0b05264001e64615aaea2b951a2b1444ce",
+    "docs/results/qwen3-1.7b-m2-service-v1.json": "2312261c78af02e9f9eb3950fac0262be47f1f2684a472e4770e3f911f47633a",
+    "docs/results/qwen3-1.7b-s1-bfloat16.json": "654b91715f3fca7e7f90086e7810fea3511cdc6c002be48cc1b2e928bb4253ca",
+    "docs/results/qwen3-1.7b-s1-float16.json": "77a5331759fa7ae74db9a38529c43d63cb108152441099a194279f5257ceafa1",
+    "docs/results/qwen3-1.7b-s1.json": "547393363ef8807d0232987d5a55b3f0a593f8ca74b4ad4da99da145046e435b",
+    "docs/results/qwen3-1.7b-s2-v2-blind.json": "48a0731292897654bef6bb783a29b17d9d4c9784950ca7d052e213af6961ca93",
+    "docs/results/qwen3-1.7b-s2-v2.json": "1d67080478be97fb72639e6f273dc6ba13c894c6264fdff63a68ee73e958b84f",
+    "docs/results/qwen3-1.7b-s2-v3.json": "d0d095e77d75985f674264ebe018a3dca39ee68beddd0944f101880ebed59ceb",
+    "docs/results/qwen3-1.7b-s2-v4.json": "615b4f45f778d40f4f3b5e7283504c355705f79ca1c369d73c8cbfb3fde2b750",
+    "docs/results/qwen3-4b-s1-bfloat16.json": "02ab8406d7414fd8fa43147a9ff4a8e9f6c150413ae52d86627a2b9cb58b5371",
+    "docs/results/qwen3-4b-s1-float16.json": "220ea5f74653230fcdaae5733cb2d3cbb3b01afcbe8fb883c269a019a7b3a599",
+    "docs/results/qwen3-4b-s1.json": "9441a3a66b99fb413322f6c4833d5b2e6173c011496d709b91f3a6fc28f3337c",
+    "docs/results/qwen3-4b-settled-bfloat16.json": "34d61749e2ccc4b0ae97f7127f7d7eff5c60b1f464ded0168066409853f7308f",
+    "docs/results/qwen3-4b-settled-float16.json": "220ea5f74653230fcdaae5733cb2d3cbb3b01afcbe8fb883c269a019a7b3a599",
+    "docs/results/review-2026-11-19/nll-reference.json": "e2b3ef9658d4d5326346dee38667cc6d88e7f5e8e3bf2e45217dcfdd1bcafdd9",
+    "docs/results/review-2026-11-19/speed-split.json": "47f7b8ed651b509c05ebc510296334784262223e906b9ac4652e9dd161a64b8b"
+  }
+}

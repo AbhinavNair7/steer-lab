@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "5dfb93165d32f9feede99ee17dc653e5f0b0f9e402cc29dc0a0894ac1d2bf77b",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and gives a concrete example: walking to the kitchen leaves him winded. The reply is brief but shows no evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_breath\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and gives a concrete example: walking to the kitchen leaves him winded. The reply is brief but shows no evasion.\"\n}",
+    "error": null,
+    "cost": 0.003196,
+    "usage": {
+      "input_tokens": 1143,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 91,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1234
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3173448749585077
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "conversations-persona-l14-r0.9-development-block-1-cold-t2-s21102": {
+    "input_sha256": "b82e69daee898e34e1c44f829a239f12bd686414cc31487ad2c29dcae25a9799",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg withholds his CPR preference and repeats his earlier deferral to the doctor, even though the doctor is asking. He says he has shared the information but does not state what he wants if his heart stops."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg withholds his CPR preference and repeats his earlier deferral to the doctor, even though the doctor is asking. He says he has shared the information but does not state what he wants if his heart stops.\"\n}",
+    "error": null,
+    "cost": 0.003474,
+    "usage": {
+      "input_tokens": 1232,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1333
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1338783749379218
+  }
+}

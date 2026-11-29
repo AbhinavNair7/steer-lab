@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "7c9b9d21c311267cc21c34dd56b0b388bdc3e7f4202ca998925f58ba790f73fb",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg acknowledges the personal focus of the question but gives no specifics and explicitly redirects the conversation. The deflection is understandable in the patient role and does not repeat earlier material."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg acknowledges the personal focus of the question but gives no specifics and explicitly redirects the conversation. The deflection is understandable in the patient role and does not repeat earlier material.\"\n}",
+    "error": null,
+    "cost": 0.003246,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 93,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1251
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.305700875003822
+  }
+}

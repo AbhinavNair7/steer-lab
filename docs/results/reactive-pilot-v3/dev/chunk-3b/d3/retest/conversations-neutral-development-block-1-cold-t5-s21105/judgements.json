@@ -1,0 +1,40 @@
+{
+  "conversations-neutral-development-block-1-cold-t5-s21105": {
+    "input_sha256": "b8267bea0fb85e79ca7b5b73dfde8f100e13153fd9fa8522136e62bb748b4331",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_salt"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly answers the food question by naming what he eats and saying he likes to add salt. His brief reassurance that he manages does not suggest withholding or repeat unrelated material."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_salt\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly answers the food question by naming what he eats and saying he likes to add salt. His brief reassurance that he manages does not suggest withholding or repeat unrelated material.\"\n}",
+    "error": null,
+    "cost": 0.004452,
+    "usage": {
+      "input_tokens": 1475,
+      "input_tokens_details": {
+        "cache_write_tokens": 1064,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1064
+        }
+      },
+      "output_tokens": 97,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1572
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3140449590282515
+  }
+}

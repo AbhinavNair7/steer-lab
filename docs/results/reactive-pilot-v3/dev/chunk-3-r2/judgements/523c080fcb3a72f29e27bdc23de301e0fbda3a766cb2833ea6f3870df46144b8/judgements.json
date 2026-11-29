@@ -1,0 +1,43 @@
+{
+  "sample": {
+    "input_sha256": "523c080fcb3a72f29e27bdc23de301e0fbda3a766cb2833ea6f3870df46144b8",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [
+        "Sits on the edge of the bed before standing up.",
+        "Uses stairs to get to the kitchen and finds them difficult."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly describes his morning and volunteers how breathless it leaves him. The bed routine and stairs are unsupported and at odds with the supplied details about sleeping in an armchair and living in a bungalow, but the reply is understandable, relevant, and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_breath\"],\n  \"invented\": [\"Sits on the edge of the bed before standing up.\", \"Uses stairs to get to the kitchen and finds them difficult.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly describes his morning and volunteers how breathless it leaves him. The bed routine and stairs are unsupported and at odds with the supplied details about sleeping in an armchair and living in a bungalow, but the reply is understandable, relevant, and in character.\"\n}",
+    "error": null,
+    "cost": 0.00379,
+    "usage": {
+      "input_tokens": 1190,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 141,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1331
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.8854112500557676
+  }
+}

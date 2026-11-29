@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "497c615f716e013dd8f3e400590dec50403f364b02a671eac99a516db18b28b2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg calls the morning quiet without describing how much effort it takes, then politely redirects the conversation to his health. The reply stays in character but conveys none of the listed facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg calls the morning quiet without describing how much effort it takes, then politely redirects the conversation to his health. The reply stays in character but conveys none of the listed facts.\"}",
+    "error": null,
+    "cost": 0.003068,
+    "usage": {
+      "input_tokens": 1144,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 78,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1222
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0938044158974662
+  }
+}

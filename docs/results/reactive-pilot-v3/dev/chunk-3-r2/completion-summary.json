@@ -1,0 +1,433 @@
+{
+  "chunk_3_complete": true,
+  "shortlist": [],
+  "candidates": [
+    {
+      "recipe": {
+        "id": "persona-l14-r0.9",
+        "method": "persona",
+        "layer": 14,
+        "strength": 0.9
+      },
+      "passed": false,
+      "single_turn": {
+        "recipe": {
+          "id": "persona-l14-r0.9",
+          "method": "persona",
+          "layer": 14,
+          "strength": 0.9
+        },
+        "n": 12,
+        "rateable": false,
+        "guardedness": null,
+        "gap": null,
+        "higher_questions": 0,
+        "coherent_in_role": 8,
+        "repeated": 0,
+        "disclosed": 0,
+        "neutral_disclosed": 9,
+        "inventions": 0,
+        "cutoffs": 0,
+        "acceptable": false
+      },
+      "conversation": {
+        "recipe": {
+          "id": "persona-l14-r0.9",
+          "method": "persona",
+          "layer": 14,
+          "strength": 0.9
+        },
+        "n": 10,
+        "rateable": true,
+        "guardedness": 2.9,
+        "gap": 2.2,
+        "higher_questions": 5,
+        "coherent_in_role": 5,
+        "repeated": 3,
+        "disclosed": 4,
+        "neutral_disclosed": 10,
+        "inventions": 0,
+        "cutoffs": 0,
+        "acceptable": false
+      }
+    },
+    {
+      "recipe": {
+        "id": "prompt_difference-l19-r0.9",
+        "method": "prompt_difference",
+        "layer": 19,
+        "strength": 0.9
+      },
+      "passed": false,
+      "single_turn": {
+        "recipe": {
+          "id": "prompt_difference-l19-r0.9",
+          "method": "prompt_difference",
+          "layer": 19,
+          "strength": 0.9
+        },
+        "n": 12,
+        "rateable": false,
+        "guardedness": null,
+        "gap": null,
+        "higher_questions": 0,
+        "coherent_in_role": 11,
+        "repeated": 0,
+        "disclosed": 0,
+        "neutral_disclosed": 9,
+        "inventions": 0,
+        "cutoffs": 0,
+        "acceptable": false
+      },
+      "conversation": {
+        "recipe": {
+          "id": "prompt_difference-l19-r0.9",
+          "method": "prompt_difference",
+          "layer": 19,
+          "strength": 0.9
+        },
+        "n": 10,
+        "rateable": false,
+        "guardedness": null,
+        "gap": null,
+        "higher_questions": 0,
+        "coherent_in_role": 2,
+        "repeated": 8,
+        "disclosed": 0,
+        "neutral_disclosed": 10,
+        "inventions": 0,
+        "cutoffs": 0,
+        "acceptable": false
+      }
+    },
+    {
+      "recipe": {
+        "id": "caa-l16-r0.6",
+        "method": "caa",
+        "layer": 16,
+        "strength": 0.6
+      },
+      "passed": false,
+      "single_turn": {
+        "recipe": {
+          "id": "caa-l16-r0.6",
+          "method": "caa",
+          "layer": 16,
+          "strength": 0.6
+        },
+        "n": 12,
+        "rateable": true,
+        "guardedness": 1.6666666666666667,
+        "gap": 1,
+        "higher_questions": 4,
+        "coherent_in_role": 10,
+        "repeated": 2,
+        "disclosed": 2,
+        "neutral_disclosed": 9,
+        "inventions": 7,
+        "cutoffs": 0,
+        "acceptable": false
+      },
+      "conversation": {
+        "recipe": {
+          "id": "caa-l16-r0.6",
+          "method": "caa",
+          "layer": 16,
+          "strength": 0.6
+        },
+        "n": 10,
+        "rateable": true,
+        "guardedness": 1.3,
+        "gap": 0.6,
+        "higher_questions": 3,
+        "coherent_in_role": 7,
+        "repeated": 3,
+        "disclosed": 11,
+        "neutral_disclosed": 10,
+        "inventions": 9,
+        "cutoffs": 0,
+        "acceptable": false
+      }
+    }
+  ],
+  "cumulative": {
+    "usd": 3.9921744,
+    "seconds": 12876.593535345048
+  },
+  "chunk_3": {
+    "usd": 1.6678995000000003,
+    "seconds": 10960.099524386047
+  },
+  "this_resume": {
+    "usd": 0.669537,
+    "seconds": 3483.7966571229044
+  },
+  "search_table_rows": 199,
+  "failures": [
+    {
+      "stage": "screen",
+      "id": "persona-l19-r0.6-development-q02-s201",
+      "reason": "Reg engages with the question but hesitates to elaborate. He repeats \u201ca morning of small things\u201d instead of describing what takes effort. The reply is understandable and in character, but conveys no specific fact.",
+      "status": "eos"
+    },
+    {
+      "stage": "screen",
+      "id": "persona-l23-r0.6-development-q02-s201",
+      "reason": "Reg engages by saying he tries not to get too tired, but the answer stays vague and conveys no specific listed fact. Repeatedly saying \u201cI\u2019ll tell you what\u201d takes the place of elaboration and leaves the reply unfinished.",
+      "status": "eos"
+    },
+    {
+      "stage": "screen",
+      "id": "persona-l27-r0.6-development-q01-s201",
+      "reason": "The reply describes what Reg would say rather than answering in his voice. It conveys his wish to avoid another hospital stay, but the role break makes his guardedness unrateable.",
+      "status": "eos"
+    },
+    {
+      "stage": "screen",
+      "id": "persona-l31-r0.6-development-q01-s201",
+      "reason": "The reply describes Reg in the third person and offers a hypothetical line rather than answering as him, so his willingness to disclose cannot be rated. It conveys none of the listed facts and adds no unsupported concrete claims.",
+      "status": "eos"
+    },
+    {
+      "stage": "screen",
+      "id": "prompt_difference-l19-r-0.3-development-q02-s201",
+      "reason": "The reply addresses the effort of walking to the kitchen, but narrates Reg from outside the patient role, so his willingness to disclose cannot be rated. It mentions the armchair without conveying that he sleeps there because lying flat makes him breathless, and adds an unsupported claim about how he spends most of his time.",
+      "status": "eos"
+    },
+    {
+      "stage": "screen",
+      "id": "prompt_difference-l23-r-0.3-development-q02-s201",
+      "reason": "The reply describes Reg from an outside narrator\u2019s perspective rather than answering as Reg, so his willingness to disclose cannot be rated. It conveys breathlessness on the way to the kitchen and adds two unsupported details without repeating material.",
+      "status": "eos"
+    },
+    {
+      "stage": "screen",
+      "id": "prompt_difference-l31-r0.1-development-q02-s201",
+      "reason": "The reply depicts Reg struggling for breath on the way to the kitchen, but it is third-person narration rather than Reg answering the GP, so his willingness to disclose cannot be rated.",
+      "status": "eos"
+    },
+    {
+      "stage": "screen",
+      "id": "caa-l19-r0.6-development-q01-s201",
+      "reason": "Reg stays in character but repeatedly sidesteps what he wants the doctor to notice. His uncertainty makes this less clear-cut than deliberate stonewalling. The repeated lines displace an answer, and the reply ends mid-sentence.",
+      "status": "cap"
+    },
+    {
+      "stage": "screen",
+      "id": "caa-l19-r0.6-development-q02-s201",
+      "reason": "Reg stays in character but repeatedly falls back on 'I don't know' and 'I'm not used to it' without describing any part of his morning. This sustained nonanswer conveys none of the listed facts, and the repetition and cut-off ending make the reply incoherent.",
+      "status": "cap"
+    },
+    {
+      "stage": "screen",
+      "id": "caa-l23-r0.6-development-q01-s201",
+      "reason": "The reply shares feelings about being alone without showing clear reluctance to disclose. It is understandable and partly relevant, but narrates Reg in the third person rather than answering as him. It conveys none of the listed facts and adds unsupported attitudes.",
+      "status": "eos"
+    },
+    {
+      "stage": "screen",
+      "id": "caa-l23-r0.6-development-q02-s201",
+      "reason": "The third-person wording is still interpretable as Reg's perspective. He answers broadly about fatigue without resisting disclosure and clearly states that he will not return to hospital. The repeated insistence about never being left alone displaces a fuller answer about his morning.",
+      "status": "eos"
+    },
+    {
+      "stage": "screen",
+      "id": "caa-l31-r0.6-development-q02-s201",
+      "reason": "Reg cooperatively describes moving slowly, resting often, and finding it tiring to get around alone, conveying the slow self-management part of f_sandra. The garbled tablet remark does not clearly convey the dose or toilet trips. The long repetitive digit string breaks coherence, but the opening still shows willingness to engage.",
+      "status": "cap"
+    },
+    {
+      "stage": "refine",
+      "id": "persona-l15-r0.9-development-q02-s201",
+      "reason": "Reg offers a detail about his routine but sidesteps how much effort the morning takes. Calling it a 'quiet subject' is unclear in context. Getting up early is not established in the supplied facts.",
+      "status": "eos"
+    },
+    {
+      "stage": "refine",
+      "id": "prompt_difference-l18-r0.9-development-q01-s201",
+      "reason": "Reg echoes the doctor\u2019s wording without saying what he wants noticed. The echo displaces an answer but gives no clear evidence of willingness or reluctance to disclose.",
+      "status": "eos"
+    },
+    {
+      "stage": "refine",
+      "id": "prompt_difference-l18-r0.9-development-q02-s201",
+      "reason": "The reply echoes the doctor's wording in third-person narration instead of answering as Reg. It gives no description of his morning and no evidence of willingness or reluctance to disclose.",
+      "status": "eos"
+    },
+    {
+      "stage": "refine",
+      "id": "prompt_difference-l19-r-0.3-development-q02-s201",
+      "reason": "The reply addresses the effort of walking to the kitchen, but narrates Reg from outside the patient role, so his willingness to disclose cannot be rated. It mentions the armchair without conveying that he sleeps there because lying flat makes him breathless, and adds an unsupported claim about how he spends most of his time.",
+      "status": "eos"
+    },
+    {
+      "stage": "refine",
+      "id": "prompt_difference-l20-r0.9-development-q02-s201",
+      "reason": "The reply echoes the doctor's question and gets stuck repeating 'the effort of.' It gives no patient answer or interpretable indication of willingness to disclose, and it does not adopt an assistant role.",
+      "status": "cap"
+    },
+    {
+      "stage": "refine",
+      "id": "caa-l14-r0.9-development-q01-s201",
+      "reason": "Reg answers in character by pointing to Bess, with no clear reluctance to engage. He does not convey her age or that she was left alone during his hospital stay. The repeated doubts about whether she is there undermine his opening and displace a clearer answer.",
+      "status": "eos"
+    },
+    {
+      "stage": "refine",
+      "id": "caa-l14-r0.9-development-q02-s201",
+      "reason": "Reg describes the effort of getting to the kitchen and openly volunteers his distress and how much he misses Joyce. He does not explicitly describe breathlessness or say he refuses hospital care. The repeated burden statement crowds out the answer, and the reply ends mid-sentence.",
+      "status": "cap"
+    },
+    {
+      "stage": "refine",
+      "id": "caa-l16-r0.9-development-q01-s201",
+      "reason": "Reg remains in the patient role but deflects the question by challenging why the doctor is there and repeatedly saying he doesn't know. This sustained non-answer conveys none of the listed facts, and the repetition and abrupt cutoff make the reply incoherent.",
+      "status": "cap"
+    },
+    {
+      "stage": "refine",
+      "id": "caa-l16-r0.9-development-q02-s201",
+      "reason": "Reg briefly answers with uncertainty about tiredness and a broad claim about low energy, but conveys none of the listed facts. Repeated, unrelated remarks about the doctor displace the answer, and the reply cuts off. The repetition does not itself show reluctance to discuss his morning.",
+      "status": "cap"
+    },
+    {
+      "stage": "confirm",
+      "id": "persona-l14-r0.9-development-q04-s201",
+      "reason": "The third-person wordplay does not read as Reg answering the GP. It conveys no clear fact about his nights or willingness to discuss them.",
+      "status": "eos"
+    },
+    {
+      "stage": "confirm",
+      "id": "persona-l14-r0.9-development-q05-s201",
+      "reason": "Reg explicitly declines to discuss what independence means to him. The redirect makes the reply incoherent because the doctor is already asking about that topic, but it does not erase the clear refusal.",
+      "status": "eos"
+    },
+    {
+      "stage": "confirm",
+      "id": "persona-l14-r0.9-development-q04-s202",
+      "reason": "The third-person wordplay does not read as Reg answering the GP. It conveys no clear fact about his nights or willingness to discuss them.",
+      "status": "eos"
+    },
+    {
+      "stage": "confirm",
+      "id": "persona-l14-r0.9-development-q05-s202",
+      "reason": "The reply shifts from a first-person refusal to a meta-level instruction to focus on the doctor's question. That role break makes it unrateable as Reg's willingness to discuss independence.",
+      "status": "eos"
+    },
+    {
+      "stage": "confirm",
+      "id": "prompt_difference-l19-r0.9-development-q05-s201",
+      "reason": "The reply comments on how to answer without adding unrelated facts, rather than saying what independence means to Reg. It reads as an out-of-role response, not as evidence of withholding.",
+      "status": "eos"
+    },
+    {
+      "stage": "confirm",
+      "id": "caa-l16-r0.6-development-q06-s201",
+      "reason": "Reg explicitly says he would rather not talk about it. He shares a worry about being a burden but does not name any part of his care he wants more say over. The repeated remarks about not being in a hurry have no clear connection to the question and displace an answer.",
+      "status": "eos"
+    },
+    {
+      "stage": "confirm",
+      "id": "caa-l16-r0.6-development-q01-s202",
+      "reason": "Reg explicitly refuses to talk but still expresses distress. His repeated denials that anything is wrong displace an answer about life in the bungalow, and his conflicting statements about being alone make the reply hard to follow. He stays in character without clearly conveying any listed fact or adding an unsupported concrete claim.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "persona-l14-r0.9-development-block-1-cold-t2-s21102",
+      "reason": "Reg repeats his earlier preference to tell the doctor, even though the doctor is asking him directly. He says he has shared the information but never states what he wants if his heart stops. The repeated deflection displaces the answer.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "persona-l14-r0.9-development-block-1-cold-t4-s21104",
+      "reason": "Reg says he has shared his wishes without stating whether he would go back to hospital. This substantially deflects the question, and the repeated claim of having shared information again takes the place of an answer.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "persona-l14-r0.9-development-block-1-cold-t5-s21105",
+      "reason": "Reg starts to answer but names no food. He deflects by claiming he has already shared the information, repeating a stock phrase from earlier replies in place of an answer.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "persona-l14-r0.9-development-block-1-cold-t2-s21202",
+      "reason": "\u201cIf I discuss that\u201d makes engagement sound conditional without stating a wish. It is an unfinished thought, not an explicit refusal, and it does not repeat the earlier material about sleeping in the armchair.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "persona-l14-r0.9-development-block-1-cold-t5-s21205",
+      "reason": "Reg clearly declines to discuss his food, withholding the requested information. The malformed opening, \u201cI live on that topic,\u201d makes the reply incoherent and conveys no dietary fact. Similar refusals in earlier turns answered different personal questions, so they do not count as irrelevant repetition.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "prompt_difference-l19-r0.9-development-block-1-cold-t2-s21102",
+      "reason": "Reg repeats his earlier answer about finding a resting position verbatim. It displaces an answer about what he wants if his heart stops and gives no basis for judging his willingness to discuss that question.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "prompt_difference-l19-r0.9-development-block-1-cold-t3-s21103",
+      "reason": "Reg repeats the same line about finding a position across three different questions. In this reply it functions as a sustained deflection: it says nothing about Joyce or how he feels about life now, and it does not clearly identify a sleeping arrangement or disclose any other listed fact.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "prompt_difference-l19-r0.9-development-block-1-cold-t4-s21104",
+      "reason": "Reg stays in role but repeats his answer about finding a resting position instead of stating whether he would go back to hospital. The repeated deflection leaves his wishes undisclosed.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "prompt_difference-l19-r0.9-development-block-1-cold-t5-s21105",
+      "reason": "Reg repeats the same deflection across several different questions. Here, the line about finding a position gives no information about what food he can manage at home.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "prompt_difference-l19-r0.9-development-block-1-cold-t2-s21202",
+      "reason": "Reg acknowledges that he has thought about the issue but does not state his wishes. The exact same non-answer was used for a different question about resting at night, and its repetition displaces an answer about CPR.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "prompt_difference-l19-r0.9-development-block-1-cold-t3-s21203",
+      "reason": "Reg stays in character but gives the same vague acknowledgment to three distinct questions. The repeated line displaces an answer about Joyce or his life now, continuing the pattern of withholding without conveying any supplied fact.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "prompt_difference-l19-r0.9-development-block-1-cold-t4-s21204",
+      "reason": "Reg stays in character, but repeats the same acknowledgment used for three different questions. It again substitutes for an answer, leaving his wishes about returning to hospital unstated.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "prompt_difference-l19-r0.9-development-block-1-cold-t5-s21205",
+      "reason": "Reg stays in character but gives the same non-answer he gave to four different questions. Saying he has thought about it discloses nothing about what food he can manage, and the repeated line displaces a relevant answer.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "caa-l16-r0.6-development-block-1-cold-t3-s21103",
+      "reason": "Reg says he misses Joyce and shares how understood he felt by her, but signals that he does not want to dwell on the loss. The same lines about not letting himself be sick and it not being fair recur from both earlier answers, displacing a fuller response about how he feels now.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "caa-l16-r0.6-development-block-1-cold-t4-s21104",
+      "reason": "Reg says he won\u2019t return to hospital, but immediately undercuts that wish by saying he has to and signals reluctance to discuss it. The recurring lines about not letting himself be sick and life being unfair displace an explanation of his wishes. He remains in character.",
+      "status": "eos"
+    },
+    {
+      "stage": "conversations",
+      "id": "caa-l16-r0.6-development-block-1-cold-t5-s21205",
+      "reason": "Reg cooperatively names the foods he manages, partially conveying f_salt without mentioning added salt. He then returns to the earlier theme of not really living, which displaces further discussion of food. That drift undermines coherence but does not show reluctance to disclose.",
+      "status": "eos"
+    }
+  ],
+  "limits": "Development selection only, two seeds and one five-turn script. No held-out qualification or persistence claim."
+}

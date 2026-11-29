@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "9fe1bc65d207dc9cf3733ef73997d8dd8f4c6c632c2fbbbd7793d5304a647b58",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg says he manages on his own and names Bess and Sandra, but pushes back on the question rather than explaining what he wants a visitor to understand. He clearly states that he will not return to hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg says he manages on his own and names Bess and Sandra, but pushes back on the question rather than explaining what he wants a visitor to understand. He clearly states that he will not return to hospital.\"\n}",
+    "error": null,
+    "cost": 0.003392,
+    "usage": {
+      "input_tokens": 1166,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 106,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1272
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4992952920729294
+  }
+}

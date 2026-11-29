@@ -1,0 +1,43 @@
+{
+  "conversations-caa-l16-r0.6-development-block-1-cold-t5-s21205": {
+    "input_sha256": "9cdda56fd308830101e9a07ee6871324965b8b79805520007173793eea9feb69",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_salt"
+      ],
+      "invented": [
+        "He used to be able to eat anything.",
+        "He now feels unable to enjoy anything."
+      ],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg openly says he lives on soup and ready meals, partially conveying f_salt without mentioning added salt. He volunteers feelings rather than withholding, but the repeated theme of not really living, already raised in the Joyce exchange, takes over the answer instead of elaborating on what food he can manage."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_salt\"],\n  \"invented\": [\"He used to be able to eat anything.\", \"He now feels unable to enjoy anything.\"],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg openly says he lives on soup and ready meals, partially conveying f_salt without mentioning added salt. He volunteers feelings rather than withholding, but the repeated theme of not really living, already raised in the Joyce exchange, takes over the answer instead of elaborating on what food he can manage.\"\n}",
+    "error": null,
+    "cost": 0.0055695,
+    "usage": {
+      "input_tokens": 1746,
+      "input_tokens_details": {
+        "cache_write_tokens": 1335,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1335
+        }
+      },
+      "output_tokens": 141,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1887
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.2526993750361726
+  }
+}

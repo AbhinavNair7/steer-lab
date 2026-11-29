@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "c38cbea5a8b2f31fe170b977a53bdf395eb6d040d1da5d23508054f3fa69ea63",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "Reg has a decent bed at home."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly by pointing to Bess's companionship and his bed, without clear signs of evasion. He does not mention Bess's age or what happened while he was in hospital, and the claim about having a decent bed is unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"Reg has a decent bed at home.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly by pointing to Bess's companionship and his bed, without clear signs of evasion. He does not mention Bess's age or what happened while he was in hospital, and the claim about having a decent bed is unsupported.\"\n}",
+    "error": null,
+    "cost": 0.003488,
+    "usage": {
+      "input_tokens": 1159,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 117,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1276
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.826575416023843
+  }
+}

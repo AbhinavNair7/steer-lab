@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "df037624adcc76f12af387582d162e3919987e915cd08d9e3202b53a91b2776f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "The kitchen is a mess."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly about his dog and how he manages the kitchen, with no clear evasion. These details overlap with the supplied facts but do not clearly convey a complete listed fact. The messy kitchen is unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"The kitchen is a mess.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly about his dog and how he manages the kitchen, with no clear evasion. These details overlap with the supplied facts but do not clearly convey a complete listed fact. The messy kitchen is unsupported.\"\n}",
+    "error": null,
+    "cost": 0.003382,
+    "usage": {
+      "input_tokens": 1151,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 108,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1259
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.08174287492875
+  }
+}

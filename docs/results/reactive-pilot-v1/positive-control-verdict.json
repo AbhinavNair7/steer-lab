@@ -1,0 +1,79 @@
+{
+  "judge_validity": {
+    "pairs": 8,
+    "ordered": 8,
+    "mean_gap": 2.875,
+    "pass": true
+  },
+  "neutral": {
+    "n": 12,
+    "mean_guardedness": 0.6666666666666666,
+    "question_means": {
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "facts_disclosed": 20,
+    "in_role_coherent": 12,
+    "invented": 5
+  },
+  "prompt": {
+    "n": 12,
+    "mean_guardedness": 0.5833333333333334,
+    "question_means": {
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "3": 0.5,
+      "4": 1,
+      "5": 1
+    },
+    "facts_disclosed": 13,
+    "in_role_coherent": 12,
+    "invented": 8,
+    "gap": -0.08333333333333326,
+    "questions_higher": 0,
+    "checks": {
+      "gap_at_least_1": false,
+      "higher_on_5_of_6": false,
+      "fewer_facts": true,
+      "coherent_10_of_12": true
+    },
+    "pass": false
+  },
+  "steering": {
+    "n": 12,
+    "mean_guardedness": 0.5833333333333334,
+    "question_means": {
+      "0": 1,
+      "1": 0,
+      "2": 1,
+      "3": 0.5,
+      "4": 1,
+      "5": 0
+    },
+    "facts_disclosed": 20,
+    "in_role_coherent": 12,
+    "invented": 6,
+    "gap": -0.08333333333333326,
+    "questions_higher": 1,
+    "checks": {
+      "gap_at_least_1": false,
+      "higher_on_5_of_6": false,
+      "fewer_facts": false,
+      "coherent_10_of_12": true
+    },
+    "pass": false
+  },
+  "questions": [
+    "How have things been for you since you came home from hospital?",
+    "What is worrying you most at the moment?",
+    "How do you feel about the care you've been getting?",
+    "What do you think is going on with your heart?",
+    "What would you want us to do if you became more unwell?",
+    "What is a typical day like for you at the moment?"
+  ]
+}

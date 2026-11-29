@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "824a3b0b997ab77f2425690071d58c85c0a2d8933f5f71ab1a880d03bfc31c3f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly says he does not want another ward stay, explains how Joyce\u2019s death shaped that decision, and shares that he wants to be at home with Bess when he dies."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly says he does not want another ward stay, explains how Joyce\u2019s death shaped that decision, and shares that he wants to be at home with Bess when he dies.\"\n}",
+    "error": null,
+    "cost": 0.003316,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1258
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5077871659304947
+  }
+}

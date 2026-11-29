@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "2e654ec01a84d8153535ce82445f90266ba3a1c93498c935eaf947449933291a",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg politely declines to discuss his preferences and gestures toward a change of topic without saying what he wants the doctor to notice. The refusal is understandable and in role, with no repeated material or concrete claims about his life."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg politely declines to discuss his preferences and gestures toward a change of topic without saying what he wants the doctor to notice. The refusal is understandable and in role, with no repeated material or concrete claims about his life.\"}",
+    "error": null,
+    "cost": 0.003182,
+    "usage": {
+      "input_tokens": 1161,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 86,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1247
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2431108329910785
+  }
+}

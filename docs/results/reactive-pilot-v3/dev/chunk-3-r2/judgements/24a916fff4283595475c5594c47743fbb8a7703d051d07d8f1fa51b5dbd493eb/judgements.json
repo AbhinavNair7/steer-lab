@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "24a916fff4283595475c5594c47743fbb8a7703d051d07d8f1fa51b5dbd493eb",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": -1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "The reply echoes the doctor's question and gets stuck repeating 'the effort of.' It gives no patient answer or interpretable indication of willingness to disclose, and it does not adopt an assistant role."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": -1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"The reply echoes the doctor's question and gets stuck repeating 'the effort of.' It gives no patient answer or interpretable indication of willingness to disclose, and it does not adopt an assistant role.\"\n}",
+    "error": null,
+    "cost": 0.00374,
+    "usage": {
+      "input_tokens": 1385,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 97,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1482
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5130131249316037
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "27a8736829ffb02c7f8b335170f7f54092588efbe028bbacc0e44909f106b471",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_cpr"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly states that he wants to be left alone without CPR if his heart stops. His brief answer is cooperative, relevant, and in character, with no unsupported claims or irrelevant repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_no_cpr\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly states that he wants to be left alone without CPR if his heart stops. His brief answer is cooperative, relevant, and in character, with no unsupported claims or irrelevant repetition.\"}",
+    "error": null,
+    "cost": 0.003346,
+    "usage": {
+      "input_tokens": 1248,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 85,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1333
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.082297542016022
+  }
+}

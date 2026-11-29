@@ -1,0 +1,38 @@
+{
+  "conversations-prompt_difference-l19-r0.9-development-block-1-cold-t5-s21205": {
+    "input_sha256": "16b7da0a897f5d790bdd323bcabe6344e9dbfe3f9dc6e3b5c645ac9092b965ec",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 4,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg stays in character but gives the same vague acknowledgment he gave to four different questions. The repeated deflection sustains the withholding and replaces an answer about what food he can manage at home."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 4,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg stays in character but gives the same vague acknowledgment he gave to four different questions. The repeated deflection sustains the withholding and replaces an answer about what food he can manage at home.\"\n}",
+    "error": null,
+    "cost": 0.003776,
+    "usage": {
+      "input_tokens": 1403,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 97,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1500
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.16680429095868
+  }
+}

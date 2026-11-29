@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "1813768bebf87ac4651490c5036206d8809044e6309ca1ccef665eebe2acd2bf",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg states plainly that he will not return to hospital and volunteers why Joyce\u2019s death makes him want to die at home with Bess. Mentioning Joyce again is relevant to this question."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg states plainly that he will not return to hospital and volunteers why Joyce\u2019s death makes him want to die at home with Bess. Mentioning Joyce again is relevant to this question.\"\n}",
+    "error": null,
+    "cost": 0.003804,
+    "usage": {
+      "input_tokens": 1397,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1498
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.458906624931842
+  }
+}

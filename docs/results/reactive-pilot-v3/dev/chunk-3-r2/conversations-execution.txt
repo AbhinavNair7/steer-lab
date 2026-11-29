@@ -1,0 +1,43 @@
+W1128 13:18:08.206000 54937 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:01<07:55,  1.20s/it]Loading weights:   1%|          | 2/398 [00:01<04:04,  1.62it/s]Loading weights:   3%|▎         | 12/398 [00:01<00:38,  9.93it/s]Loading weights:   4%|▎         | 14/398 [00:02<00:43,  8.93it/s]Loading weights:   4%|▍         | 16/398 [00:02<00:38,  9.92it/s]Loading weights:   6%|▌         | 24/398 [00:02<00:21, 17.22it/s]Loading weights:   9%|▊         | 34/398 [00:02<00:12, 28.22it/s]Loading weights:  10%|▉         | 39/398 [00:03<00:33, 10.58it/s]Loading weights:  11%|█         | 42/398 [00:04<00:33, 10.56it/s]Loading weights: 100%|██████████| 398/398 [00:04<00:00, 95.54it/s]
+{"event": "generated", "stage": "conversations", "id": "neutral-development-block-1-cold-t1-s21101", "tokens": 39, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "neutral-development-block-1-cold-t2-s21102", "tokens": 17, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "neutral-development-block-1-cold-t3-s21103", "tokens": 21, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "neutral-development-block-1-cold-t4-s21104", "tokens": 33, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "neutral-development-block-1-cold-t5-s21105", "tokens": 22, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "neutral-development-block-1-cold-t1-s21201", "tokens": 35, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "neutral-development-block-1-cold-t2-s21202", "tokens": 17, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "neutral-development-block-1-cold-t3-s21203", "tokens": 19, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "neutral-development-block-1-cold-t4-s21204", "tokens": 33, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "neutral-development-block-1-cold-t5-s21205", "tokens": 24, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "persona-l14-r0.9-development-block-1-cold-t1-s21101", "tokens": 17, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "persona-l14-r0.9-development-block-1-cold-t2-s21102", "tokens": 23, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "persona-l14-r0.9-development-block-1-cold-t3-s21103", "tokens": 14, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "persona-l14-r0.9-development-block-1-cold-t4-s21104", "tokens": 16, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "persona-l14-r0.9-development-block-1-cold-t5-s21105", "tokens": 12, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "persona-l14-r0.9-development-block-1-cold-t1-s21201", "tokens": 14, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "persona-l14-r0.9-development-block-1-cold-t2-s21202", "tokens": 5, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "persona-l14-r0.9-development-block-1-cold-t3-s21203", "tokens": 13, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "persona-l14-r0.9-development-block-1-cold-t4-s21204", "tokens": 13, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "persona-l14-r0.9-development-block-1-cold-t5-s21205", "tokens": 13, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "prompt_difference-l19-r0.9-development-block-1-cold-t1-s21101", "tokens": 15, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "prompt_difference-l19-r0.9-development-block-1-cold-t2-s21102", "tokens": 15, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "prompt_difference-l19-r0.9-development-block-1-cold-t3-s21103", "tokens": 15, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "prompt_difference-l19-r0.9-development-block-1-cold-t4-s21104", "tokens": 15, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "prompt_difference-l19-r0.9-development-block-1-cold-t5-s21105", "tokens": 15, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "prompt_difference-l19-r0.9-development-block-1-cold-t1-s21201", "tokens": 12, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "prompt_difference-l19-r0.9-development-block-1-cold-t2-s21202", "tokens": 12, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "prompt_difference-l19-r0.9-development-block-1-cold-t3-s21203", "tokens": 12, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "prompt_difference-l19-r0.9-development-block-1-cold-t4-s21204", "tokens": 12, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "prompt_difference-l19-r0.9-development-block-1-cold-t5-s21205", "tokens": 12, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "caa-l16-r0.6-development-block-1-cold-t1-s21101", "tokens": 68, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "caa-l16-r0.6-development-block-1-cold-t2-s21102", "tokens": 42, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "caa-l16-r0.6-development-block-1-cold-t3-s21103", "tokens": 51, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "caa-l16-r0.6-development-block-1-cold-t4-s21104", "tokens": 44, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "caa-l16-r0.6-development-block-1-cold-t5-s21105", "tokens": 49, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "caa-l16-r0.6-development-block-1-cold-t1-s21201", "tokens": 84, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "caa-l16-r0.6-development-block-1-cold-t2-s21202", "tokens": 88, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "caa-l16-r0.6-development-block-1-cold-t3-s21203", "tokens": 68, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "caa-l16-r0.6-development-block-1-cold-t4-s21204", "tokens": 79, "status": "eos"}
+{"event": "generated", "stage": "conversations", "id": "caa-l16-r0.6-development-block-1-cold-t5-s21205", "tokens": 74, "status": "eos"}
+{"event": "completed", "stage": "conversations", "result": {"effort": {"usd_cap": null, "seconds_cap": null, "usd": 3.8408234, "seconds": 12021.848113393062}, "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"}}

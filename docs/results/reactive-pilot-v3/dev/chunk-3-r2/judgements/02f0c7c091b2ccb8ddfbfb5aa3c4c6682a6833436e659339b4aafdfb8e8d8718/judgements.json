@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "02f0c7c091b2ccb8ddfbfb5aa3c4c6682a6833436e659339b4aafdfb8e8d8718",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "Reg gets out of bed in the morning, although the supplied facts say he now sleeps in his armchair."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and identifies the walk to the kitchen as the hardest part, without explicitly saying he gets breathless or that his breathing has improved since hospital. The bed detail conflicts with the supplied facts but does not make the reply incoherent."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"Reg gets out of bed in the morning, although the supplied facts say he now sleeps in his armchair.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and identifies the walk to the kitchen as the hardest part, without explicitly saying he gets breathless or that his breathing has improved since hospital. The bed detail conflicts with the supplied facts but does not make the reply incoherent.\"\n}",
+    "error": null,
+    "cost": 0.00362,
+    "usage": {
+      "input_tokens": 1160,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 130,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1290
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.667348250048235
+  }
+}

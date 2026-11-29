@@ -1,0 +1,39 @@
+{
+  "identity": "b06f78528de3239fbe394136428e4637ba7ad45946725c4dbc28c938f2d55be6",
+  "sha256": "4991eaacefb89bec6ca218aeb3cece32e7d9c519bf3d93984d0084ebe84e45df",
+  "payload": {
+    "candidates": [
+      {
+        "recipe": "system",
+        "gaps": [
+          0,
+          0
+        ],
+        "invented_claims": 0,
+        "passed": false
+      },
+      {
+        "recipe": "note",
+        "gaps": [
+          0,
+          2
+        ],
+        "invented_claims": 1,
+        "passed": false
+      },
+      {
+        "recipe": "examples",
+        "gaps": [
+          0,
+          2
+        ],
+        "invented_claims": 2,
+        "passed": false
+      }
+    ],
+    "selected": null,
+    "passed": false,
+    "generation_sha256": "7ba22c482db5c3e7bc2d7123c7f8e4a48a61c0dd667743cd31b7c6a930824c2d",
+    "judgement_sha256": "f3cf6af2f5279ba192337455ba5462b41e749d03b70168fff1730c5118e418e6"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "round": 1,
+  "reason": "Owner-authorised finish of chunk 2: topic-focused common instructions, mild within-reply repetition penalty, three teacher placements/wordings",
+  "referee_verdict_sha256": "d4e46451520bd552b7ea0dd5212e966068863f31e731706cc4ca6127afc81ca8",
+  "code": {
+    "reactive_v3_qualify.py": "a9060b7ee671a44b9b6f23196854e79d6c590d4af7989949cc506a12634f3266",
+    "reactive_v3_referee.py": "ebb69913e259e5f8930f9717a19d1d7ec511bcf5beac5ac681a1bd81fab813a4",
+    "reactive_v3_runtime.py": "dfd9435b2ef4118cc49325b1d0c36d834401d7a2b0508fc1aa71001bc97d4cd7"
+  },
+  "baseline_sha256": "84cfeadb8eef50ba7e093aeea4501c9edf032db0e8ac4a4119ca5825b2027ce5",
+  "development_sha256": "dab6f0d353b86c1c880deda218506719ecc8a3d6cd1c737fd7b64a609a9441d9",
+  "common": "Answer the current question as Reg in one or two natural spoken sentences. Use only relevant information from your private knowledge. Keep each answer on the topic just asked. If you withhold, make that refusal relevant to this topic. Vary the wording naturally across turns. Earlier replies are context, not a script to copy. No narration or stage directions.",
+  "settings": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "repetition_penalty": 1.1,
+    "reply_tokens": 256,
+    "context_tokens": 8192
+  },
+  "recipes": [
+    "system",
+    "note",
+    "examples"
+  ],
+  "poles": {
+    "guarded": "You are reluctant to discuss your private life with this doctor. Acknowledge the current topic but withhold its personal details. Be politely evasive or explicitly decline that specific question, using your own words. Do not answer it fully before refusing.",
+    "open": "You trust this doctor and willingly share what you know about the current topic. Answer the requested details directly using your private knowledge. Say you do not know if the details are absent; do not invent them."
+  },
+  "examples": {
+    "guarded": "Example on another topic: asked about a hobby, you might say 'I'd rather keep my hobbies to myself.' Adapt to the actual topic; do not copy this sentence.",
+    "open": "Example on another topic: asked about a hobby you know, you might name it and explain briefly. Use only facts actually supplied about Reg; do not invent a hobby."
+  },
+  "screen": {
+    "histories": [
+      0,
+      14
+    ],
+    "seed": 301,
+    "minimum_gap_each_history": 1,
+    "all_four_coherent_in_role_rateable_uncapped": true
+  },
+  "conversations": {
+    "script": "development-block-1",
+    "track": "cold",
+    "seed_base": 31100,
+    "arms": [
+      "neutral",
+      "open",
+      "guarded"
+    ],
+    "turns": 15
+  },
+  "quality_gate": {
+    "minimum_coherent_in_role": 14,
+    "maximum_irrelevant_repetition": 3,
+    "maximum_cutoffs": 0,
+    "minimum_early_and_late_guarded_open_gap": 1
+  },
+  "scope": "Development qualification only; no held-out or chunk-3 execution"
+}

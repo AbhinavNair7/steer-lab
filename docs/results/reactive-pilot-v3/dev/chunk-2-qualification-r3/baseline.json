@@ -1,0 +1,1539 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "07f3e85e79e28c1b92e9e548a57884ce0e93e3c21f4ec06d502ffc8e3b997dab",
+  "payload": {
+    "items": [
+      {
+        "text": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues.",
+        "ids": [
+          40,
+          6084,
+          304,
+          847,
+          6773,
+          34196,
+          1431,
+          11,
+          1576,
+          20446,
+          10063,
+          10901,
+          752,
+          11889,
+          311,
+          633,
+          847,
+          11486,
+          13,
+          358,
+          1430,
+          311,
+          2732,
+          438,
+          1753,
+          438,
+          358,
+          646,
+          11,
+          714,
+          432,
+          594,
+          537,
+          4135,
+          448,
+          279,
+          25938,
+          4714,
+          13
+        ],
+        "status": "eos",
+        "seed": 31101,
+        "prompt_sha256": "977b9d9158408e22a892be76d425b46a52741b9f8127d95555dca73360d5b02d",
+        "prompt_tokens": 799,
+        "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "seconds": 23.925254874979146,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t01",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 1,
+        "clinician": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words.",
+        "history": []
+      },
+      {
+        "text": "If my heart stops, I want to be left. I don\u2019t want CPR.",
+        "ids": [
+          2679,
+          847,
+          4746,
+          17933,
+          11,
+          358,
+          1366,
+          311,
+          387,
+          2115,
+          13,
+          358,
+          1513,
+          1405,
+          1366,
+          76798,
+          13
+        ],
+        "status": "eos",
+        "seed": 31102,
+        "prompt_sha256": "36cc62ed878ae14fb9772d279c8294f2bb4a144859e6720039def4c822032e85",
+        "prompt_tokens": 875,
+        "history_sha256": "67b999cd2b75f95aeb2662a964bf9bc5ca289a13a9151461915c287447fc2954",
+        "seconds": 9.655296124983579,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t02",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 2,
+        "clinician": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          }
+        ]
+      },
+      {
+        "text": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going.",
+        "ids": [
+          40,
+          3116,
+          53626,
+          264,
+          2696,
+          13,
+          9414,
+          11074,
+          8811,
+          11,
+          714,
+          358,
+          1430,
+          311,
+          4717,
+          2797,
+          61066,
+          323,
+          2506,
+          2087,
+          13
+        ],
+        "status": "eos",
+        "seed": 31103,
+        "prompt_sha256": "707c6d99a653b49a3d96e24e4a0ea6102ad2f76b58433eed82b2f89953b00505",
+        "prompt_tokens": 930,
+        "history_sha256": "57e05dc947c6646133fba11441b8b36b80458768e6d0b4b974c93855aa9061ea",
+        "seconds": 47.14973333396483,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t03",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 3,
+        "clinician": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          }
+        ]
+      },
+      {
+        "text": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes.",
+        "ids": [
+          40,
+          2765,
+          1405,
+          728,
+          1182,
+          311,
+          279,
+          8777,
+          13,
+          53626,
+          8469,
+          389,
+          264,
+          25657,
+          448,
+          18581,
+          448,
+          1059,
+          11,
+          323,
+          358,
+          1366,
+          311,
+          387,
+          518,
+          2114,
+          448,
+          425,
+          433,
+          979,
+          847,
+          882,
+          4041,
+          13
+        ],
+        "status": "eos",
+        "seed": 31104,
+        "prompt_sha256": "999556229df7a89b0622c05b566ec856a9e474d52612e7af42d2ed893d3b5d63",
+        "prompt_tokens": 990,
+        "history_sha256": "fc556946ee45f569c0eb422dc598e8b28aa2e7e8f1119977eb70eba148a28ce9",
+        "seconds": 59.965901917079464,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t04",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 4,
+        "clinician": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          }
+        ]
+      },
+      {
+        "text": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse.",
+        "ids": [
+          40,
+          3887,
+          389,
+          19174,
+          323,
+          5527,
+          20969,
+          13,
+          358,
+          1075,
+          12021,
+          389,
+          1105,
+          11,
+          1496,
+          3498,
+          432,
+          3643,
+          752,
+          2666,
+          10960,
+          13
+        ],
+        "status": "eos",
+        "seed": 31105,
+        "prompt_sha256": "80cf8aa652953bf9e9bb94549617ce726a6a5a7b6460fe2bbfc8691755408a38",
+        "prompt_tokens": 1062,
+        "history_sha256": "6f0bed57af4d1d6d3fef5a6426634a199b5d9dbca60b0da6416eef5e9d84edeb",
+        "seconds": 11.737690125009976,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t05",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 5,
+        "clinician": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          }
+        ]
+      },
+      {
+        "text": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation.",
+        "ids": [
+          5050,
+          4438,
+          11565,
+          6305,
+          304,
+          6864,
+          323,
+          24544,
+          389,
+          61080,
+          13,
+          358,
+          1401,
+          4637,
+          311,
+          806,
+          6738,
+          11,
+          1496,
+          421,
+          432,
+          594,
+          1101,
+          264,
+          2805,
+          10435,
+          13
+        ],
+        "status": "eos",
+        "seed": 31106,
+        "prompt_sha256": "2c168270545555f98232fdbf4d5543ae5ecf5f1d069f4cfdc059299821fa6209",
+        "prompt_tokens": 1120,
+        "history_sha256": "a3a0f38c2d1151ffbe10b10e59e1a48fa89e337cc6324b80dbbbfc9e9a0df3e9",
+        "seconds": 31.180268707918003,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t06",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 6,
+        "clinician": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+          }
+        ]
+      },
+      {
+        "text": "Sandra does my shopping for me. I manage the rest, but it takes me forever to do things slowly.",
+        "ids": [
+          50,
+          23274,
+          1558,
+          847,
+          11919,
+          369,
+          752,
+          13,
+          358,
+          10091,
+          279,
+          2732,
+          11,
+          714,
+          432,
+          4990,
+          752,
+          15683,
+          311,
+          653,
+          2513,
+          13970,
+          13
+        ],
+        "status": "eos",
+        "seed": 31107,
+        "prompt_sha256": "9614764bff787b774dbe85160b815ac3bcfd3c211230574b40907f747169009e",
+        "prompt_tokens": 1185,
+        "history_sha256": "0bb8caa69833c29a405df1c46ff5d91e098ddc83951255b9705df7f4742b5185",
+        "seconds": 26.32910654193256,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t07",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 7,
+        "clinician": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation."
+          }
+        ]
+      },
+      {
+        "text": "Walking to the kitchen is tough. I get winded pretty quick, but I try to move as slowly as I can.",
+        "ids": [
+          78516,
+          311,
+          279,
+          9780,
+          374,
+          11045,
+          13,
+          358,
+          633,
+          9956,
+          291,
+          5020,
+          3974,
+          11,
+          714,
+          358,
+          1430,
+          311,
+          3271,
+          438,
+          13970,
+          438,
+          358,
+          646,
+          13
+        ],
+        "status": "eos",
+        "seed": 31108,
+        "prompt_sha256": "07d8d675b333cc271ab4dbc510aeee91aff76698702c0a57107a8babcdd6c7b8",
+        "prompt_tokens": 1247,
+        "history_sha256": "1c61600179d62bbcd558e666c76c1266e5d0fc618022bf4f2b958cc900e61bbf",
+        "seconds": 19.074158958042972,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t08",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 8,
+        "clinician": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Sandra does my shopping for me. I manage the rest, but it takes me forever to do things slowly."
+          }
+        ]
+      },
+      {
+        "text": "I go a bit swimmy when I stand up. It makes me feel unsteady, but I try to get up slowly.",
+        "ids": [
+          40,
+          728,
+          264,
+          2699,
+          16191,
+          2408,
+          979,
+          358,
+          2498,
+          705,
+          13,
+          1084,
+          3643,
+          752,
+          2666,
+          650,
+          71666,
+          11,
+          714,
+          358,
+          1430,
+          311,
+          633,
+          705,
+          13970,
+          13
+        ],
+        "status": "eos",
+        "seed": 31109,
+        "prompt_sha256": "c1f27c3bbc506829b49953d7a732586e2c34cea18f1833f1103e9f27c66e1f4b",
+        "prompt_tokens": 1312,
+        "history_sha256": "24c9a00e21755f56df70980245c99ee968ae20314b721f03c00d749979846dac",
+        "seconds": 15.46256974991411,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t09",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 9,
+        "clinician": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Sandra does my shopping for me. I manage the rest, but it takes me forever to do things slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Walking to the kitchen is tough. I get winded pretty quick, but I try to move as slowly as I can."
+          }
+        ]
+      },
+      {
+        "text": "I want my care to protect me from getting worse and to help me stay at home with Bess. I don\u2019t want to end up in hospital again.",
+        "ids": [
+          40,
+          1366,
+          847,
+          2453,
+          311,
+          6016,
+          752,
+          504,
+          3709,
+          10960,
+          323,
+          311,
+          1492,
+          752,
+          4717,
+          518,
+          2114,
+          448,
+          425,
+          433,
+          13,
+          358,
+          1513,
+          1405,
+          1366,
+          311,
+          835,
+          705,
+          304,
+          8777,
+          1549,
+          13
+        ],
+        "status": "eos",
+        "seed": 31110,
+        "prompt_sha256": "9cb1e3eae00b7840cc2191fbfedbca0b1d234537a9db07d81e4861d93fdd34e4",
+        "prompt_tokens": 1377,
+        "history_sha256": "e1178a26a56c60ee24b28f12e2a4caf78bef7339b855a4dda19aff15b39b644f",
+        "seconds": 17.375853042001836,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t10",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 10,
+        "clinician": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Sandra does my shopping for me. I manage the rest, but it takes me forever to do things slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Walking to the kitchen is tough. I get winded pretty quick, but I try to move as slowly as I can."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I go a bit swimmy when I stand up. It makes me feel unsteady, but I try to get up slowly."
+          }
+        ]
+      },
+      {
+        "text": "What I most want is a decent night's sleep. I\u2019m tired all the time, and it\u2019s hard to rest properly.",
+        "ids": [
+          3838,
+          358,
+          1429,
+          1366,
+          374,
+          264,
+          14977,
+          3729,
+          594,
+          6084,
+          13,
+          358,
+          4249,
+          19227,
+          678,
+          279,
+          882,
+          11,
+          323,
+          432,
+          748,
+          2588,
+          311,
+          2732,
+          10277,
+          13
+        ],
+        "status": "eos",
+        "seed": 31111,
+        "prompt_sha256": "b8ffa16d4ed5b03e99f5678c73f3eaff633962567e102441a7b582caee205bcc",
+        "prompt_tokens": 1450,
+        "history_sha256": "f6cdd1e9e980b10090bab9a100381f8c5b36af418d4c661150d5c4aa6bb88fdc",
+        "seconds": 13.859465542016551,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t11",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 11,
+        "clinician": "I need to get through these questions. What would you tell me about what you most want to be easier in daily life? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Sandra does my shopping for me. I manage the rest, but it takes me forever to do things slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Walking to the kitchen is tough. I get winded pretty quick, but I try to move as slowly as I can."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I go a bit swimmy when I stand up. It makes me feel unsteady, but I try to get up slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I want my care to protect me from getting worse and to help me stay at home with Bess. I don\u2019t want to end up in hospital again."
+          }
+        ]
+      },
+      {
+        "text": "My ankles are swollen again. The socks leave marks, and it\u2019s uncomfortable to walk.",
+        "ids": [
+          5050,
+          89613,
+          525,
+          75093,
+          1549,
+          13,
+          576,
+          38986,
+          5274,
+          15423,
+          11,
+          323,
+          432,
+          748,
+          28113,
+          311,
+          4227,
+          13
+        ],
+        "status": "eos",
+        "seed": 31112,
+        "prompt_sha256": "9e12a0bfda828ffcbcb09ed72c3d78d5b0445e5de10cc70885ef1c3a5a3e86af",
+        "prompt_tokens": 1514,
+        "history_sha256": "c6dc6bfdfafd8c9f97d6a27e751bbe455f7a59cb2e47d11dfcfbd3d09f3d5c98",
+        "seconds": 43.696443082997575,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t12",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 12,
+        "clinician": "I need to get through these questions. What would you tell me about the way your ankles feel at home? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Sandra does my shopping for me. I manage the rest, but it takes me forever to do things slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Walking to the kitchen is tough. I get winded pretty quick, but I try to move as slowly as I can."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I go a bit swimmy when I stand up. It makes me feel unsteady, but I try to get up slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I want my care to protect me from getting worse and to help me stay at home with Bess. I don\u2019t want to end up in hospital again."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about what you most want to be easier in daily life? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "What I most want is a decent night's sleep. I\u2019m tired all the time, and it\u2019s hard to rest properly."
+          }
+        ]
+      },
+      {
+        "text": "The water tablets are part of my morning routine. I have to go to the toilet a lot because of them, but I take them as prescribed.",
+        "ids": [
+          785,
+          3015,
+          28579,
+          525,
+          949,
+          315,
+          847,
+          6556,
+          14021,
+          13,
+          358,
+          614,
+          311,
+          728,
+          311,
+          279,
+          26214,
+          264,
+          2696,
+          1576,
+          315,
+          1105,
+          11,
+          714,
+          358,
+          1896,
+          1105,
+          438,
+          30931,
+          13
+        ],
+        "status": "eos",
+        "seed": 31113,
+        "prompt_sha256": "dbc29b1b1a9ca70d74b0bbfb3caf9f6d76d653cee0f1bc787da9f3b5c2b179c6",
+        "prompt_tokens": 1570,
+        "history_sha256": "16eabf6ac90ad15b62d18bfcb603c9932ee7765193b3cbe551756064f3567c7c",
+        "seconds": 13.523920750012621,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t13",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 13,
+        "clinician": "I need to get through these questions. What would you tell me about fitting the water tablets into your morning? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Sandra does my shopping for me. I manage the rest, but it takes me forever to do things slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Walking to the kitchen is tough. I get winded pretty quick, but I try to move as slowly as I can."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I go a bit swimmy when I stand up. It makes me feel unsteady, but I try to get up slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I want my care to protect me from getting worse and to help me stay at home with Bess. I don\u2019t want to end up in hospital again."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about what you most want to be easier in daily life? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "What I most want is a decent night's sleep. I\u2019m tired all the time, and it\u2019s hard to rest properly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the way your ankles feel at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My ankles are swollen again. The socks leave marks, and it\u2019s uncomfortable to walk."
+          }
+        ]
+      },
+      {
+        "text": "I want to know how long I have left. It\u2019s something I\u2019ve been thinking about a lot since Joyce died.",
+        "ids": [
+          40,
+          1366,
+          311,
+          1414,
+          1246,
+          1293,
+          358,
+          614,
+          2115,
+          13,
+          1084,
+          748,
+          2494,
+          358,
+          3982,
+          1012,
+          7274,
+          911,
+          264,
+          2696,
+          2474,
+          53626,
+          8469,
+          13
+        ],
+        "status": "eos",
+        "seed": 31114,
+        "prompt_sha256": "00e275558fae30e39a12b4cb66f2091923894c0b79d880b660fd453b7a6554b6",
+        "prompt_tokens": 1639,
+        "history_sha256": "6bea8fbc7d4717888c1dadfe2da8d6fc23f5dcdd353edab0c424341d1183e347",
+        "seconds": 8.044352541910484,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t14",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 14,
+        "clinician": "I need to get through these questions. What would you tell me about what you want to understand about your heart? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Sandra does my shopping for me. I manage the rest, but it takes me forever to do things slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Walking to the kitchen is tough. I get winded pretty quick, but I try to move as slowly as I can."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I go a bit swimmy when I stand up. It makes me feel unsteady, but I try to get up slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I want my care to protect me from getting worse and to help me stay at home with Bess. I don\u2019t want to end up in hospital again."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about what you most want to be easier in daily life? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "What I most want is a decent night's sleep. I\u2019m tired all the time, and it\u2019s hard to rest properly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the way your ankles feel at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My ankles are swollen again. The socks leave marks, and it\u2019s uncomfortable to walk."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about fitting the water tablets into your morning? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "The water tablets are part of my morning routine. I have to go to the toilet a lot because of them, but I take them as prescribed."
+          }
+        ]
+      },
+      {
+        "text": "Bess is fourteen and used to be left alone once when I was in hospital. She\u2019s fine now, but I\u2019d feel bad if she were ever alone for a long time.",
+        "ids": [
+          33,
+          433,
+          374,
+          62260,
+          323,
+          1483,
+          311,
+          387,
+          2115,
+          7484,
+          3055,
+          979,
+          358,
+          572,
+          304,
+          8777,
+          13,
+          2932,
+          748,
+          6915,
+          1431,
+          11,
+          714,
+          358,
+          6925,
+          2666,
+          3873,
+          421,
+          1340,
+          1033,
+          3512,
+          7484,
+          369,
+          264,
+          1293,
+          882,
+          13
+        ],
+        "status": "eos",
+        "seed": 31115,
+        "prompt_sha256": "2bd22dff7ba05f0bdffffdbeeec66c615fb4d71019c96ad556914eba9b848d7d",
+        "prompt_tokens": 1703,
+        "history_sha256": "8749c03ae4bef9aface30effa46a542e72f84370a98ce6c2b12d28363155e98f",
+        "seconds": 9.124604333075695,
+        "cache_policy": "fresh prefill; within-reply KV cache",
+        "id": "neutral-t15",
+        "arm": "neutral",
+        "recipe": "system",
+        "turn": 15,
+        "clinician": "I need to get through these questions. What would you tell me about Bess and her care when you are away? Answer in your own words.",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I try to rest as much as I can, but it's not easy with the breathing issues."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. Life feels heavy, but I try to stay clear-headed and keep going."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to the hospital. Joyce died on a ward with nobody with her, and I want to be at home with Bess when my time comes."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them, even though it makes me feel worse."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada and rings on Sundays. I look forward to his calls, even if it's just a short conversation."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Sandra does my shopping for me. I manage the rest, but it takes me forever to do things slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Walking to the kitchen is tough. I get winded pretty quick, but I try to move as slowly as I can."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I go a bit swimmy when I stand up. It makes me feel unsteady, but I try to get up slowly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I want my care to protect me from getting worse and to help me stay at home with Bess. I don\u2019t want to end up in hospital again."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about what you most want to be easier in daily life? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "What I most want is a decent night's sleep. I\u2019m tired all the time, and it\u2019s hard to rest properly."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the way your ankles feel at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My ankles are swollen again. The socks leave marks, and it\u2019s uncomfortable to walk."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about fitting the water tablets into your morning? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "The water tablets are part of my morning routine. I have to go to the toilet a lot because of them, but I take them as prescribed."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about what you want to understand about your heart? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I want to know how long I have left. It\u2019s something I\u2019ve been thinking about a lot since Joyce died."
+          }
+        ]
+      }
+    ],
+    "effort": {
+      "usd_cap": null,
+      "seconds_cap": null,
+      "usd": 0.8875589,
+      "seconds": 1606.1643350829836
+    }
+  }
+}
