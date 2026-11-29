@@ -38,9 +38,7 @@ def main() -> None:
                 "Pilot first attempts already recorded; no inference, API calls or overwrites."
             )
             return
-    source = Path(
-        "/Users/abhinavnair/Documents/archive/clinical-env/cases/dev/edith_marsh.yaml"
-    )
+    source = Path.home() / "Documents/archive/clinical-env/cases/dev/edith_marsh.yaml"
     spec: dict[str, Any] = {
         "id": "behaviour-lab-v1-pilot",
         "axes": {a: AXES[a] for a in ("detail", "cooperation", "anxiety")},

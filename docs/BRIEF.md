@@ -417,9 +417,8 @@ final assessment; uncertainty and off-target movement are retained, not forced i
 
 ### A. Minimal conversation runner and safe source reuse
 
-1. Start from updated main (PR #4 merge edb1c5a, verify fresh)
-   feature branch or a suitable existing branch. Carry these intended planning edits; preserve
-2. Source inspected: `/Users/abhinavnair/Documents/archive/clinical-env`, branch feat/doc-review,
+1. Start from updated main (PR #4 merge edb1c5a, verify fresh) on a feature branch.
+2. Source inspected: `~/Documents/archive/clinical-env`, branch feat/doc-review,
    revision 1350441685da5473d5fdd5b3da7289a37813d0b7. Recheck instructions/status before reading.
    Leave it archived and unchanged; no full dependency/environment restoration.
 3. Useful seams: `src/clinical_env/roles.py` has async `Generate(messages) -> str`;

@@ -456,7 +456,7 @@ No UI changed. Canonical pre-push/CI results belong to the delivery revision on 
 Chunk-3 delivery at `d2d1b07`: shared pre-push gate passed formatting/lint, strict mypy
 across 90 API files, 269 API tests, 14 frontend tests and outgoing-history secret scanning.
 The full build/Chromium CI gate passed in
-[run 46151415364](https://github.com/AbhinavNair7/steer-lab/actions/runs/46151415364).
+run 46151415364 (private CI).
 The gate caught implicit `pilot`/`SCENE` test re-exports; importing from their defining
 modules fixed them. The 16 affected tests and fresh full strict mypy passed before retry.
 No matching implicit references remain. The frozen experiment code/config and results
