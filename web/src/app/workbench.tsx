@@ -201,7 +201,7 @@ export default function TextWorkbench({ engineUrl }: { engineUrl: string }) {
         </p>
         <p>
           <a
-            href="https://github.com/AbhinavNair7/steer-lab/blob/3a23150f439bcffff42cbc2140b012514a7af668/docs/results/control-comparison-v1/report.md"
+            href="https://github.com/AbhinavNair7/steer-lab/blob/main/docs/results/control-comparison-v1/report.md"
             target="_blank"
             rel="noreferrer"
           >

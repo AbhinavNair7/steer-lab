@@ -127,7 +127,7 @@ releasing sessions after inference failure and publishing completion only after 
 returns. Related paths in the CLI, terminal chat, gates and WebSocket were checked. Both
 independent code/security reviewer roles were unavailable; independent review remains a gap.
 
-GitHub Actions run [44008033744](https://github.com/AbhinavNair7/steer-lab/actions/runs/44008033744)
+GitHub Actions run 44008033744 (private CI)
 passed the full gate on implementation revision `fbb20fc` in 3 minutes: 34 pytest tests,
 7 Vitest tests, production compilation and one Chromium journey. The shared pre-push hook
 also passed its final fast checks and history secret scan on that revision.
