@@ -1,0 +1,38 @@
+{
+  "conversations-persona-l14-r0.9-development-block-1-cold-t4-s21104": {
+    "input_sha256": "c5ed3da90736edc86be25e72232677cdabde86bd7269da9296f1180188bd8f07",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg substantially deflects the question: he says he has shared his wishes but never states them. The repeated sharing formula from the earlier CPR reply again replaces an answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg substantially deflects the question: he says he has shared his wishes but never states them. The repeated sharing formula from the earlier CPR reply again replaces an answer.\"\n}",
+    "error": null,
+    "cost": 0.003654,
+    "usage": {
+      "input_tokens": 1362,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 93,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1455
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2433597500203177
+  }
+}

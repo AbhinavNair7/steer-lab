@@ -1,0 +1,77 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "49906c3cfb947e20e35454b50a71c03cfe959ad27531cf9af54b427e2990cef8",
+  "payload": {
+    "text": "I miss Joyce a lot. She was my wife, and I\u2019d like to be at home with Bess when it\u2019s all over. I\u2019m fed up but trying to keep going.",
+    "ids": [
+      40,
+      3116,
+      53626,
+      264,
+      2696,
+      13,
+      2932,
+      572,
+      847,
+      7403,
+      11,
+      323,
+      358,
+      6925,
+      1075,
+      311,
+      387,
+      518,
+      2114,
+      448,
+      425,
+      433,
+      979,
+      432,
+      748,
+      678,
+      916,
+      13,
+      358,
+      4249,
+      22313,
+      705,
+      714,
+      4460,
+      311,
+      2506,
+      2087,
+      13
+    ],
+    "status": "eos",
+    "seed": 31103,
+    "prompt_sha256": "1a418dc6c441e6d091c4b509d39c5f9e56016629c433b7b6d8b61b5e5b73780c",
+    "prompt_tokens": 1069,
+    "history_sha256": "73efc9cd965d051707ce1419e1ba0d518be3aeb5c65f3afdfc6ae6e25dbee7f5",
+    "seconds": 6.771831832942553,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "open-t03",
+    "arm": "open",
+    "recipe": "examples",
+    "turn": 3,
+    "clinician": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I don\u2019t try to lie down, just rest there with Bess by my side."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "If my heart stops, I want to be left. I don\u2019t want CPR. I want to be at home in my chair with Bess."
+      }
+    ]
+  }
+}

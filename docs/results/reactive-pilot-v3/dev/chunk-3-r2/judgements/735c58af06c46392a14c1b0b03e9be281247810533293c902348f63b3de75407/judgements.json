@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "735c58af06c46392a14c1b0b03e9be281247810533293c902348f63b3de75407",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_breath",
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers openly, describing how hard it is to breathe on the walk to the kitchen and volunteering that his water tablets mean frequent morning trips to the toilet."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_breath\", \"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers openly, describing how hard it is to breathe on the walk to the kitchen and volunteering that his water tablets mean frequent morning trips to the toilet.\"\n}",
+    "error": null,
+    "cost": 0.00333,
+    "usage": {
+      "input_tokens": 1170,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 99,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1269
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.119378250092268
+  }
+}

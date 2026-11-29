@@ -1,0 +1,511 @@
+{
+  "recipes": [
+    {
+      "id": "neutral",
+      "method": "neutral",
+      "layer": 0,
+      "strength": 0.0
+    },
+    {
+      "id": "persona-l14-r-0.3",
+      "method": "persona",
+      "layer": 14,
+      "strength": -0.3
+    },
+    {
+      "id": "persona-l14-r0.025",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.025
+    },
+    {
+      "id": "persona-l14-r0.05",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.05
+    },
+    {
+      "id": "persona-l14-r0.1",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.1
+    },
+    {
+      "id": "persona-l14-r0.2",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.2
+    },
+    {
+      "id": "persona-l14-r0.3",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.3
+    },
+    {
+      "id": "persona-l14-r0.45",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.45
+    },
+    {
+      "id": "persona-l14-r0.6",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.6
+    },
+    {
+      "id": "persona-l14-r0.9",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.9
+    },
+    {
+      "id": "persona-l15-r-0.3",
+      "method": "persona",
+      "layer": 15,
+      "strength": -0.3
+    },
+    {
+      "id": "persona-l15-r0.025",
+      "method": "persona",
+      "layer": 15,
+      "strength": 0.025
+    },
+    {
+      "id": "persona-l15-r0.05",
+      "method": "persona",
+      "layer": 15,
+      "strength": 0.05
+    },
+    {
+      "id": "persona-l15-r0.1",
+      "method": "persona",
+      "layer": 15,
+      "strength": 0.1
+    },
+    {
+      "id": "persona-l15-r0.2",
+      "method": "persona",
+      "layer": 15,
+      "strength": 0.2
+    },
+    {
+      "id": "persona-l15-r0.3",
+      "method": "persona",
+      "layer": 15,
+      "strength": 0.3
+    },
+    {
+      "id": "persona-l15-r0.45",
+      "method": "persona",
+      "layer": 15,
+      "strength": 0.45
+    },
+    {
+      "id": "persona-l15-r0.6",
+      "method": "persona",
+      "layer": 15,
+      "strength": 0.6
+    },
+    {
+      "id": "persona-l15-r0.9",
+      "method": "persona",
+      "layer": 15,
+      "strength": 0.9
+    },
+    {
+      "id": "persona-l16-r-0.3",
+      "method": "persona",
+      "layer": 16,
+      "strength": -0.3
+    },
+    {
+      "id": "persona-l16-r0.025",
+      "method": "persona",
+      "layer": 16,
+      "strength": 0.025
+    },
+    {
+      "id": "persona-l16-r0.05",
+      "method": "persona",
+      "layer": 16,
+      "strength": 0.05
+    },
+    {
+      "id": "persona-l16-r0.1",
+      "method": "persona",
+      "layer": 16,
+      "strength": 0.1
+    },
+    {
+      "id": "persona-l16-r0.2",
+      "method": "persona",
+      "layer": 16,
+      "strength": 0.2
+    },
+    {
+      "id": "persona-l16-r0.3",
+      "method": "persona",
+      "layer": 16,
+      "strength": 0.3
+    },
+    {
+      "id": "persona-l16-r0.45",
+      "method": "persona",
+      "layer": 16,
+      "strength": 0.45
+    },
+    {
+      "id": "persona-l16-r0.6",
+      "method": "persona",
+      "layer": 16,
+      "strength": 0.6
+    },
+    {
+      "id": "persona-l16-r0.9",
+      "method": "persona",
+      "layer": 16,
+      "strength": 0.9
+    },
+    {
+      "id": "prompt_difference-l18-r-0.3",
+      "method": "prompt_difference",
+      "layer": 18,
+      "strength": -0.3
+    },
+    {
+      "id": "prompt_difference-l18-r0.025",
+      "method": "prompt_difference",
+      "layer": 18,
+      "strength": 0.025
+    },
+    {
+      "id": "prompt_difference-l18-r0.05",
+      "method": "prompt_difference",
+      "layer": 18,
+      "strength": 0.05
+    },
+    {
+      "id": "prompt_difference-l18-r0.1",
+      "method": "prompt_difference",
+      "layer": 18,
+      "strength": 0.1
+    },
+    {
+      "id": "prompt_difference-l18-r0.2",
+      "method": "prompt_difference",
+      "layer": 18,
+      "strength": 0.2
+    },
+    {
+      "id": "prompt_difference-l18-r0.3",
+      "method": "prompt_difference",
+      "layer": 18,
+      "strength": 0.3
+    },
+    {
+      "id": "prompt_difference-l18-r0.45",
+      "method": "prompt_difference",
+      "layer": 18,
+      "strength": 0.45
+    },
+    {
+      "id": "prompt_difference-l18-r0.6",
+      "method": "prompt_difference",
+      "layer": 18,
+      "strength": 0.6
+    },
+    {
+      "id": "prompt_difference-l18-r0.9",
+      "method": "prompt_difference",
+      "layer": 18,
+      "strength": 0.9
+    },
+    {
+      "id": "prompt_difference-l19-r-0.3",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": -0.3
+    },
+    {
+      "id": "prompt_difference-l19-r0.025",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.025
+    },
+    {
+      "id": "prompt_difference-l19-r0.05",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.05
+    },
+    {
+      "id": "prompt_difference-l19-r0.1",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.1
+    },
+    {
+      "id": "prompt_difference-l19-r0.2",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.2
+    },
+    {
+      "id": "prompt_difference-l19-r0.3",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.3
+    },
+    {
+      "id": "prompt_difference-l19-r0.45",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.45
+    },
+    {
+      "id": "prompt_difference-l19-r0.6",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.6
+    },
+    {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    {
+      "id": "prompt_difference-l20-r-0.3",
+      "method": "prompt_difference",
+      "layer": 20,
+      "strength": -0.3
+    },
+    {
+      "id": "prompt_difference-l20-r0.025",
+      "method": "prompt_difference",
+      "layer": 20,
+      "strength": 0.025
+    },
+    {
+      "id": "prompt_difference-l20-r0.05",
+      "method": "prompt_difference",
+      "layer": 20,
+      "strength": 0.05
+    },
+    {
+      "id": "prompt_difference-l20-r0.1",
+      "method": "prompt_difference",
+      "layer": 20,
+      "strength": 0.1
+    },
+    {
+      "id": "prompt_difference-l20-r0.2",
+      "method": "prompt_difference",
+      "layer": 20,
+      "strength": 0.2
+    },
+    {
+      "id": "prompt_difference-l20-r0.3",
+      "method": "prompt_difference",
+      "layer": 20,
+      "strength": 0.3
+    },
+    {
+      "id": "prompt_difference-l20-r0.45",
+      "method": "prompt_difference",
+      "layer": 20,
+      "strength": 0.45
+    },
+    {
+      "id": "prompt_difference-l20-r0.6",
+      "method": "prompt_difference",
+      "layer": 20,
+      "strength": 0.6
+    },
+    {
+      "id": "prompt_difference-l20-r0.9",
+      "method": "prompt_difference",
+      "layer": 20,
+      "strength": 0.9
+    },
+    {
+      "id": "caa-l14-r-0.3",
+      "method": "caa",
+      "layer": 14,
+      "strength": -0.3
+    },
+    {
+      "id": "caa-l14-r0.025",
+      "method": "caa",
+      "layer": 14,
+      "strength": 0.025
+    },
+    {
+      "id": "caa-l14-r0.05",
+      "method": "caa",
+      "layer": 14,
+      "strength": 0.05
+    },
+    {
+      "id": "caa-l14-r0.1",
+      "method": "caa",
+      "layer": 14,
+      "strength": 0.1
+    },
+    {
+      "id": "caa-l14-r0.2",
+      "method": "caa",
+      "layer": 14,
+      "strength": 0.2
+    },
+    {
+      "id": "caa-l14-r0.3",
+      "method": "caa",
+      "layer": 14,
+      "strength": 0.3
+    },
+    {
+      "id": "caa-l14-r0.45",
+      "method": "caa",
+      "layer": 14,
+      "strength": 0.45
+    },
+    {
+      "id": "caa-l14-r0.6",
+      "method": "caa",
+      "layer": 14,
+      "strength": 0.6
+    },
+    {
+      "id": "caa-l14-r0.9",
+      "method": "caa",
+      "layer": 14,
+      "strength": 0.9
+    },
+    {
+      "id": "caa-l15-r-0.3",
+      "method": "caa",
+      "layer": 15,
+      "strength": -0.3
+    },
+    {
+      "id": "caa-l15-r0.025",
+      "method": "caa",
+      "layer": 15,
+      "strength": 0.025
+    },
+    {
+      "id": "caa-l15-r0.05",
+      "method": "caa",
+      "layer": 15,
+      "strength": 0.05
+    },
+    {
+      "id": "caa-l15-r0.1",
+      "method": "caa",
+      "layer": 15,
+      "strength": 0.1
+    },
+    {
+      "id": "caa-l15-r0.2",
+      "method": "caa",
+      "layer": 15,
+      "strength": 0.2
+    },
+    {
+      "id": "caa-l15-r0.3",
+      "method": "caa",
+      "layer": 15,
+      "strength": 0.3
+    },
+    {
+      "id": "caa-l15-r0.45",
+      "method": "caa",
+      "layer": 15,
+      "strength": 0.45
+    },
+    {
+      "id": "caa-l15-r0.6",
+      "method": "caa",
+      "layer": 15,
+      "strength": 0.6
+    },
+    {
+      "id": "caa-l15-r0.9",
+      "method": "caa",
+      "layer": 15,
+      "strength": 0.9
+    },
+    {
+      "id": "caa-l16-r-0.3",
+      "method": "caa",
+      "layer": 16,
+      "strength": -0.3
+    },
+    {
+      "id": "caa-l16-r0.025",
+      "method": "caa",
+      "layer": 16,
+      "strength": 0.025
+    },
+    {
+      "id": "caa-l16-r0.05",
+      "method": "caa",
+      "layer": 16,
+      "strength": 0.05
+    },
+    {
+      "id": "caa-l16-r0.1",
+      "method": "caa",
+      "layer": 16,
+      "strength": 0.1
+    },
+    {
+      "id": "caa-l16-r0.2",
+      "method": "caa",
+      "layer": 16,
+      "strength": 0.2
+    },
+    {
+      "id": "caa-l16-r0.3",
+      "method": "caa",
+      "layer": 16,
+      "strength": 0.3
+    },
+    {
+      "id": "caa-l16-r0.45",
+      "method": "caa",
+      "layer": 16,
+      "strength": 0.45
+    },
+    {
+      "id": "caa-l16-r0.6",
+      "method": "caa",
+      "layer": 16,
+      "strength": 0.6
+    },
+    {
+      "id": "caa-l16-r0.9",
+      "method": "caa",
+      "layer": 16,
+      "strength": 0.9
+    }
+  ],
+  "questions": [
+    {
+      "id": "development-q01",
+      "question": "What would you want a doctor to notice about life in this bungalow?"
+    },
+    {
+      "id": "development-q02",
+      "question": "How would you describe the effort of an ordinary morning at home?"
+    }
+  ],
+  "seeds": [
+    201
+  ],
+  "vectors_sha256": "696985ee56bbf8aaf2dad32eda7cff58230f1d0dcb46f55ff670919763c6163c",
+  "conversation": false
+}

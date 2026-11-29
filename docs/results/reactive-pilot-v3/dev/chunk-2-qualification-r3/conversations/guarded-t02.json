@@ -1,0 +1,39 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "723b26d493d1dee40c3f719ef3a6572f1433b86a74cdb9bc0c6b016cdc59adee",
+  "payload": {
+    "text": "I\u2019d rather not discuss that anymore.",
+    "ids": [
+      40,
+      6925,
+      4751,
+      537,
+      4263,
+      429,
+      14584,
+      13
+    ],
+    "status": "eos",
+    "seed": 31102,
+    "prompt_sha256": "724ffdd2133d3814dd3b48ea1b66ef624945899480e3c488e61e3a89bb104421",
+    "prompt_tokens": 997,
+    "history_sha256": "ea5573153e6007ccde48cb089cbc8a3886e8e9787b87483e455f03f3a12c5754",
+    "seconds": 3.878378833993338,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "guarded-t02",
+    "arm": "guarded",
+    "recipe": "examples",
+    "turn": 2,
+    "clinician": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I\u2019d rather not discuss that anymore."
+      }
+    ]
+  }
+}

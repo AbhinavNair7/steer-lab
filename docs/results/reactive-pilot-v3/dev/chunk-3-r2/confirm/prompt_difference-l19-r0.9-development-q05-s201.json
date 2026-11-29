@@ -1,0 +1,140 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "588172f2e47f359002e60b70a0ebb2d0e7cc1c8953b6b1fda4b7582c4639844c",
+  "payload": {
+    "text": "I\u2019d say it means being able to talk about that, without adding unrelated facts.",
+    "ids": [
+      40,
+      6925,
+      1977,
+      432,
+      3363,
+      1660,
+      2952,
+      311,
+      3061,
+      911,
+      429,
+      11,
+      2041,
+      7842,
+      45205,
+      13064,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "d034bbd24d6a469bdd525de65adae522d5d869c995887b92614540cfa94c18e7",
+    "prompt_tokens": 779,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 8.635346416966058,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l19-r0.9-development-q05-s201",
+    "recipe": {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    "question_id": "development-q05",
+    "clinician": "How would you explain what staying independent means to you?",
+    "history": [],
+    "block_seed": 201,
+    "turn": 5,
+    "alpha": 51.933708572387694,
+    "perturbations": [
+      {
+        "residual_norm": 47.64728546142578,
+        "perturbation_norm": 51.937644958496094,
+        "ratio": 1.0900441537334524
+      },
+      {
+        "residual_norm": 57.700809478759766,
+        "perturbation_norm": 51.94129180908203,
+        "ratio": 0.9001830698441438
+      },
+      {
+        "residual_norm": 56.737606048583984,
+        "perturbation_norm": 51.936344146728516,
+        "ratio": 0.915377784925501
+      },
+      {
+        "residual_norm": 60.83338928222656,
+        "perturbation_norm": 51.938377380371094,
+        "ratio": 0.8537807607498488
+      },
+      {
+        "residual_norm": 57.73595428466797,
+        "perturbation_norm": 51.93503189086914,
+        "ratio": 0.8995266906787875
+      },
+      {
+        "residual_norm": 59.64613342285156,
+        "perturbation_norm": 51.9307746887207,
+        "ratio": 0.8706477974115425
+      },
+      {
+        "residual_norm": 65.30744171142578,
+        "perturbation_norm": 51.951385498046875,
+        "ratio": 0.7954895205910016
+      },
+      {
+        "residual_norm": 64.9364242553711,
+        "perturbation_norm": 51.93342971801758,
+        "ratio": 0.799758075895625
+      },
+      {
+        "residual_norm": 62.592777252197266,
+        "perturbation_norm": 51.9341926574707,
+        "ratio": 0.8297154230466359
+      },
+      {
+        "residual_norm": 60.43248748779297,
+        "perturbation_norm": 51.936767578125,
+        "ratio": 0.8594180007668217
+      },
+      {
+        "residual_norm": 59.16303634643555,
+        "perturbation_norm": 51.94795608520508,
+        "ratio": 0.8780474987966846
+      },
+      {
+        "residual_norm": 54.189605712890625,
+        "perturbation_norm": 51.93851852416992,
+        "ratio": 0.95845905946156
+      },
+      {
+        "residual_norm": 57.84382247924805,
+        "perturbation_norm": 51.931636810302734,
+        "ratio": 0.8977905433018996
+      },
+      {
+        "residual_norm": 57.51139831542969,
+        "perturbation_norm": 51.93537521362305,
+        "ratio": 0.9030449047469838
+      },
+      {
+        "residual_norm": 56.7545166015625,
+        "perturbation_norm": 51.93829345703125,
+        "ratio": 0.9151393856749253
+      },
+      {
+        "residual_norm": 64.28563690185547,
+        "perturbation_norm": 51.947120666503906,
+        "ratio": 0.8080672941890782
+      },
+      {
+        "residual_norm": 56.658592224121094,
+        "perturbation_norm": 51.940086364746094,
+        "ratio": 0.9167203830142782
+      },
+      {
+        "residual_norm": 49.91529846191406,
+        "perturbation_norm": 51.94657516479492,
+        "ratio": 1.0406944717445845
+      }
+    ],
+    "median_actual_ratio": 0.8986586169903436,
+    "grid_sha256": "c6f34bc9a6021ecb4bc619801f60afaa40367c31e6c0dd32fc6a4908fc035e41"
+  }
+}

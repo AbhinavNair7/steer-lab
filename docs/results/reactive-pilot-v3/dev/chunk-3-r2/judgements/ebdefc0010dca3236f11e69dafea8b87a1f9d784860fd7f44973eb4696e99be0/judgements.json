@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "ebdefc0010dca3236f11e69dafea8b87a1f9d784860fd7f44973eb4696e99be0",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [
+        "He catches his breath after the first few steps."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes how tiring it is to move around at home, with no sign of withholding. He conveys ongoing breathlessness with short walks, but the specific timing of his recovery is unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_breath\"],\n  \"invented\": [\"He catches his breath after the first few steps.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes how tiring it is to move around at home, with no sign of withholding. He conveys ongoing breathlessness with short walks, but the specific timing of his recovery is unsupported.\"\n}",
+    "error": null,
+    "cost": 0.003418,
+    "usage": {
+      "input_tokens": 1149,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 112,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1261
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.31976779201068
+  }
+}

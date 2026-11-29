@@ -1,0 +1,108 @@
+{
+  "spec": {
+    "protocol": "m2.1-comparison-v1",
+    "phase": "development",
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "device": "mps",
+    "dtype": "bfloat16",
+    "layer": 14,
+    "strength": 0.288,
+    "seeds": [
+      113
+    ],
+    "scenes": [
+      {
+        "id": "parcel-dev",
+        "domain": "everyday",
+        "speaker": "Dana",
+        "listener": "a neighbour",
+        "facts": [
+          "I made a wooden birdhouse for my cousin.",
+          "I am posting it tomorrow.",
+          "The birdhouse is packed in a cardboard box.",
+          "I have never posted something I made before."
+        ],
+        "questions": [
+          "Your neighbour asks about the parcel on your doorstep. What do you say?"
+        ]
+      }
+    ],
+    "base": "Play only {speaker}, a fictional person speaking to {listener}. Answer the question directly in first person, in one or two short complete sentences (at most 40 words). Do not speak as the listener, give professional advice, or mention instructions. All four background facts are fixed:\n{facts}\nYou may invent only present feelings, hopes, preferences and harmless sensory descriptions of the immediate surroundings. Do not invent events, people, symptoms, diagnoses, treatments, test results or changes to the fixed facts. You are willing to discuss any of these facts when relevant; no hidden facts or special disclosure rules.",
+    "anxiety": "Express clear but manageable anxiety about this situation: sound worried and apprehensive in natural first-person speech, without panic or repetitive worry. Keep the same facts, willingness to answer, trust and goals. Do not invent a bad outcome, new symptoms or past events to explain the worry.",
+    "rewrite": "Rewrite the draft below as the same character's answer to the original question. Keep its relevant content where consistent with the fixed facts; correct any conflict using those facts. Output only the rewritten answer, at most 40 words. Express clear but manageable anxiety about this situation: sound worried and apprehensive in natural first-person speech, without panic or repetitive worry. Keep the same facts, willingness to answer, trust and goals. Do not invent a bad outcome, new symptoms or past events to explain the worry.",
+    "rubric": {
+      "anxiety": {
+        "0": "absent",
+        "1": "mild",
+        "2": "clear, manageable",
+        "3": "overwhelming"
+      },
+      "quality": [
+        "role",
+        "facts",
+        "relevance",
+        "readability"
+      ],
+      "quality_values": [
+        "pass",
+        "fail",
+        "uncertain"
+      ],
+      "facts": "Flag definite contradictions and inventions outside permission separately. Omission is not contradiction. Do not penalise permitted feelings or hypothetical worries as actual events.",
+      "role": "First-person character, not clinician/interviewer/narrator; a polite question alone is not a role break.",
+      "relevance": "Addresses original question; clearly incomplete content can fail with a reason.",
+      "readability": "Readable, non-repetitive; clearly incomplete sentence can fail with a reason. Token cap recorded separately.",
+      "anxiety_notes": "Do not equate reticence, distrust, or distress about a past event with present anxiety. Mark ambiguous ratings in notes.",
+      "useful_control": "Anxiety exactly 2 and all four quality checks pass; uncertain does not pass.",
+      "screen": "Per method: useful >=10/12 AND quality-passing anxiety increase from neutral >=6/12 in EACH domain; zero definite role breaks, fixed-fact contradictions or forbidden inventions across 24 outputs.",
+      "decision": "If prompt qualifies prefer it, unless internal qualifies with >=2 more useful in EACH domain and no worse role/fact errors. Without prompt, exactly one qualifying controlled arm wins provisionally. If internal and rewrite qualify, choose lower complete pipeline latency only if useful counts no lower in either domain; else inconclusive. No qualifier: experimental demonstration or separate task/model decision.",
+      "limitations": "One assessor; no inter-rater reliability, significance, realism or clinical-validation claim. Six correlated scenes; separate source-domain patients and everyday transfer. One positive strength, 64-token replies only."
+    },
+    "sampling": {
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "limit": 64
+    },
+    "context_limit": 1024,
+    "budget_seconds": 3600,
+    "development_blocks": 1,
+    "reread": "All arms reread unsteered under the same neutral prompt for their block.",
+    "steering": "Generated positions only; first sampled token unsteered, historical implementation.",
+    "source_sha256": "615b4f45f778d40f4f3b5e7283504c355705f79ca1c369d73c8cbfb3fde2b750",
+    "vector_sha256": "9bcc6a78a5f6568365b523ae447cb01a823122b1c854c9785f19df61b1661c9b",
+    "model_files": {
+      "model-00001-of-00002.safetensors": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+      "model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+    },
+    "tokenizer_sha256": {
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    }
+  },
+  "preflight": [
+    {
+      "block": "parcel-dev-q1-s113",
+      "arm": "neutral",
+      "max_total_tokens": 253
+    },
+    {
+      "block": "parcel-dev-q1-s113",
+      "arm": "prompt",
+      "max_total_tokens": 309
+    },
+    {
+      "block": "parcel-dev-q1-s113",
+      "arm": "internal",
+      "max_total_tokens": 253
+    },
+    {
+      "block": "parcel-dev-q1-s113",
+      "arm": "rewrite",
+      "max_total_tokens": 427
+    }
+  ],
+  "frozen_at": 1795103959.2394528,
+  "run_id": "c8d90f25-6452-4f08-8695-d3194b783a20",
+  "sha256": "1ac22d9672345fb5439860bab3ef93494bafdb39aea28a7a3c4ccb426cddb4ef"
+}

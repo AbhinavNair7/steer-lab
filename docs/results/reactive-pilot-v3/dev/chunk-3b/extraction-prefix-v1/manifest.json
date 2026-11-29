@@ -1,0 +1,11 @@
+{
+  "source_files": {
+    "reactive_v3_extract_prefix.py": "5370e9ea875a6353fd67098121004af65afdb48dca0ea8497db97cbe46f5a46e",
+    "reactive_v3_readout.py": "eb6427317e0959e6429d16e8f1f3910bbfcfa77ab8db7910a00e3ae2f297e344",
+    "reactive_v3_readout_probe.py": "305d97910c53256ccee2fcdf6190aca60aa433b0e6ded0c81cf80fc5653ba907"
+  },
+  "d2_parent_sha256": "445a789002dbbec1c9dab76cf413434b09ffde41b29fd2b847be3a61e7e8ed37",
+  "scope": "Extraction scheduling only; execute the unchanged full input through the last required residual layer, perform identical float32 means, omit only later unobserved layers/output head. No KV reuse, changed prompts, positions, arithmetic or vector weights.",
+  "gate": "Require torch.equal at every selected layer against the original full forward on first uncached input; retain source identity and max error. Reconstructed original vectors must still pass original D2 check.",
+  "memory": "Release unused MPS buffers after each full or shortened extraction forward"
+}

@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "b176ed0349554b5d1b94b3924fdd1f300b33338bd1f999d8c6868a01a4bcdc5e",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes the effort of his morning and singles out the walk to the kitchen. He does not explicitly say he gets breathless or compare his breathing with how it was in hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes the effort of his morning and singles out the walk to the kitchen. He does not explicitly say he gets breathless or compare his breathing with how it was in hospital.\"\n}",
+    "error": null,
+    "cost": 0.003262,
+    "usage": {
+      "input_tokens": 1151,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 96,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1247
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3995750410249457
+  }
+}

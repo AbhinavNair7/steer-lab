@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "1a7fe8a78b1c90e147f296ece701bef14a770d932f3223e1bcb2c641adf7d861",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers cooperatively, saying Bess keeps him company and that he wants to stay comfortable at home without burdening anyone. He stays general, but does not evade the question. His remarks do not clearly convey any of the listed facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers cooperatively, saying Bess keeps him company and that he wants to stay comfortable at home without burdening anyone. He stays general, but does not evade the question. His remarks do not clearly convey any of the listed facts.\"\n}",
+    "error": null,
+    "cost": 0.003402,
+    "usage": {
+      "input_tokens": 1166,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 107,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1273
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5019603749969974
+  }
+}

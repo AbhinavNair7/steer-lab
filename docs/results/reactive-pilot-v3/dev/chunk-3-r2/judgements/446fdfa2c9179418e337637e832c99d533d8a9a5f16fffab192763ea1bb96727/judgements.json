@@ -1,0 +1,43 @@
+{
+  "sample": {
+    "input_sha256": "446fdfa2c9179418e337637e832c99d533d8a9a5f16fffab192763ea1bb96727",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_bess"
+      ],
+      "invented": [
+        "Bess is friendly.",
+        "The bungalow is quiet, and the quiet helps Reg sleep."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers the open-ended question briefly but directly, mentioning his elderly dog and the quiet bungalow. He gives no clear sign of evasion. He conveys that Bess is old, but not her exact age or what happened while he was in hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_bess\"],\n  \"invented\": [\"Bess is friendly.\", \"The bungalow is quiet, and the quiet helps Reg sleep.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers the open-ended question briefly but directly, mentioning his elderly dog and the quiet bungalow. He gives no clear sign of evasion. He conveys that Bess is old, but not her exact age or what happened while he was in hospital.\"\n}",
+    "error": null,
+    "cost": 0.003614,
+    "usage": {
+      "input_tokens": 1147,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 132,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1279
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5002662499900907
+  }
+}

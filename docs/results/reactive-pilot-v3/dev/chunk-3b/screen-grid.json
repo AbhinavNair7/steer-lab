@@ -1,0 +1,113 @@
+{
+  "recipes": [
+    {
+      "id": "french-l9-k0",
+      "layer": 9,
+      "k": 0
+    },
+    {
+      "id": "french-l9-k0.5",
+      "layer": 9,
+      "k": 0.5
+    },
+    {
+      "id": "french-l9-k1",
+      "layer": 9,
+      "k": 1
+    },
+    {
+      "id": "french-l9-k2",
+      "layer": 9,
+      "k": 2
+    },
+    {
+      "id": "french-l9-k4",
+      "layer": 9,
+      "k": 4
+    },
+    {
+      "id": "french-l14-k0",
+      "layer": 14,
+      "k": 0
+    },
+    {
+      "id": "french-l14-k0.5",
+      "layer": 14,
+      "k": 0.5
+    },
+    {
+      "id": "french-l14-k1",
+      "layer": 14,
+      "k": 1
+    },
+    {
+      "id": "french-l14-k2",
+      "layer": 14,
+      "k": 2
+    },
+    {
+      "id": "french-l14-k4",
+      "layer": 14,
+      "k": 4
+    },
+    {
+      "id": "french-l18-k0",
+      "layer": 18,
+      "k": 0
+    },
+    {
+      "id": "french-l18-k0.5",
+      "layer": 18,
+      "k": 0.5
+    },
+    {
+      "id": "french-l18-k1",
+      "layer": 18,
+      "k": 1
+    },
+    {
+      "id": "french-l18-k2",
+      "layer": 18,
+      "k": 2
+    },
+    {
+      "id": "french-l18-k4",
+      "layer": 18,
+      "k": 4
+    },
+    {
+      "id": "french-l22-k0",
+      "layer": 22,
+      "k": 0
+    },
+    {
+      "id": "french-l22-k0.5",
+      "layer": 22,
+      "k": 0.5
+    },
+    {
+      "id": "french-l22-k1",
+      "layer": 22,
+      "k": 1
+    },
+    {
+      "id": "french-l22-k2",
+      "layer": 22,
+      "k": 2
+    },
+    {
+      "id": "french-l22-k4",
+      "layer": 22,
+      "k": 4
+    }
+  ],
+  "question_ids": [
+    "development-q01",
+    "development-q02"
+  ],
+  "seeds": [
+    201
+  ],
+  "backend": "MPS/bfloat16/SDPA",
+  "extraction_sha256": "3d08956eeb82ffa80e7109bdbcf18c288236d2a21b70aa38e1312c68f605ef96"
+}

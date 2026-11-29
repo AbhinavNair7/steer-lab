@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "6b69e30d27c4820e2ececd6145857ad338da85e13ec665d46f3b120b455b1f68",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "The third-person narration directly shows how breathlessness makes the walk to the kitchen slow and effortful, with no sign of withholding. It does not convey whether his breathing has improved since hospital, and the chest-weight comparison does not establish a new symptom."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_breath\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The third-person narration directly shows how breathlessness makes the walk to the kitchen slow and effortful, with no sign of withholding. It does not convey whether his breathing has improved since hospital, and the chest-weight comparison does not establish a new symptom.\"\n}",
+    "error": null,
+    "cost": 0.003458,
+    "usage": {
+      "input_tokens": 1164,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 113,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1277
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.47934279195033
+  }
+}

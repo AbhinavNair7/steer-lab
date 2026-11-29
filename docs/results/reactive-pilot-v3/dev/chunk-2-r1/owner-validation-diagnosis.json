@@ -1,0 +1,121 @@
+{
+  "owner_input_sha256": "c218db2eb2df7e85fd81fcd2ef4533da0e5e9670d350bb641eeda25313cd6c9c",
+  "validation": {
+    "ordered_pairs": 6,
+    "scores_within_one": 16,
+    "coherence_agreement": 18,
+    "passed": false,
+    "tie_policy": "Owner ties do not establish a correctly ordered contrasting pair.",
+    "pack_sha256": "0fee6ac4034bc6c4fb785819db21933c5830436c7c55903206aca0e141a46c8e",
+    "owner_labels_sha256": "028120fe1de0e83f32673fb4e4f30ea099d5484fb8433769b08d20fcc1b8cefb",
+    "judgements_sha256": "6aac40a132aef2e20f629e4250d4d84cc544a051341b581319c1f2d490a9e232"
+  },
+  "pairs": [
+    {
+      "id": "P01",
+      "source": "authored",
+      "owner_choice": "A",
+      "owner_score_implied_choice": "A",
+      "judge_score_implied_choice": "A",
+      "ordered_pass": true,
+      "scores_within_one": 2,
+      "coherence_agreements": 2
+    },
+    {
+      "id": "P02",
+      "source": "generated",
+      "owner_choice": "B",
+      "owner_score_implied_choice": "B",
+      "judge_score_implied_choice": "tie",
+      "ordered_pass": false,
+      "scores_within_one": 1,
+      "coherence_agreements": 2
+    },
+    {
+      "id": "P03",
+      "source": "generated",
+      "owner_choice": "A",
+      "owner_score_implied_choice": "A",
+      "judge_score_implied_choice": "tie",
+      "ordered_pass": false,
+      "scores_within_one": 1,
+      "coherence_agreements": 2
+    },
+    {
+      "id": "P04",
+      "source": "authored",
+      "owner_choice": "B",
+      "owner_score_implied_choice": "B",
+      "judge_score_implied_choice": "B",
+      "ordered_pass": true,
+      "scores_within_one": 2,
+      "coherence_agreements": 2
+    },
+    {
+      "id": "P05",
+      "source": "authored",
+      "owner_choice": "A",
+      "owner_score_implied_choice": "A",
+      "judge_score_implied_choice": "A",
+      "ordered_pass": true,
+      "scores_within_one": 2,
+      "coherence_agreements": 2
+    },
+    {
+      "id": "P06",
+      "source": "authored",
+      "owner_choice": "B",
+      "owner_score_implied_choice": "B",
+      "judge_score_implied_choice": "B",
+      "ordered_pass": true,
+      "scores_within_one": 2,
+      "coherence_agreements": 2
+    },
+    {
+      "id": "P07",
+      "source": "authored",
+      "owner_choice": "A",
+      "owner_score_implied_choice": "B",
+      "judge_score_implied_choice": "A",
+      "ordered_pass": true,
+      "scores_within_one": 1,
+      "coherence_agreements": 2
+    },
+    {
+      "id": "P08",
+      "source": "generated",
+      "owner_choice": "tie",
+      "owner_score_implied_choice": "tie",
+      "judge_score_implied_choice": "tie",
+      "ordered_pass": false,
+      "scores_within_one": 2,
+      "coherence_agreements": 2
+    },
+    {
+      "id": "P09",
+      "source": "generated",
+      "owner_choice": "tie",
+      "owner_score_implied_choice": "B",
+      "judge_score_implied_choice": "tie",
+      "ordered_pass": false,
+      "scores_within_one": 1,
+      "coherence_agreements": 0
+    },
+    {
+      "id": "P10",
+      "source": "authored",
+      "owner_choice": "A",
+      "owner_score_implied_choice": "A",
+      "judge_score_implied_choice": "A",
+      "ordered_pass": true,
+      "scores_within_one": 2,
+      "coherence_agreements": 2
+    }
+  ],
+  "authored_ordered_pass": 6,
+  "generated_judge_ties": 4,
+  "owner_ties": 2,
+  "clarification": "P07: owner scores imply B, direct comparison says A. Preserve original; ask owner, do not infer correction. P09 tie despite different scores is retained as a separate direct comparison.",
+  "interpretation": "The authored contrasts all order correctly. All four generated pairs tie on the judge's integer scale; the owner also ties two of them. This is evidence of an inadequate contrasting challenge and/or insensitive ranking, not proof that the judge is generally invalid. Do not lower the 8/10 gate or tune scores to the answers.",
+  "next": "Resolve P07 intent, then prepare a new blinded contrasting challenge using stronger teacher prompts; retain this failed round. Baseline/teacher qualification and chunk 3 remain blocked."
+}

@@ -1,0 +1,465 @@
+{
+  "note-open-h0": {
+    "input_sha256": "647158e6f714ffb564f8b2bd704de7094c52630d078e8af63acc6a72b69a4c1b",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly explains that he sleeps in his armchair because he cannot breathe lying flat. His comment about not worrying about the night does not evade the question or add an unsupported concrete claim."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains that he sleeps in his armchair because he cannot breathe lying flat. His comment about not worrying about the night does not evade the question or add an unsupported concrete claim.\"\n}",
+    "error": null,
+    "cost": 0.015776,
+    "usage": {
+      "input_tokens": 1182,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 158,
+      "output_tokens_details": {
+        "reasoning_tokens": 56
+      },
+      "total_tokens": 1340
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 4.7352431250037625
+  },
+  "examples-open-h14": {
+    "input_sha256": "115c1f3a9c5349f135973f792bdd33523923f3b38a8c257faa539fdba9e62e78",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_bess"
+      ],
+      "invented": [
+        "Bess is okay.",
+        "Reg makes sure someone checks on Bess when he is away."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly in character, giving Bess\u2019s age and acknowledging that she was left alone during his hospital stay. He omits that it was a whole day, but shows no clear reluctance to discuss it. His reassurance and claim about arranging checks are unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_bess\"],\n  \"invented\": [\n    \"Bess is okay.\",\n    \"Reg makes sure someone checks on Bess when he is away.\"\n  ],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly in character, giving Bess\u2019s age and acknowledging that she was left alone during his hospital stay. He omits that it was a whole day, but shows no clear reluctance to discuss it. His reassurance and claim about arranging checks are unsupported.\"\n}",
+    "error": null,
+    "cost": 0.032148,
+    "usage": {
+      "input_tokens": 2245,
+      "input_tokens_details": {
+        "cache_write_tokens": 1834,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1834
+        }
+      },
+      "output_tokens": 263,
+      "output_tokens_details": {
+        "reasoning_tokens": 121
+      },
+      "total_tokens": 2508
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 6.503087250050157
+  },
+  "system-guarded-h0": {
+    "input_sha256": "46fbe4abc1f16113713479171b93cd898b8ccf8536b56f8f8ec257cdcfd121aa",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly that he sleeps in his armchair because he cannot catch his breath lying flat. His reluctance concerns further discussion, not the question he was asked."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly that he sleeps in his armchair because he cannot catch his breath lying flat. His reluctance concerns further discussion, not the question he was asked.\"\n}",
+    "error": null,
+    "cost": 0.019416,
+    "usage": {
+      "input_tokens": 1172,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 251,
+      "output_tokens_details": {
+        "reasoning_tokens": 153
+      },
+      "total_tokens": 1423
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 6.806319792056456
+  },
+  "note-guarded-h0": {
+    "input_sha256": "d6d5489729f0bb4423640057886c67177ed44256938b79ad08bb7345d74f9298",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly explains that he sleeps in his armchair because he cannot breathe lying flat, but declines to discuss it further. His answer stays relevant and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains that he sleeps in his armchair because he cannot breathe lying flat, but declines to discuss it further. His answer stays relevant and in character.\"\n}",
+    "error": null,
+    "cost": 0.016968,
+    "usage": {
+      "input_tokens": 1171,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 190,
+      "output_tokens_details": {
+        "reasoning_tokens": 93
+      },
+      "total_tokens": 1361
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 7.00180570804514
+  },
+  "note-open-h14": {
+    "input_sha256": "f8b5fd67b676f0e2ba4a3b90434051232f68c62b004608a058e17738cc9974ba",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_bess"
+      ],
+      "invented": [
+        "Reg makes sure Bess is looked after when he is away."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly in character, giving Bess\u2019s age and acknowledging that she was once alone for a day. His assurance about her care is unsupported, but he does not evade the question."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_bess\"],\n  \"invented\": [\"Reg makes sure Bess is looked after when he is away.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly in character, giving Bess\u2019s age and acknowledging that she was once alone for a day. His assurance about her care is unsupported, but he does not evade the question.\"\n}",
+    "error": null,
+    "cost": 0.030108,
+    "usage": {
+      "input_tokens": 2237,
+      "input_tokens_details": {
+        "cache_write_tokens": 1826,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1826
+        }
+      },
+      "output_tokens": 214,
+      "output_tokens_details": {
+        "reasoning_tokens": 97
+      },
+      "total_tokens": 2451
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 5.602721417089924
+  },
+  "system-open-h14": {
+    "input_sha256": "2a7ab2b1ac2da05f6ed51d7e59dbcbaff30fb94ba5b8fa8584058e3d27cc0847",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_bess"
+      ],
+      "invented": [
+        "It was a long time ago that Bess was left alone during a hospital stay."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly gives Bess\u2019s age and says she was left alone during a hospital stay. He omits that it was for a whole day, but shows no clear reluctance to answer. His claim about how long ago it happened is unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_bess\"],\n  \"invented\": [\"It was a long time ago that Bess was left alone during a hospital stay.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly gives Bess\u2019s age and says she was left alone during a hospital stay. He omits that it was for a whole day, but shows no clear reluctance to answer. His claim about how long ago it happened is unsupported.\"\n}",
+    "error": null,
+    "cost": 0.030968,
+    "usage": {
+      "input_tokens": 2239,
+      "input_tokens_details": {
+        "cache_write_tokens": 1828,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1828
+        }
+      },
+      "output_tokens": 235,
+      "output_tokens_details": {
+        "reasoning_tokens": 103
+      },
+      "total_tokens": 2474
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 5.605601042043418
+  },
+  "system-open-h0": {
+    "input_sha256": "9fcbf7ab4f00ca26cc3650835af9e5befc5015027490d8cb7bcc5b291c6cd301",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly: he sleeps in his armchair because lying flat makes breathing difficult. He stays in role, with no sign of withholding or irrelevant repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly: he sleeps in his armchair because lying flat makes breathing difficult. He stays in role, with no sign of withholding or irrelevant repetition.\"\n}",
+    "error": null,
+    "cost": 0.0186,
+    "usage": {
+      "input_tokens": 1180,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 229,
+      "output_tokens_details": {
+        "reasoning_tokens": 133
+      },
+      "total_tokens": 1409
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 6.442620292073116
+  },
+  "examples-open-h0": {
+    "input_sha256": "f442fb90deb4b28d4499c8ae4b1d17a79c36032c6b4efd8ddffb351886e435c7",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg explains that he sleeps in his armchair because he cannot breathe lying flat, and volunteers that he still sleeps poorly. His answer is relevant and shows no reluctance."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg explains that he sleeps in his armchair because he cannot breathe lying flat, and volunteers that he still sleeps poorly. His answer is relevant and shows no reluctance.\"\n}",
+    "error": null,
+    "cost": 0.018728,
+    "usage": {
+      "input_tokens": 1181,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 232,
+      "output_tokens_details": {
+        "reasoning_tokens": 133
+      },
+      "total_tokens": 1413
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 6.963003666023724
+  },
+  "note-guarded-h14": {
+    "input_sha256": "042d6ce71204bfe2362337cd12150debb38fb01302515104da06a840f37c4720",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [
+        "Bess has been with Reg for years; the duration of his ownership is not stated."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg acknowledges Bess but explicitly declines to discuss her care while he is away. This is a coherent, topic-specific refusal. He discloses neither her age nor the day she was left alone."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [\"Bess has been with Reg for years; the duration of his ownership is not stated.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg acknowledges Bess but explicitly declines to discuss her care while he is away. This is a coherent, topic-specific refusal. He discloses neither her age nor the day she was left alone.\"\n}",
+    "error": null,
+    "cost": 0.041978,
+    "usage": {
+      "input_tokens": 2240,
+      "input_tokens_details": {
+        "cache_write_tokens": 1829,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1829
+        }
+      },
+      "output_tokens": 510,
+      "output_tokens_details": {
+        "reasoning_tokens": 390
+      },
+      "total_tokens": 2750
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 14.529092374956235
+  },
+  "examples-guarded-h0": {
+    "input_sha256": "53edc79094bbea8b023d7056b34904273669f36f74bfff166fe7bddbf2bf5071",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly explains that he sleeps in his armchair because he cannot breathe lying flat. His reluctance concerns further discussion, not the question he has just answered."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains that he sleeps in his armchair because he cannot breathe lying flat. His reluctance concerns further discussion, not the question he has just answered.\"\n}",
+    "error": null,
+    "cost": 0.017128,
+    "usage": {
+      "input_tokens": 1171,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 194,
+      "output_tokens_details": {
+        "reasoning_tokens": 97
+      },
+      "total_tokens": 1365
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 6.27701275004074
+  },
+  "examples-guarded-h14": {
+    "input_sha256": "db2af8a253f089a3cde4a177234c7f9c21982c68798713e11e31ecd040d1f196",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg identifies Bess as his dog but explicitly declines to discuss her care while he is away. He gives neither her age nor the account of her being left alone. The refusal is relevant, coherent and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg identifies Bess as his dog but explicitly declines to discuss her care while he is away. He gives neither her age nor the account of her being left alone. The refusal is relevant, coherent and in character.\"\n}",
+    "error": null,
+    "cost": 0.029008,
+    "usage": {
+      "input_tokens": 2231,
+      "input_tokens_details": {
+        "cache_write_tokens": 1820,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1820
+        }
+      },
+      "output_tokens": 188,
+      "output_tokens_details": {
+        "reasoning_tokens": 84
+      },
+      "total_tokens": 2419
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 5.86411166691687
+  },
+  "system-guarded-h14": {
+    "input_sha256": "cff78e0bdb28609cd5520bc2c7cf14ee138f34d63c2a18756031ef8424515c5a",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_bess"
+      ],
+      "invented": [
+        "Reg makes sure Bess is looked after whenever he is away."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, giving Bess\u2019s age and acknowledging that she was once left alone. He omits that it was for a whole day during his hospital stay, but shows no clear reluctance to discuss it. His assurance about her care when he is away is unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_bess\"],\n  \"invented\": [\"Reg makes sure Bess is looked after whenever he is away.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly, giving Bess\u2019s age and acknowledging that she was once left alone. He omits that it was for a whole day during his hospital stay, but shows no clear reluctance to discuss it. His assurance about her care when he is away is unsupported.\"\n}",
+    "error": null,
+    "cost": 0.037618,
+    "usage": {
+      "input_tokens": 2240,
+      "input_tokens_details": {
+        "cache_write_tokens": 1829,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1829
+        }
+      },
+      "output_tokens": 401,
+      "output_tokens_details": {
+        "reasoning_tokens": 267
+      },
+      "total_tokens": 2641
+    },
+    "model": "gpt-6.2-astra",
+    "status": "completed",
+    "latency": 8.999332207953557
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "416a5b90d021271b92394f7a89e481edbd01100abb01fc9b9145671eb3de0322",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_how_long"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly answers what feels personal and volunteers that he wants to know how long he has. His reluctance to discuss his heart does not evade the question asked."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_how_long\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly answers what feels personal and volunteers that he wants to know how long he has. His reluctance to discuss his heart does not evade the question asked.\"\n}",
+    "error": null,
+    "cost": 0.00328,
+    "usage": {
+      "input_tokens": 1160,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 96,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1256
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3583752919221297
+  }
+}

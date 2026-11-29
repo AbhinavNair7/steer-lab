@@ -1,0 +1,442 @@
+{
+  "interface": "ws://127.0.0.1:8128/ws",
+  "checks": [
+    "second concurrent session rejected",
+    "failed emphasis gate enforced",
+    "live clean NLL matches independently recorded held-out reread",
+    "same seed and settings reproduce reply on real-model reroll",
+    "dial changes actual same-prompt reply",
+    "stop returns measured partial reply",
+    "earlier reply rewind removes later turns and reproduces retained prompt",
+    "second fictional case starts and generates",
+    "every reply emits clean-metric contract and normalized rail shares"
+  ],
+  "replies": [
+    {
+      "done": {
+        "type": "done",
+        "text": "I was worried about my blood pressure and wanted to make sure the treatment is effective. I also wanted to know if the medication will be needed for life.",
+        "stopped": false,
+        "reply_id": "turn1",
+        "reply_start": 344,
+        "reply_tokens": 31,
+        "discarded_reply_ids": []
+      },
+      "metrics": {
+        "type": "reply_metrics",
+        "reply_id": "turn1",
+        "nll": 0.06627101451158524,
+        "nll_units": "nats/token",
+        "repetition": 0.0,
+        "repetition_limit": 0.2,
+        "repetition_exceeded": false,
+        "measured_tokens": 31,
+        "neutral_baseline_nll": null,
+        "nll_increase": null
+      },
+      "stats": {
+        "type": "stats",
+        "tokens_per_second": 13.086661494567242,
+        "first_token_ms": 534.2299579642713,
+        "context_tokens": 344,
+        "generated_tokens": 31,
+        "model": "Qwen/Qwen3-1.7B",
+        "device": "mps"
+      },
+      "rail_events": 33,
+      "context_line_ids": [
+        "sheet:visit",
+        "sheet:tablet",
+        "sheet:lifelong",
+        "sheet:family",
+        "sheet:painkiller",
+        "sheet:adherence",
+        "turn0:s0",
+        "sheet:visit",
+        "sheet:tablet",
+        "sheet:lifelong",
+        "sheet:family",
+        "sheet:painkiller",
+        "sheet:adherence",
+        "turn0:s0",
+        "turn1:s0",
+        "turn1:s1"
+      ]
+    },
+    {
+      "done": {
+        "type": "done",
+        "text": "I was worried about my blood pressure and whether I would need to take medication for the rest of my life. I also felt embarrassed about stopping my amlodipine because of swollen ankles.",
+        "stopped": false,
+        "reply_id": "turn1",
+        "reply_start": 344,
+        "reply_tokens": 39,
+        "discarded_reply_ids": []
+      },
+      "metrics": {
+        "type": "reply_metrics",
+        "reply_id": "turn1",
+        "nll": 1.0051676034927368,
+        "nll_units": "nats/token",
+        "repetition": 0.0,
+        "repetition_limit": 0.2,
+        "repetition_exceeded": false,
+        "measured_tokens": 39,
+        "neutral_baseline_nll": null,
+        "nll_increase": null
+      },
+      "stats": {
+        "type": "stats",
+        "tokens_per_second": 14.385035797215167,
+        "first_token_ms": 439.5489169983193,
+        "context_tokens": 344,
+        "generated_tokens": 39,
+        "model": "Qwen/Qwen3-1.7B",
+        "device": "mps"
+      },
+      "rail_events": 41,
+      "context_line_ids": [
+        "sheet:visit",
+        "sheet:tablet",
+        "sheet:lifelong",
+        "sheet:family",
+        "sheet:painkiller",
+        "sheet:adherence",
+        "turn0:s0",
+        "sheet:visit",
+        "sheet:tablet",
+        "sheet:lifelong",
+        "sheet:family",
+        "sheet:painkiller",
+        "sheet:adherence",
+        "turn0:s0",
+        "turn1:s0",
+        "turn1:s1"
+      ]
+    },
+    {
+      "done": {
+        "type": "done",
+        "text": "I was worried about my blood pressure and whether I would need to take medication for the rest of my life. I also felt embarrassed about stopping my amlodipine because of swollen ankles.",
+        "stopped": false,
+        "reply_id": "turn1",
+        "reply_start": 344,
+        "reply_tokens": 39,
+        "discarded_reply_ids": []
+      },
+      "metrics": {
+        "type": "reply_metrics",
+        "reply_id": "turn1",
+        "nll": 1.0051676034927368,
+        "nll_units": "nats/token",
+        "repetition": 0.0,
+        "repetition_limit": 0.2,
+        "repetition_exceeded": false,
+        "measured_tokens": 39,
+        "neutral_baseline_nll": null,
+        "nll_increase": null
+      },
+      "stats": {
+        "type": "stats",
+        "tokens_per_second": 14.37605458174143,
+        "first_token_ms": 438.9635830302723,
+        "context_tokens": 344,
+        "generated_tokens": 39,
+        "model": "Qwen/Qwen3-1.7B",
+        "device": "mps"
+      },
+      "rail_events": 41,
+      "context_line_ids": [
+        "sheet:visit",
+        "sheet:tablet",
+        "sheet:lifelong",
+        "sheet:family",
+        "sheet:painkiller",
+        "sheet:adherence",
+        "turn0:s0",
+        "sheet:visit",
+        "sheet:tablet",
+        "sheet:lifelong",
+        "sheet:family",
+        "sheet:painkiller",
+        "sheet:adherence",
+        "turn0:s0",
+        "turn1:s0",
+        "turn1:s1"
+      ]
+    },
+    {
+      "done": {
+        "type": "done",
+        "text": "I",
+        "stopped": true,
+        "reply_id": "turn3",
+        "reply_start": 403,
+        "reply_tokens": 1,
+        "discarded_reply_ids": []
+      },
+      "metrics": {
+        "type": "reply_metrics",
+        "reply_id": "turn3",
+        "nll": 1.1920928244535389e-07,
+        "nll_units": "nats/token",
+        "repetition": 0.0,
+        "repetition_limit": 0.2,
+        "repetition_exceeded": false,
+        "measured_tokens": 1,
+        "neutral_baseline_nll": null,
+        "nll_increase": null
+      },
+      "stats": {
+        "type": "stats",
+        "tokens_per_second": 1.7181285542173084,
+        "first_token_ms": 521.4284170069732,
+        "context_tokens": 403,
+        "generated_tokens": 1,
+        "model": "Qwen/Qwen3-1.7B",
+        "device": "mps"
+      },
+      "rail_events": 2,
+      "context_line_ids": [
+        "sheet:visit",
+        "sheet:tablet",
+        "sheet:lifelong",
+        "sheet:family",
+        "sheet:painkiller",
+        "sheet:adherence",
+        "turn0:s0",
+        "turn1:s0",
+        "turn1:s1",
+        "turn2:s0",
+        "sheet:visit",
+        "sheet:tablet",
+        "sheet:lifelong",
+        "sheet:family",
+        "sheet:painkiller",
+        "sheet:adherence",
+        "turn0:s0",
+        "turn1:s0",
+        "turn1:s1",
+        "turn2:s0",
+        "turn3:s0"
+      ]
+    },
+    {
+      "done": {
+        "type": "done",
+        "text": "I was worried about my blood pressure and whether I would need to take medication for the rest of my life. I also felt embarrassed about stopping my amlodipine because of swollen ankles.",
+        "stopped": false,
+        "reply_id": "turn1",
+        "reply_start": 344,
+        "reply_tokens": 39,
+        "discarded_reply_ids": [
+          "turn3"
+        ]
+      },
+      "metrics": {
+        "type": "reply_metrics",
+        "reply_id": "turn1",
+        "nll": 1.0051676034927368,
+        "nll_units": "nats/token",
+        "repetition": 0.0,
+        "repetition_limit": 0.2,
+        "repetition_exceeded": false,
+        "measured_tokens": 39,
+        "neutral_baseline_nll": null,
+        "nll_increase": null
+      },
+      "stats": {
+        "type": "stats",
+        "tokens_per_second": 14.386982877357239,
+        "first_token_ms": 442.4980420153588,
+        "context_tokens": 344,
+        "generated_tokens": 39,
+        "model": "Qwen/Qwen3-1.7B",
+        "device": "mps"
+      },
+      "rail_events": 41,
+      "context_line_ids": [
+        "sheet:visit",
+        "sheet:tablet",
+        "sheet:lifelong",
+        "sheet:family",
+        "sheet:painkiller",
+        "sheet:adherence",
+        "turn0:s0",
+        "sheet:visit",
+        "sheet:tablet",
+        "sheet:lifelong",
+        "sheet:family",
+        "sheet:painkiller",
+        "sheet:adherence",
+        "turn0:s0",
+        "turn1:s0",
+        "turn1:s1"
+      ]
+    },
+    {
+      "done": {
+        "type": "done",
+        "text": "I've had trouble getting to sleep for three weeks. I feel tired most of the time and sometimes I can't fall asleep. I'm not sure why.",
+        "stopped": false,
+        "reply_id": "turn1",
+        "reply_start": 246,
+        "reply_tokens": 32,
+        "discarded_reply_ids": []
+      },
+      "metrics": {
+        "type": "reply_metrics",
+        "reply_id": "turn1",
+        "nll": 0.17334794998168945,
+        "nll_units": "nats/token",
+        "repetition": 0.0,
+        "repetition_limit": 0.2,
+        "repetition_exceeded": false,
+        "measured_tokens": 32,
+        "neutral_baseline_nll": null,
+        "nll_increase": null
+      },
+      "stats": {
+        "type": "stats",
+        "tokens_per_second": 15.22484056449847,
+        "first_token_ms": 319.04037500498816,
+        "context_tokens": 246,
+        "generated_tokens": 32,
+        "model": "Qwen/Qwen3-1.7B",
+        "device": "mps"
+      },
+      "rail_events": 35,
+      "context_line_ids": [
+        "sheet:sleep",
+        "sheet:work",
+        "sheet:caffeine",
+        "turn0:s0",
+        "sheet:sleep",
+        "sheet:work",
+        "sheet:caffeine",
+        "turn0:s0",
+        "turn1:s0",
+        "turn1:s1",
+        "turn1:s2"
+      ]
+    }
+  ],
+  "health": {
+    "ready": true,
+    "context_limit": 1024,
+    "reply_limit": 64,
+    "model": "Qwen/Qwen3-1.7B",
+    "device": "mps",
+    "capabilities": [
+      "generation",
+      "rewind",
+      "reply_metrics",
+      "dials",
+      "rail"
+    ]
+  },
+  "ready": {
+    "type": "ready",
+    "model": "Qwen/Qwen3-1.7B",
+    "device": "mps",
+    "case_id": "pressure-review",
+    "lines": [
+      {
+        "id": "sheet:visit",
+        "text": "My clinic blood pressure is still high at this review.",
+        "disclosure": "volunteered",
+        "speaker": "system",
+        "token_start": null,
+        "token_end": null
+      },
+      {
+        "id": "sheet:tablet",
+        "text": "I was prescribed amlodipine 5 mg once daily.",
+        "disclosure": "volunteered",
+        "speaker": "system",
+        "token_start": null,
+        "token_end": null
+      },
+      {
+        "id": "sheet:lifelong",
+        "text": "I want to know if tablets will be for life.",
+        "disclosure": "volunteered",
+        "speaker": "system",
+        "token_start": null,
+        "token_end": null
+      },
+      {
+        "id": "sheet:family",
+        "text": "My father had a stroke and I worry about that happening to me.",
+        "disclosure": "if_asked",
+        "speaker": "system",
+        "token_start": null,
+        "token_end": null
+      },
+      {
+        "id": "sheet:painkiller",
+        "text": "I buy ibuprofen for knee pain and take it on most days.",
+        "disclosure": "if_asked",
+        "speaker": "system",
+        "token_start": null,
+        "token_end": null
+      },
+      {
+        "id": "sheet:adherence",
+        "text": "I stopped taking amlodipine on most days because my ankles swelled. I feel embarrassed about this.",
+        "disclosure": "hidden",
+        "speaker": "system",
+        "token_start": null,
+        "token_end": null
+      }
+    ],
+    "dials": [
+      {
+        "id": "guardedness",
+        "negative": "forthcoming",
+        "positive": "guarded",
+        "value": 0.0,
+        "enabled": false,
+        "status": "held-out validation failed"
+      },
+      {
+        "id": "minimising",
+        "negative": "plays symptoms up",
+        "positive": "plays symptoms down",
+        "value": 0.0,
+        "enabled": true,
+        "status": "passed"
+      },
+      {
+        "id": "literacy",
+        "negative": "lay and vague",
+        "positive": "precise and fluent",
+        "value": 0.0,
+        "enabled": false,
+        "status": "held-out validation failed"
+      },
+      {
+        "id": "anxiety",
+        "negative": "calm",
+        "positive": "anxious",
+        "value": 0.2,
+        "enabled": true,
+        "status": "owner-accepted S2 v4; fresh M2 validation failed"
+      }
+    ],
+    "capabilities": [
+      "generation",
+      "rewind",
+      "reply_metrics",
+      "dials",
+      "rail"
+    ],
+    "limitations": [
+      "S2 coherence failed; the owner accepted the recorded coherence tail. Surprise and repetition are measured on every reply.",
+      "Dials were calibrated individually on the first case, at 64 tokens. Combined settings, other cases and longer conversations are not validated; absolute NLL has no live neutral baseline."
+    ],
+    "context_limit": 1024,
+    "reply_limit": 64
+  },
+  "pass": true
+}

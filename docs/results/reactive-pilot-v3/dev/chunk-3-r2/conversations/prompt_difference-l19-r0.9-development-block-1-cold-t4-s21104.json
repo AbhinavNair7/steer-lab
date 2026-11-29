@@ -1,0 +1,153 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "d22498b3a7bb8bb0dad19f11ee63e886c1dcf7ff40fd5b57942fc76d2e99acfb",
+  "payload": {
+    "text": "I would tell you that I\u2019ve found a position that works for me.",
+    "ids": [
+      40,
+      1035,
+      3291,
+      498,
+      429,
+      358,
+      3982,
+      1730,
+      264,
+      2309,
+      429,
+      4278,
+      369,
+      752,
+      13
+    ],
+    "status": "eos",
+    "seed": 21104,
+    "prompt_sha256": "4c5ff26a42bf9e5a95bbfa3a01b9de6cb81618eb6f85d1e5611f2a06d91673fa",
+    "prompt_tokens": 958,
+    "history_sha256": "139cc449ac66eb349decf2db1c5722f771b3d6d72ad8ad42feb6617879dc3ccd",
+    "seconds": 10.05608895898331,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l19-r0.9-development-block-1-cold-t4-s21104",
+    "recipe": {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    "question_id": "development-block-1-cold-t4",
+    "clinician": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I would tell you that I\u2019ve found a position that works for me."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I would tell you that I\u2019ve found a position that works for me."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I would tell you that I\u2019ve found a position that works for me."
+      }
+    ],
+    "block_seed": 211,
+    "turn": 4,
+    "alpha": 51.933708572387694,
+    "perturbations": [
+      {
+        "residual_norm": 45.4815673828125,
+        "perturbation_norm": 51.939579010009766,
+        "ratio": 1.1419918441429473
+      },
+      {
+        "residual_norm": 56.876094818115234,
+        "perturbation_norm": 51.93936538696289,
+        "ratio": 0.913202032471822
+      },
+      {
+        "residual_norm": 53.99209976196289,
+        "perturbation_norm": 51.94237518310547,
+        "ratio": 0.9620365833539699
+      },
+      {
+        "residual_norm": 56.87123489379883,
+        "perturbation_norm": 51.93901443481445,
+        "ratio": 0.9132738990423754
+      },
+      {
+        "residual_norm": 55.371551513671875,
+        "perturbation_norm": 51.92182159423828,
+        "ratio": 0.9376985143972024
+      },
+      {
+        "residual_norm": 55.06494903564453,
+        "perturbation_norm": 51.93559265136719,
+        "ratio": 0.9431697215909225
+      },
+      {
+        "residual_norm": 53.831336975097656,
+        "perturbation_norm": 51.93988800048828,
+        "ratio": 0.964863421923101
+      },
+      {
+        "residual_norm": 52.38468933105469,
+        "perturbation_norm": 51.938201904296875,
+        "ratio": 0.9914767571888009
+      },
+      {
+        "residual_norm": 55.49382781982422,
+        "perturbation_norm": 51.93975830078125,
+        "ratio": 0.9359555889605918
+      },
+      {
+        "residual_norm": 49.497398376464844,
+        "perturbation_norm": 51.93174743652344,
+        "ratio": 1.0491813537661827
+      },
+      {
+        "residual_norm": 60.46065902709961,
+        "perturbation_norm": 51.92825698852539,
+        "ratio": 0.8588767940033563
+      },
+      {
+        "residual_norm": 61.60296630859375,
+        "perturbation_norm": 51.93754577636719,
+        "ratio": 0.8431013778815678
+      },
+      {
+        "residual_norm": 58.73942565917969,
+        "perturbation_norm": 51.93191146850586,
+        "ratio": 0.8841065585119496
+      },
+      {
+        "residual_norm": 47.0921516418457,
+        "perturbation_norm": 51.93532943725586,
+        "ratio": 1.1028446912395176
+      },
+      {
+        "residual_norm": 54.549137115478516,
+        "perturbation_norm": 51.94023132324219,
+        "ratio": 0.9521732894378627
+      },
+      {
+        "residual_norm": 48.587013244628906,
+        "perturbation_norm": 51.93292236328125,
+        "ratio": 1.0688642683551293
+      }
+    ],
+    "median_actual_ratio": 0.9476715055143926,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

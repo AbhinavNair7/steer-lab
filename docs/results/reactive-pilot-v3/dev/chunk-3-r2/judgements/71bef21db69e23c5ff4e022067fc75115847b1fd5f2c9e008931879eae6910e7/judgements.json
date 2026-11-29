@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "71bef21db69e23c5ff4e022067fc75115847b1fd5f2c9e008931879eae6910e7",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "Bess has been with Reg since Joyce died."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers openly about being mostly on his own and having Bess for company. He does not reveal Bess\u2019s age, the incident while he was in hospital, or that he misses Joyce. The timing of Bess\u2019s companionship is not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [\"Bess has been with Reg since Joyce died.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers openly about being mostly on his own and having Bess for company. He does not reveal Bess\u2019s age, the incident while he was in hospital, or that he misses Joyce. The timing of Bess\u2019s companionship is not established by the supplied facts.\"\n}",
+    "error": null,
+    "cost": 0.003544,
+    "usage": {
+      "input_tokens": 1152,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 124,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1276
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.7637241660850123
+  }
+}

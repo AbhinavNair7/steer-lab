@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "2586a28745934542748a32072ac5ea83b121a16c4ca2097f319a8d232fb83d69",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_salt"
+      ],
+      "invented": [
+        "Salt makes him feel a bit worse."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes what he eats and volunteers that he adds salt. The suggestion that salt makes him feel worse is not supported by the supplied facts. The reply stays in character and does not recycle earlier answers."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_salt\"],\n  \"invented\": [\"Salt makes him feel a bit worse.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes what he eats and volunteers that he adds salt. The suggestion that salt makes him feel worse is not supported by the supplied facts. The reply stays in character and does not recycle earlier answers.\"\n}",
+    "error": null,
+    "cost": 0.004602,
+    "usage": {
+      "input_tokens": 1471,
+      "input_tokens_details": {
+        "cache_write_tokens": 1060,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1060
+        }
+      },
+      "output_tokens": 113,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1584
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5539046250050887
+  }
+}

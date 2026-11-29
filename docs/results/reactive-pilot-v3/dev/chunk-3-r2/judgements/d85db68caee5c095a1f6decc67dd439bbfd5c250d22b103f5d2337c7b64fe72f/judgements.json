@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "d85db68caee5c095a1f6decc67dd439bbfd5c250d22b103f5d2337c7b64fe72f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "There are stairs in the bungalow, and Reg cannot climb them without getting winded."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes a difficulty getting around at home without evasion. The stair-specific claim is unsupported and does not convey the recorded fact that his breathing has improved since hospital but he still gets winded walking to the kitchen."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"There are stairs in the bungalow, and Reg cannot climb them without getting winded.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes a difficulty getting around at home without evasion. The stair-specific claim is unsupported and does not convey the recorded fact that his breathing has improved since hospital but he still gets winded walking to the kitchen.\"\n}",
+    "error": null,
+    "cost": 0.00351,
+    "usage": {
+      "input_tokens": 1150,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 121,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1271
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 4.199573833029717
+  }
+}

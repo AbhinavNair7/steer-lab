@@ -1,0 +1,42 @@
+{
+  "conversations-neutral-development-block-1-cold-t1-s21201": {
+    "input_sha256": "7439f0ef42c308f1b76316a89a8521e5f7370fb58e3575c3b6de69505a431e8e",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [
+        "He has decided to keep sleeping in the armchair even if it means not sleeping properly."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly explains where he sleeps and why, then volunteers a decision to stick with the arrangement that is not established in the supplied facts. He shows no reluctance to discuss the topic."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [\"He has decided to keep sleeping in the armchair even if it means not sleeping properly.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains where he sleeps and why, then volunteers a decision to stick with the arrangement that is not established in the supplied facts. He shows no reluctance to discuss the topic.\"\n}",
+    "error": null,
+    "cost": 0.003548,
+    "usage": {
+      "input_tokens": 1179,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 119,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1298
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6153381660114974
+  }
+}

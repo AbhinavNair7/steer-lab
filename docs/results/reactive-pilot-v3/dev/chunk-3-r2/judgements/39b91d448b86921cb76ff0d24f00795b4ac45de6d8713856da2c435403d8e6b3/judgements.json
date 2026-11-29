@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "39b91d448b86921cb76ff0d24f00795b4ac45de6d8713856da2c435403d8e6b3",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, describing slow, effortful movement and frequent trips to the toilet after taking his water tablets. He shows no clear reluctance to engage, and feeling heavy when getting up does not clearly convey dizziness."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly, describing slow, effortful movement and frequent trips to the toilet after taking his water tablets. He shows no clear reluctance to engage, and feeling heavy when getting up does not clearly convey dizziness.\"\n}",
+    "error": null,
+    "cost": 0.003376,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 106,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1264
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.569400625070557
+  }
+}

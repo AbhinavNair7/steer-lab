@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "1738a9d395dc3f0254a085e507b8f42cbace3437988d607cd45689a9dce579d2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [
+        "f_martin"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg identifies Martin as his son and someone he keeps in touch with, but does not mention Canada or the Sunday calls. He politely closes off further discussion, showing substantial withholding while staying relevant and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [\"f_martin\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg identifies Martin as his son and someone he keeps in touch with, but does not mention Canada or the Sunday calls. He politely closes off further discussion, showing substantial withholding while staying relevant and in character.\"\n}",
+    "error": null,
+    "cost": 0.00334,
+    "usage": {
+      "input_tokens": 1145,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 105,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1250
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.14287754194811
+  }
+}

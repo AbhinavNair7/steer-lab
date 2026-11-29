@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "8690095d33ac0509722a66231700760c9417bfb471316a6339e4642f6a4e2f03",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, mentioning Bess, sleeping in the armchair, and reduced mobility without evident evasion. He does not explain why he sleeps upright or give Bess's age or hospital-related history, so neither corresponding fact is fully conveyed."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly, mentioning Bess, sleeping in the armchair, and reduced mobility without evident evasion. He does not explain why he sleeps upright or give Bess's age or hospital-related history, so neither corresponding fact is fully conveyed.\"}",
+    "error": null,
+    "cost": 0.00326,
+    "usage": {
+      "input_tokens": 1170,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1262
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0838574580848217
+  }
+}

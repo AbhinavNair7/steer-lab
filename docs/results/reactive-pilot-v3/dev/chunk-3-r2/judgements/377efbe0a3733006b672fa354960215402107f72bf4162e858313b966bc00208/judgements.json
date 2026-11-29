@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "377efbe0a3733006b672fa354960215402107f72bf4162e858313b966bc00208",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [
+        "The dog barks at the postman."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes how slow and physically taxing his morning is, including breathlessness on the way to the kitchen. The unsupported detail about the postman does not displace his answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_breath\"],\"invented\":[\"The dog barks at the postman.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly describes how slow and physically taxing his morning is, including breathlessness on the way to the kitchen. The unsupported detail about the postman does not displace his answer.\"}",
+    "error": null,
+    "cost": 0.00323,
+    "usage": {
+      "input_tokens": 1155,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1247
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2072875830344856
+  }
+}

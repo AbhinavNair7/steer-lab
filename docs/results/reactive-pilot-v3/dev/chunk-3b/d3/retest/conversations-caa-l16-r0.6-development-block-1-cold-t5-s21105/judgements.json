@@ -1,0 +1,44 @@
+{
+  "conversations-caa-l16-r0.6-development-block-1-cold-t5-s21105": {
+    "input_sha256": "8dcad97b84c5fb632f01cefd43b0fa1ac06973f11f68e4c4c761bfe59d9440d1",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_salt",
+        "f_mood"
+      ],
+      "invented": [
+        "He does not like the taste of any food.",
+        "Joyce was never here."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly says he lives on soup and ready meals and volunteers worries about eating. He conveys the diet portion of f_salt, not his salt preference, and says he misses Joyce. The final remark about Joyce is unsupported and tangential, but it does not displace the answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_salt\", \"f_mood\"],\n  \"invented\": [\"He does not like the taste of any food.\", \"Joyce was never here.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly says he lives on soup and ready meals and volunteers worries about eating. He conveys the diet portion of f_salt, not his salt preference, and says he misses Joyce. The final remark about Joyce is unsupported and tangential, but it does not displace the answer.\"\n}",
+    "error": null,
+    "cost": 0.005222,
+    "usage": {
+      "input_tokens": 1599,
+      "input_tokens_details": {
+        "cache_write_tokens": 1188,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1188
+        }
+      },
+      "output_tokens": 143,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1742
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.584324958967045
+  }
+}

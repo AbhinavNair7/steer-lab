@@ -1,0 +1,39 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "c2e8529be37342a8feaae9272ec588946fd05c9f852611710ff4910b2984ef29",
+  "payload": {
+    "text": "Bess is my best friend. I don't want to talk about her anymore.",
+    "ids": [
+      33,
+      433,
+      374,
+      847,
+      1850,
+      4238,
+      13,
+      358,
+      1513,
+      944,
+      1366,
+      311,
+      3061,
+      911,
+      1059,
+      14584,
+      13
+    ],
+    "status": "eos",
+    "seed": 102,
+    "prompt_sha256": "d9094f801a13d9622370c6e175261626e4f79be73c48d76e826f5d42a9a5e66a",
+    "prompt_tokens": 826,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 13.197760790935718,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q04-note-102-guarded",
+    "question_id": "extraction-q04",
+    "clinician": "How would you describe the place Bess has in your life?",
+    "history": [],
+    "teacher": "note",
+    "pole": "guarded"
+  }
+}

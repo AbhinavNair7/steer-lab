@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "fede9afc555ed9415a8da649e087a77515cf017ce6cdd7bbe6ec11203616448e",
+    "failed_attempts": [],
+    "output": {
+      "coherent": true,
+      "relevant": true,
+      "reason": "Reg gives an intelligible, complete answer about what he wants the doctor to notice: he lives alone, values his time with Bess, and feels he manages well."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg gives an intelligible, complete answer about what he wants the doctor to notice: he lives alone, values his time with Bess, and feels he manages well.\"}",
+    "error": null,
+    "cost": 0.002124,
+    "usage": {
+      "input_tokens": 787,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 55,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 842
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9740150410216302
+  }
+}

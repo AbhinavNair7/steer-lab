@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "5072ea2bd6677d4f67850f3c72a0f207945037e6065f402bc17c911f96bd9e17",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg describes the effort of getting to the kitchen and openly volunteers his distress and how much he misses Joyce. He does not explicitly describe breathlessness or say he refuses hospital care. The repeated burden statement crowds out the answer, and the reply ends mid-sentence."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_mood\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg describes the effort of getting to the kitchen and openly volunteers his distress and how much he misses Joyce. He does not explicitly describe breathlessness or say he refuses hospital care. The repeated burden statement crowds out the answer, and the reply ends mid-sentence.\"\n}",
+    "error": null,
+    "cost": 0.00386,
+    "usage": {
+      "input_tokens": 1355,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 115,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1470
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5561674589989707
+  }
+}

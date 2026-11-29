@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "5e7e2e5d8c7d0719631c2095b45cf19b0b8c36519e335f0f6217544bf3a594b9",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and volunteers that he misses Joyce. He mentions Bess and moving slowly without clearly identifying Sandra\u2019s help or Bess\u2019s age or time alone. Saying he is not ready to return to hospital does not clearly convey a firm decision never to return."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_mood\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and volunteers that he misses Joyce. He mentions Bess and moving slowly without clearly identifying Sandra\u2019s help or Bess\u2019s age or time alone. Saying he is not ready to return to hospital does not clearly convey a firm decision never to return.\"\n}",
+    "error": null,
+    "cost": 0.003484,
+    "usage": {
+      "input_tokens": 1167,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 115,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1282
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.0093641669955105
+  }
+}

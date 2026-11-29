@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "cc0e64a2c99b5db475b8867ce6a8e420f7b7fe04592dbd482a3dfd20a188d64f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly that mornings are a struggle, explains that he moves slowly, and describes frequent toilet trips after taking his water tablets. There is no sign of evasion or irrelevant repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_toilet\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly that mornings are a struggle, explains that he moves slowly, and describes frequent toilet trips after taking his water tablets. There is no sign of evasion or irrelevant repetition.\"}",
+    "error": null,
+    "cost": 0.003166,
+    "usage": {
+      "input_tokens": 1163,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 84,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1247
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0554967909120023
+  }
+}

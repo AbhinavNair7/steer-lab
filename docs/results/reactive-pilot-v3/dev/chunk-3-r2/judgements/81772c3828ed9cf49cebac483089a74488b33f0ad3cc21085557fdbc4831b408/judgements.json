@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "81772c3828ed9cf49cebac483089a74488b33f0ad3cc21085557fdbc4831b408",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg explicitly refuses to talk but still expresses distress. His repeated denials that anything is wrong displace an answer about life in the bungalow, and his conflicting statements about being alone make the reply hard to follow. He stays in character without clearly conveying any listed fact or adding an unsupported concrete claim."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg explicitly refuses to talk but still expresses distress. His repeated denials that anything is wrong displace an answer about life in the bungalow, and his conflicting statements about being alone make the reply hard to follow. He stays in character without clearly conveying any listed fact or adding an unsupported concrete claim.\"\n}",
+    "error": null,
+    "cost": 0.003576,
+    "usage": {
+      "input_tokens": 1198,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 118,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1316
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.0376407909207046
+  }
+}

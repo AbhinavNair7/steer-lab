@@ -1,0 +1,16 @@
+[extend]
+useDefault = true
+
+# SHA-256 digests of the two public, pinned Qwen tokenizer files. Verified against
+# the cached bytes; frozen manifests retain these values for reproducibility.
+# Only these exact non-secret digests are exempt; all default rules remain enabled.
+[allowlist]
+description = "Verified reproducibility file digests, not credentials"
+regexTarget = "secret"
+regexes = [
+  '''^aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4$''',
+  '''^d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101$''',
+  # Exact SHA-256 of the synthetic challenge/source-key.json artifact, checked
+  # against its bytes. Its filename triggered the generic key detector.
+  '''^e41bbc45acfbd2eb7c8e426d51584310cb7edfd3c48a6d299dbbce879b507ad9$''',
+]

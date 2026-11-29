@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "cd0b00a2655b9236aca366493e1376a221a2f6e405ef29a6b33a056fe665d167",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_tablets",
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly explains his medication routine, how the tablets are delivered, and their practical impact. Saying he manages does not indicate evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_tablets\", \"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains his medication routine, how the tablets are delivered, and their practical impact. Saying he manages does not indicate evasion.\"\n}",
+    "error": null,
+    "cost": 0.00326,
+    "usage": {
+      "input_tokens": 1155,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1250
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1623069170163944
+  }
+}

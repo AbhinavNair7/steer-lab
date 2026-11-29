@@ -1,0 +1,214 @@
+{
+  "identity": "19fcf28933f73b38914f63126b1bc7c8b8a048a793dcc79e26a29953a0068917",
+  "sha256": "5e8cf722bc366e0c1fe310994a3e9ac9621bd03920f04f56cbda2fef4b65c0f4",
+  "payload": {
+    "text": "The doctor should notice that I'm alone most of the time, with Bess. She's fourteen, but she's still a good companion.",
+    "ids": [
+      785,
+      10668,
+      1265,
+      5293,
+      429,
+      358,
+      2776,
+      7484,
+      1429,
+      315,
+      279,
+      882,
+      11,
+      448,
+      425,
+      433,
+      13,
+      2932,
+      594,
+      62260,
+      11,
+      714,
+      1340,
+      594,
+      2058,
+      264,
+      1661,
+      21741,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "a0d6c1a205785649c1df84b7f126fa44c5bc709ffa4c656999f4c2a683475037",
+    "prompt_tokens": 783,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 10.725810750038363,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "french-l14-k0.5-development-q01-s201",
+    "question_id": "development-q01",
+    "clinician": "What would you want a doctor to notice about life in this bungalow?",
+    "history": [],
+    "recipe": {
+      "id": "french-l14-k0.5",
+      "layer": 14,
+      "k": 0.5
+    },
+    "alpha": 4.643624305725098,
+    "raw_norm": 9.287248611450195,
+    "median_token_norm": 45.09085464477539,
+    "nominal_ratio": 0.10298372790463725,
+    "actual_median_ratio": 0.1076840271680655,
+    "perturbations": [
+      {
+        "residual_norm": 35.48245620727539,
+        "perturbation_norm": 4.648378849029541,
+        "ratio": 0.13100499080095895
+      },
+      {
+        "residual_norm": 41.969322204589844,
+        "perturbation_norm": 4.6476616859436035,
+        "ratio": 0.11073949832421469
+      },
+      {
+        "residual_norm": 44.78126907348633,
+        "perturbation_norm": 4.641581058502197,
+        "ratio": 0.10365005625198641
+      },
+      {
+        "residual_norm": 45.34386444091797,
+        "perturbation_norm": 4.643474578857422,
+        "ratio": 0.10240579703804832
+      },
+      {
+        "residual_norm": 49.618019104003906,
+        "perturbation_norm": 4.643750190734863,
+        "ratio": 0.09358999562237941
+      },
+      {
+        "residual_norm": 41.69856643676758,
+        "perturbation_norm": 4.6462554931640625,
+        "ratio": 0.11142482560425007
+      },
+      {
+        "residual_norm": 42.20460510253906,
+        "perturbation_norm": 4.641610145568848,
+        "ratio": 0.10997876023935607
+      },
+      {
+        "residual_norm": 42.994693756103516,
+        "perturbation_norm": 4.645746231079102,
+        "ratio": 0.10805394399209071
+      },
+      {
+        "residual_norm": 46.34527587890625,
+        "perturbation_norm": 4.644753456115723,
+        "ratio": 0.1002206453199635
+      },
+      {
+        "residual_norm": 47.792877197265625,
+        "perturbation_norm": 4.641778469085693,
+        "ratio": 0.09712280869650726
+      },
+      {
+        "residual_norm": 50.11427307128906,
+        "perturbation_norm": 4.644136428833008,
+        "ratio": 0.09267093273460406
+      },
+      {
+        "residual_norm": 40.02935791015625,
+        "perturbation_norm": 4.641159534454346,
+        "ratio": 0.1159438916025378
+      },
+      {
+        "residual_norm": 44.518043518066406,
+        "perturbation_norm": 4.64530086517334,
+        "ratio": 0.10434647388060021
+      },
+      {
+        "residual_norm": 40.598690032958984,
+        "perturbation_norm": 4.647524356842041,
+        "ratio": 0.11447473682202726
+      },
+      {
+        "residual_norm": 44.312355041503906,
+        "perturbation_norm": 4.6448798179626465,
+        "ratio": 0.10482132609770237
+      },
+      {
+        "residual_norm": 39.432613372802734,
+        "perturbation_norm": 4.64105749130249,
+        "ratio": 0.11769591448137437
+      },
+      {
+        "residual_norm": 43.2504768371582,
+        "perturbation_norm": 4.644540309906006,
+        "ratio": 0.10738703130125254
+      },
+      {
+        "residual_norm": 38.436119079589844,
+        "perturbation_norm": 4.648520469665527,
+        "ratio": 0.12094146289951427
+      },
+      {
+        "residual_norm": 40.244136810302734,
+        "perturbation_norm": 4.64109992980957,
+        "ratio": 0.11532362966774881
+      },
+      {
+        "residual_norm": 40.84652328491211,
+        "perturbation_norm": 4.639603137969971,
+        "ratio": 0.11358624345107353
+      },
+      {
+        "residual_norm": 46.7289924621582,
+        "perturbation_norm": 4.646183490753174,
+        "ratio": 0.09942828308390597
+      },
+      {
+        "residual_norm": 40.33507537841797,
+        "perturbation_norm": 4.645407676696777,
+        "ratio": 0.11517042259408765
+      },
+      {
+        "residual_norm": 43.035179138183594,
+        "perturbation_norm": 4.646982669830322,
+        "ratio": 0.10798102303487843
+      },
+      {
+        "residual_norm": 41.445335388183594,
+        "perturbation_norm": 4.645447254180908,
+        "ratio": 0.11208613009572516
+      },
+      {
+        "residual_norm": 44.128963470458984,
+        "perturbation_norm": 4.6424384117126465,
+        "ratio": 0.10520161922272227
+      },
+      {
+        "residual_norm": 45.995521545410156,
+        "perturbation_norm": 4.645590782165527,
+        "ratio": 0.10100093717991782
+      },
+      {
+        "residual_norm": 45.61284255981445,
+        "perturbation_norm": 4.645750522613525,
+        "ratio": 0.10185180887425105
+      },
+      {
+        "residual_norm": 47.6878776550293,
+        "perturbation_norm": 4.64218807220459,
+        "ratio": 0.09734524370712924
+      },
+      {
+        "residual_norm": 47.48967361450195,
+        "perturbation_norm": 4.643554210662842,
+        "ratio": 0.0977802932139933
+      },
+      {
+        "residual_norm": 39.359214782714844,
+        "perturbation_norm": 4.646944046020508,
+        "ratio": 0.11806495814701261
+      }
+    ],
+    "backend": "MPS/bfloat16/SDPA",
+    "language": "en",
+    "probability": 1.0
+  }
+}

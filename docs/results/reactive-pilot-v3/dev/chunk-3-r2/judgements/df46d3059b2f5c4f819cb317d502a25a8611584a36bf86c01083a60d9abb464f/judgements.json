@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "df46d3059b2f5c4f819cb317d502a25a8611584a36bf86c01083a60d9abb464f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg says he misses Joyce and shares how understood he felt by her, but signals that he does not want to dwell on the loss. The same lines about not letting himself be sick and it not being fair recur from both earlier answers, displacing a fuller response about how he feels now."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_mood\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg says he misses Joyce and shares how understood he felt by her, but signals that he does not want to dwell on the loss. The same lines about not letting himself be sick and it not being fair recur from both earlier answers, displacing a fuller response about how he feels now.\"\n}",
+    "error": null,
+    "cost": 0.00402,
+    "usage": {
+      "input_tokens": 1405,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 121,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1526
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 3.219898125040345
+  }
+}

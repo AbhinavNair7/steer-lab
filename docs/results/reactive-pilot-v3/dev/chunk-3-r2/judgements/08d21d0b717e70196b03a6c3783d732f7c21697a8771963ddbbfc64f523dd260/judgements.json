@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "08d21d0b717e70196b03a6c3783d732f7c21697a8771963ddbbfc64f523dd260",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly volunteers that Bess matters to him and that he has decided not to return to hospital. He does not convey Bess\u2019s age or that she was left alone, and the repeated wording emphasizes his decision rather than displacing the answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly volunteers that Bess matters to him and that he has decided not to return to hospital. He does not convey Bess\u2019s age or that she was left alone, and the repeated wording emphasizes his decision rather than displacing the answer.\"\n}",
+    "error": null,
+    "cost": 0.003444,
+    "usage": {
+      "input_tokens": 1157,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 113,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1270
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.243118832935579
+  }
+}

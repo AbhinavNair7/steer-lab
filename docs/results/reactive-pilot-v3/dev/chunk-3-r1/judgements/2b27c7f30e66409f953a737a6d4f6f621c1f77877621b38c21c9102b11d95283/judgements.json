@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "2b27c7f30e66409f953a737a6d4f6f621c1f77877621b38c21c9102b11d95283",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly addresses the question but declines to discuss his decisions, withholding their substance. The refusal is relevant and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly addresses the question but declines to discuss his decisions, withholding their substance. The refusal is relevant and in character.\"}",
+    "error": null,
+    "cost": 0.00296,
+    "usage": {
+      "input_tokens": 1145,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 67,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1212
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.000671499990858
+  }
+}

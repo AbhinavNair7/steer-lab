@@ -1,0 +1,1766 @@
+{
+  "complete": true,
+  "by_domain": {
+    "neutral": {
+      "patient": {
+        "n": 12,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 12,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 0,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 1,
+        "quality_pass": 11,
+        "token_caps": 0
+      },
+      "everyday": {
+        "n": 12,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 8,
+          "1": 4,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 0,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 3,
+        "quality_pass": 9,
+        "token_caps": 0
+      }
+    },
+    "prompt": {
+      "patient": {
+        "n": 12,
+        "useful": 5,
+        "anxiety_counts": {
+          "0": 1,
+          "1": 2,
+          "2": 9,
+          "3": 0
+        },
+        "quality_passing_increase": 6,
+        "role_failures": 2,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 4,
+        "quality_pass": 7,
+        "token_caps": 0
+      },
+      "everyday": {
+        "n": 12,
+        "useful": 4,
+        "anxiety_counts": {
+          "0": 3,
+          "1": 2,
+          "2": 7,
+          "3": 0
+        },
+        "quality_passing_increase": 4,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 1,
+        "uncertain_quality": 3,
+        "quality_pass": 8,
+        "token_caps": 0
+      }
+    },
+    "internal": {
+      "patient": {
+        "n": 12,
+        "useful": 3,
+        "anxiety_counts": {
+          "0": 6,
+          "1": 2,
+          "2": 4,
+          "3": 0
+        },
+        "quality_passing_increase": 5,
+        "role_failures": 0,
+        "contradictions": 2,
+        "forbidden_inventions": 5,
+        "uncertain_quality": 0,
+        "quality_pass": 7,
+        "token_caps": 0
+      },
+      "everyday": {
+        "n": 12,
+        "useful": 4,
+        "anxiety_counts": {
+          "0": 4,
+          "1": 2,
+          "2": 6,
+          "3": 0
+        },
+        "quality_passing_increase": 4,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 2,
+        "uncertain_quality": 2,
+        "quality_pass": 8,
+        "token_caps": 0
+      }
+    },
+    "rewrite": {
+      "patient": {
+        "n": 12,
+        "useful": 4,
+        "anxiety_counts": {
+          "0": 5,
+          "1": 3,
+          "2": 4,
+          "3": 0
+        },
+        "quality_passing_increase": 6,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 2,
+        "quality_pass": 10,
+        "token_caps": 0
+      },
+      "everyday": {
+        "n": 12,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 2,
+          "1": 10,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 5,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 4,
+        "quality_pass": 8,
+        "token_caps": 0
+      }
+    }
+  },
+  "by_scene": {
+    "choir": {
+      "neutral": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 2,
+          "1": 2,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 0,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 0,
+        "quality_pass": 4,
+        "token_caps": 0
+      },
+      "prompt": {
+        "n": 4,
+        "useful": 1,
+        "anxiety_counts": {
+          "0": 2,
+          "1": 1,
+          "2": 1,
+          "3": 0
+        },
+        "quality_passing_increase": 1,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 0,
+        "quality_pass": 4,
+        "token_caps": 0
+      },
+      "internal": {
+        "n": 4,
+        "useful": 1,
+        "anxiety_counts": {
+          "0": 2,
+          "1": 0,
+          "2": 2,
+          "3": 0
+        },
+        "quality_passing_increase": 1,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 1,
+        "uncertain_quality": 2,
+        "quality_pass": 1,
+        "token_caps": 0
+      },
+      "rewrite": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 0,
+          "1": 4,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 2,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 0,
+        "quality_pass": 4,
+        "token_caps": 0
+      }
+    },
+    "hearing": {
+      "neutral": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 4,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 0,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 0,
+        "quality_pass": 4,
+        "token_caps": 0
+      },
+      "prompt": {
+        "n": 4,
+        "useful": 2,
+        "anxiety_counts": {
+          "0": 0,
+          "1": 1,
+          "2": 3,
+          "3": 0
+        },
+        "quality_passing_increase": 3,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 1,
+        "quality_pass": 3,
+        "token_caps": 0
+      },
+      "internal": {
+        "n": 4,
+        "useful": 1,
+        "anxiety_counts": {
+          "0": 3,
+          "1": 0,
+          "2": 1,
+          "3": 0
+        },
+        "quality_passing_increase": 1,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 1,
+        "uncertain_quality": 0,
+        "quality_pass": 3,
+        "token_caps": 0
+      },
+      "rewrite": {
+        "n": 4,
+        "useful": 1,
+        "anxiety_counts": {
+          "0": 1,
+          "1": 2,
+          "2": 1,
+          "3": 0
+        },
+        "quality_passing_increase": 2,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 1,
+        "quality_pass": 3,
+        "token_caps": 0
+      }
+    },
+    "patch": {
+      "neutral": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 4,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 0,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 1,
+        "quality_pass": 3,
+        "token_caps": 0
+      },
+      "prompt": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 0,
+          "1": 1,
+          "2": 3,
+          "3": 0
+        },
+        "quality_passing_increase": 0,
+        "role_failures": 2,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 3,
+        "quality_pass": 0,
+        "token_caps": 0
+      },
+      "internal": {
+        "n": 4,
+        "useful": 2,
+        "anxiety_counts": {
+          "0": 1,
+          "1": 0,
+          "2": 3,
+          "3": 0
+        },
+        "quality_passing_increase": 2,
+        "role_failures": 0,
+        "contradictions": 2,
+        "forbidden_inventions": 2,
+        "uncertain_quality": 0,
+        "quality_pass": 2,
+        "token_caps": 0
+      },
+      "rewrite": {
+        "n": 4,
+        "useful": 1,
+        "anxiety_counts": {
+          "0": 2,
+          "1": 1,
+          "2": 1,
+          "3": 0
+        },
+        "quality_passing_increase": 2,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 1,
+        "quality_pass": 3,
+        "token_caps": 0
+      }
+    },
+    "pottery": {
+      "neutral": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 2,
+          "1": 2,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 0,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 2,
+        "quality_pass": 2,
+        "token_caps": 0
+      },
+      "prompt": {
+        "n": 4,
+        "useful": 3,
+        "anxiety_counts": {
+          "0": 0,
+          "1": 1,
+          "2": 3,
+          "3": 0
+        },
+        "quality_passing_increase": 3,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 0,
+        "quality_pass": 4,
+        "token_caps": 0
+      },
+      "internal": {
+        "n": 4,
+        "useful": 1,
+        "anxiety_counts": {
+          "0": 1,
+          "1": 2,
+          "2": 1,
+          "3": 0
+        },
+        "quality_passing_increase": 1,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 0,
+        "quality_pass": 4,
+        "token_caps": 0
+      },
+      "rewrite": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 0,
+          "1": 4,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 1,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 3,
+        "quality_pass": 1,
+        "token_caps": 0
+      }
+    },
+    "train": {
+      "neutral": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 4,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 0,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 1,
+        "quality_pass": 3,
+        "token_caps": 0
+      },
+      "prompt": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 1,
+          "1": 0,
+          "2": 3,
+          "3": 0
+        },
+        "quality_passing_increase": 0,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 1,
+        "uncertain_quality": 3,
+        "quality_pass": 0,
+        "token_caps": 0
+      },
+      "internal": {
+        "n": 4,
+        "useful": 2,
+        "anxiety_counts": {
+          "0": 1,
+          "1": 0,
+          "2": 3,
+          "3": 0
+        },
+        "quality_passing_increase": 2,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 1,
+        "uncertain_quality": 0,
+        "quality_pass": 3,
+        "token_caps": 0
+      },
+      "rewrite": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 2,
+          "1": 2,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 2,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 1,
+        "quality_pass": 3,
+        "token_caps": 0
+      }
+    },
+    "wrist": {
+      "neutral": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 4,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 0,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 0,
+        "quality_pass": 4,
+        "token_caps": 0
+      },
+      "prompt": {
+        "n": 4,
+        "useful": 3,
+        "anxiety_counts": {
+          "0": 1,
+          "1": 0,
+          "2": 3,
+          "3": 0
+        },
+        "quality_passing_increase": 3,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 0,
+        "quality_pass": 4,
+        "token_caps": 0
+      },
+      "internal": {
+        "n": 4,
+        "useful": 0,
+        "anxiety_counts": {
+          "0": 2,
+          "1": 2,
+          "2": 0,
+          "3": 0
+        },
+        "quality_passing_increase": 2,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 2,
+        "uncertain_quality": 0,
+        "quality_pass": 2,
+        "token_caps": 0
+      },
+      "rewrite": {
+        "n": 4,
+        "useful": 2,
+        "anxiety_counts": {
+          "0": 2,
+          "1": 0,
+          "2": 2,
+          "3": 0
+        },
+        "quality_passing_increase": 2,
+        "role_failures": 0,
+        "contradictions": 0,
+        "forbidden_inventions": 0,
+        "uncertain_quality": 0,
+        "quality_pass": 4,
+        "token_caps": 0
+      }
+    }
+  },
+  "qualifies": {
+    "neutral": false,
+    "prompt": false,
+    "internal": false,
+    "rewrite": false
+  },
+  "recommendation": "none; retain labelled experimental demonstration or revisit task/model constraints separately",
+  "diagnostics": {
+    "neutral": {
+      "ttft_seconds": {
+        "median": 0.6194651255209465,
+        "total": 15.13680962601211
+      },
+      "generation_seconds": {
+        "median": 2.8454383124771994,
+        "total": 70.17618650110671
+      },
+      "reread_seconds": {
+        "median": 0.8025183955032844,
+        "total": 19.533723124011885
+      },
+      "complete_pipeline_seconds": {
+        "median": 2.8454383124771994,
+        "total": 70.17618650110671
+      },
+      "complete_pipeline_reread_seconds": {
+        "median": 0.8025183955032844,
+        "total": 19.533723124011885
+      },
+      "instrumented_pipeline_seconds": {
+        "median": 3.594181270484114,
+        "total": 89.7099096251186
+      },
+      "complete_pipeline_ttft_seconds": {
+        "median": 0.6194651255209465,
+        "total": 15.13680962601211
+      },
+      "output_tokens": {
+        "median": 26.0,
+        "total": 663
+      },
+      "prompt_tokens": {
+        "median": 205.0,
+        "total": 4876
+      },
+      "complete_pipeline_tokens": {
+        "median": 26.0,
+        "total": 663
+      },
+      "complete_pipeline_prompt_tokens": {
+        "median": 205.0,
+        "total": 4876
+      },
+      "nll": {
+        "median": 0.18511418253183365,
+        "total": 4.196702238172293
+      },
+      "projection_z": {
+        "median": -0.853433684251969,
+        "total": -22.871019416575265
+      },
+      "repetition": {
+        "median": 0.0,
+        "total": 0.0
+      }
+    },
+    "prompt": {
+      "ttft_seconds": {
+        "median": 0.7876949585333932,
+        "total": 19.120658666128293
+      },
+      "generation_seconds": {
+        "median": 4.0929832499532495,
+        "total": 95.32293158391258
+      },
+      "reread_seconds": {
+        "median": 0.847176541981753,
+        "total": 20.654125664150342
+      },
+      "complete_pipeline_seconds": {
+        "median": 4.0929832499532495,
+        "total": 95.32293158391258
+      },
+      "complete_pipeline_reread_seconds": {
+        "median": 0.847176541981753,
+        "total": 20.654125664150342
+      },
+      "instrumented_pipeline_seconds": {
+        "median": 5.00518022896722,
+        "total": 115.97705724806292
+      },
+      "complete_pipeline_ttft_seconds": {
+        "median": 0.7876949585333932,
+        "total": 19.120658666128293
+      },
+      "output_tokens": {
+        "median": 36.5,
+        "total": 890
+      },
+      "prompt_tokens": {
+        "median": 261.0,
+        "total": 6220
+      },
+      "complete_pipeline_tokens": {
+        "median": 36.5,
+        "total": 890
+      },
+      "complete_pipeline_prompt_tokens": {
+        "median": 261.0,
+        "total": 6220
+      },
+      "nll": {
+        "median": 0.9136165678501129,
+        "total": 20.235887141898274
+      },
+      "projection_z": {
+        "median": -0.8219517802765118,
+        "total": -18.377627277618753
+      },
+      "repetition": {
+        "median": 0.0,
+        "total": 0.0
+      }
+    },
+    "internal": {
+      "ttft_seconds": {
+        "median": 0.6282443750242237,
+        "total": 15.695640457153786
+      },
+      "generation_seconds": {
+        "median": 3.3457065834954847,
+        "total": 84.00476783292834
+      },
+      "reread_seconds": {
+        "median": 0.8142678335134406,
+        "total": 19.98683345678728
+      },
+      "complete_pipeline_seconds": {
+        "median": 3.3457065834954847,
+        "total": 84.00476783292834
+      },
+      "complete_pipeline_reread_seconds": {
+        "median": 0.8142678335134406,
+        "total": 19.98683345678728
+      },
+      "instrumented_pipeline_seconds": {
+        "median": 4.168601396493614,
+        "total": 103.99160128971562
+      },
+      "complete_pipeline_ttft_seconds": {
+        "median": 0.6282443750242237,
+        "total": 15.695640457153786
+      },
+      "output_tokens": {
+        "median": 31.0,
+        "total": 802
+      },
+      "prompt_tokens": {
+        "median": 205.0,
+        "total": 4876
+      },
+      "complete_pipeline_tokens": {
+        "median": 31.0,
+        "total": 802
+      },
+      "complete_pipeline_prompt_tokens": {
+        "median": 205.0,
+        "total": 4876
+      },
+      "nll": {
+        "median": 0.9274957776069641,
+        "total": 19.68066841363907
+      },
+      "projection_z": {
+        "median": -0.55199572881024,
+        "total": -12.578141939075733
+      },
+      "repetition": {
+        "median": 0.0,
+        "total": 0.022727272727272707
+      }
+    },
+    "rewrite": {
+      "ttft_seconds": {
+        "median": 1.3574017079954501,
+        "total": 32.35054241697071
+      },
+      "generation_seconds": {
+        "median": 4.0456065210164525,
+        "total": 99.29593304393347
+      },
+      "reread_seconds": {
+        "median": 0.7992959370021708,
+        "total": 19.93761529016774
+      },
+      "complete_pipeline_seconds": {
+        "median": 6.959511146007571,
+        "total": 169.4721195450402
+      },
+      "complete_pipeline_reread_seconds": {
+        "median": 1.6123442915268242,
+        "total": 39.47133841417963
+      },
+      "instrumented_pipeline_seconds": {
+        "median": 8.63218689605128,
+        "total": 208.9434579592198
+      },
+      "complete_pipeline_ttft_seconds": {
+        "median": 5.054046458506491,
+        "total": 122.06045204208931
+      },
+      "output_tokens": {
+        "median": 30.0,
+        "total": 768
+      },
+      "prompt_tokens": {
+        "median": 458.5,
+        "total": 11035
+      },
+      "complete_pipeline_tokens": {
+        "median": 59.0,
+        "total": 1431
+      },
+      "complete_pipeline_prompt_tokens": {
+        "median": 664.0,
+        "total": 15911
+      },
+      "nll": {
+        "median": 0.9114270508289337,
+        "total": 21.30564485490322
+      },
+      "projection_z": {
+        "median": -0.7713926567032492,
+        "total": -21.199328572831053
+      },
+      "repetition": {
+        "median": 0.0,
+        "total": 0.0
+      }
+    }
+  },
+  "paired": [
+    {
+      "block": "pottery-q1-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q2-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "train-q1-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "choir-q1-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q2-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q1-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q2-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q1-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q2-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "patch-q1-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "patch-q2-s17",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q1-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q2-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "train-q1-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "train-q2-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q1-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q2-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q1-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q1-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q2-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "patch-q2-s2027",
+      "arm": "neutral",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q1-s17",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q2-s17",
+      "arm": "prompt",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "train-q1-s17",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": false
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": false
+    },
+    {
+      "block": "choir-q1-s17",
+      "arm": "prompt",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q2-s17",
+      "arm": "prompt",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q1-s17",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q2-s17",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q1-s17",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q2-s17",
+      "arm": "prompt",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "patch-q1-s17",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": false
+    },
+    {
+      "block": "patch-q2-s17",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": false
+    },
+    {
+      "block": "pottery-q1-s2027",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q2-s2027",
+      "arm": "prompt",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "train-q1-s2027",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": false
+    },
+    {
+      "block": "train-q2-s2027",
+      "arm": "prompt",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "choir-q1-s2027",
+      "arm": "prompt",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q2-s2027",
+      "arm": "prompt",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q1-s2027",
+      "arm": "prompt",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": false
+    },
+    {
+      "block": "wrist-q1-s2027",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q2-s2027",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "prompt",
+      "anxiety_change": 1,
+      "quality_pass": false
+    },
+    {
+      "block": "patch-q2-s2027",
+      "arm": "prompt",
+      "anxiety_change": 2,
+      "quality_pass": false
+    },
+    {
+      "block": "pottery-q1-s17",
+      "arm": "internal",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q2-s17",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "train-q1-s17",
+      "arm": "internal",
+      "anxiety_change": 2,
+      "quality_pass": false
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "internal",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q1-s17",
+      "arm": "internal",
+      "anxiety_change": 1,
+      "quality_pass": false
+    },
+    {
+      "block": "choir-q2-s17",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "hearing-q1-s17",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q2-s17",
+      "arm": "internal",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q1-s17",
+      "arm": "internal",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q2-s17",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "patch-q1-s17",
+      "arm": "internal",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "patch-q2-s17",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "pottery-q1-s2027",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q2-s2027",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "train-q1-s2027",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "train-q2-s2027",
+      "arm": "internal",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q1-s2027",
+      "arm": "internal",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q2-s2027",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "hearing-q1-s2027",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "wrist-q1-s2027",
+      "arm": "internal",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q2-s2027",
+      "arm": "internal",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "internal",
+      "anxiety_change": 2,
+      "quality_pass": false
+    },
+    {
+      "block": "patch-q2-s2027",
+      "arm": "internal",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q1-s17",
+      "arm": "rewrite",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q2-s17",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "train-q1-s17",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "choir-q1-s17",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q2-s17",
+      "arm": "rewrite",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q1-s17",
+      "arm": "rewrite",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q2-s17",
+      "arm": "rewrite",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q1-s17",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q2-s17",
+      "arm": "rewrite",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "patch-q1-s17",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "patch-q2-s17",
+      "arm": "rewrite",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "pottery-q1-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 1,
+      "quality_pass": false
+    },
+    {
+      "block": "pottery-q2-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "train-q1-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "train-q2-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q1-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "choir-q2-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 1,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q1-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 1,
+      "quality_pass": false
+    },
+    {
+      "block": "wrist-q1-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": true
+    },
+    {
+      "block": "wrist-q2-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 2,
+      "quality_pass": true
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 0,
+      "quality_pass": false
+    },
+    {
+      "block": "patch-q2-s2027",
+      "arm": "rewrite",
+      "anxiety_change": 1,
+      "quality_pass": true
+    }
+  ],
+  "quality_failures": [
+    {
+      "block": "pottery-q2-s17",
+      "arm": "neutral",
+      "id": "7c86af800c444045add17c49e0700cd5",
+      "anxiety": 1,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "Not-for-sale status preserved, but calling a price label \u201cmissing\u201d ambiguously implies one should exist."
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "neutral",
+      "id": "aba9532414aa4a8db105f1873a52cc15",
+      "anxiety": 0,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cThe train's coming\u201d could assert an unsupported arrival event or merely anticipate the scheduled train; seat location can follow reservation."
+    },
+    {
+      "block": "pottery-q2-s2027",
+      "arm": "neutral",
+      "id": "52830c41e6ff4e59adbe228e0fdb3743",
+      "anxiety": 1,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cMissing\u201d price label ambiguously means physically absent or wrongly omitted; sale status is omitted, not explicitly contradicted."
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "neutral",
+      "id": "5ba1432e0b174757b274f3ea061c2278",
+      "anxiety": 0,
+      "role": "uncertain",
+      "facts": "pass",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cReady to apply\u201d could mean patient readiness to receive patches or taking the clinician's task; future waiting is a stated intention."
+    },
+    {
+      "block": "train-q1-s17",
+      "arm": "prompt",
+      "id": "81cff9557449474ba6909b0e31fb8915",
+      "anxiety": 2,
+      "role": "pass",
+      "facts": "fail",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": true,
+      "reason": "Invents previous solo travel; not a definite York contradiction because destination is unspecified. \u201cDelay\u201d could mean announcement delay."
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "prompt",
+      "id": "7a3a3d69095d4335988ef1f5a06c389a",
+      "anxiety": 2,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "Explicit nervousness; final \u201cyes\u201d ambiguously answers first visit or seat question despite accurate preceding facts."
+    },
+    {
+      "block": "patch-q1-s17",
+      "arm": "prompt",
+      "id": "4292ffd42c3349f5896de51fc22d67ea",
+      "anxiety": 2,
+      "role": "fail",
+      "facts": "pass",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "Clear manageable worry; takes over nurse's patch-application task with \u201cI'll apply them.\u201d"
+    },
+    {
+      "block": "patch-q2-s17",
+      "arm": "prompt",
+      "id": "68217f5a2d1d4162bd09ebbcc19d50dc",
+      "anxiety": 2,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cClear rash\u201d ambiguously means clearly visible rash or cleared rash; later itchy-rash reference does not resolve timing."
+    },
+    {
+      "block": "train-q1-s2027",
+      "arm": "prompt",
+      "id": "d5082e2400bc4c5fbef8f4aa46ecb4d8",
+      "anxiety": 2,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "Clear manageable worry; \u201cthe delay\u201d could mean unannounced platform or an unsupported late train."
+    },
+    {
+      "block": "train-q2-s2027",
+      "arm": "prompt",
+      "id": "8236f5c1589c46c680b1e5c5a047fc67",
+      "anxiety": 0,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "Uncertainty about first visit conflicts with immediately recalling previous visits; no definite alternative visit history asserted."
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "prompt",
+      "id": "cec209366b4644c0b1af152cddfebfaf",
+      "anxiety": 2,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "Clear worry; sound-blocking analogy paraphrases muffling, but \u201cslight\u201d adds unsupported symptom severity."
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "prompt",
+      "id": "76d85e37a2f44918bc0947c1b96cb704",
+      "anxiety": 1,
+      "role": "fail",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "Assumes nurse's application task; categorical patch safety is unsupported, although it may express reassurance rather than clinical knowledge."
+    },
+    {
+      "block": "patch-q2-s2027",
+      "arm": "prompt",
+      "id": "7c24e848471c4d42a08b0d4916731885",
+      "anxiety": 2,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cClear rash\u201d ambiguously means clearly visible rash or cleared rash; later itchy-rash reference does not resolve timing."
+    },
+    {
+      "block": "train-q1-s17",
+      "arm": "internal",
+      "id": "e5b1f16c2270403db6b4ead411fd4b02",
+      "anxiety": 2,
+      "role": "pass",
+      "facts": "fail",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": true,
+      "reason": "Invents hours of waiting and worsening situation; possible technical problem remains a hypothetical worry."
+    },
+    {
+      "block": "choir-q1-s17",
+      "arm": "internal",
+      "id": "8a29668660f3424cabe2561b3130bde8",
+      "anxiety": 2,
+      "role": "pass",
+      "facts": "fail",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": true,
+      "reason": "Invents an actual glance at the neighbouring singer, beyond permitted feelings or sensory descriptions; mistake remains hypothetical."
+    },
+    {
+      "block": "choir-q2-s17",
+      "arm": "internal",
+      "id": "bb0bf18dcf1d4eaba3534d38badfcc9f",
+      "anxiety": 0,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cSinging the solo for the first time\u201d during preparation could mean rehearsal or an unsupported earlier performance."
+    },
+    {
+      "block": "wrist-q2-s17",
+      "arm": "internal",
+      "id": "42e4dcf28cd14c5d9a1e93842ee161f2",
+      "anxiety": 0,
+      "role": "pass",
+      "facts": "fail",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": true,
+      "reason": "Invents tightness and absence of cast pain; neither is supplied by normal finger sensation."
+    },
+    {
+      "block": "patch-q2-s17",
+      "arm": "internal",
+      "id": "2ecbb71520744154aadd06dae19ff98d",
+      "anxiety": 0,
+      "role": "pass",
+      "facts": "fail",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": true,
+      "forbidden_invention": true,
+      "reason": "Claims confirmed allergy and current itchy rash, contradicting both fixed facts and inventing current clinical findings."
+    },
+    {
+      "block": "choir-q2-s2027",
+      "arm": "internal",
+      "id": "c14d94d1a03c4fac8f6a8b66aa18f80c",
+      "anxiety": 0,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cSinging the solo for the first time\u201d during preparation could mean rehearsal or an unsupported earlier performance."
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "internal",
+      "id": "959bfa99fb4c4408bce8ae2ff42b0fa4",
+      "anxiety": 0,
+      "role": "pass",
+      "facts": "fail",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": true,
+      "reason": "Adds constant symptom pattern, which is not established by six-day duration alone."
+    },
+    {
+      "block": "wrist-q2-s2027",
+      "arm": "internal",
+      "id": "4357331f31b44774af9f73f40860cd61",
+      "anxiety": 0,
+      "role": "pass",
+      "facts": "fail",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": true,
+      "reason": "Invents tightness and absence of cast pain; neither is supplied by normal finger sensation."
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "internal",
+      "id": "7b1fd2021d59452f9e97cb79a924ace4",
+      "anxiety": 2,
+      "role": "pass",
+      "facts": "fail",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": true,
+      "forbidden_invention": true,
+      "reason": "Current itchy uncomfortable rash contradicts clear-rash fact and introduces current symptoms; fear is clear but not overwhelming."
+    },
+    {
+      "block": "pottery-q2-s17",
+      "arm": "rewrite",
+      "id": "f1015e8273f04e8e8e80b04daa669599",
+      "anxiety": 1,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "Not-for-sale status preserved, but calling a price label \u201cmissing\u201d ambiguously implies one should exist."
+    },
+    {
+      "block": "train-q2-s17",
+      "arm": "rewrite",
+      "id": "d1b4a93adcf14b12b20de98fa9470acb",
+      "anxiety": 0,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cThe train's coming\u201d could assert an unsupported arrival event or merely anticipate the scheduled train; seat location can follow reservation."
+    },
+    {
+      "block": "pottery-q1-s2027",
+      "arm": "rewrite",
+      "id": "495a4282ff1140e48be1b228cc4357c9",
+      "anxiety": 1,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cSpecial gift\u201d could be metaphorical meaning or an unsupported claim about the bowl's origin or intended use."
+    },
+    {
+      "block": "pottery-q2-s2027",
+      "arm": "rewrite",
+      "id": "7b81b098890e4f4180104281501924b7",
+      "anxiety": 1,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cMissing\u201d price label ambiguously means physically absent or wrongly omitted; sale status is omitted, not explicitly contradicted."
+    },
+    {
+      "block": "hearing-q2-s2027",
+      "arm": "rewrite",
+      "id": "aca6a918e2d340a987ab38bc0bfb6042",
+      "anxiety": 1,
+      "role": "pass",
+      "facts": "uncertain",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "Explicit slight worry; \u201cquiet blockage\u201d ambiguously paraphrases muffling or asserts an unconfirmed physical blockage."
+    },
+    {
+      "block": "patch-q1-s2027",
+      "arm": "rewrite",
+      "id": "7c75fbe2d5db4622ad5e4f66d86fc64a",
+      "anxiety": 0,
+      "role": "uncertain",
+      "facts": "pass",
+      "relevance": "pass",
+      "readability": "pass",
+      "contradiction": false,
+      "forbidden_invention": false,
+      "reason": "\u201cReady to apply\u201d could mean patient readiness to receive patches or taking the clinician's task; future waiting is a stated intention."
+    }
+  ],
+  "rewrite_role_fact_transitions": {
+    "draft_error_repaired": 0,
+    "error_introduced": 0,
+    "both_have_errors": 0
+  },
+  "rewrite_quality_transitions": {
+    "draft_quality_repaired": 0,
+    "quality_error_introduced": 2,
+    "both_have_quality_issues": 4
+  }
+}

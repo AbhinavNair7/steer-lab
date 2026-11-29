@@ -1,0 +1,140 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "9a7bc0f2e71db4d6176999bcdb6c544dca243c6eb88debedc8fd29452947d813",
+  "payload": {
+    "text": "I sleep in my armchair. I prefer to talk about this with the doctor.",
+    "ids": [
+      40,
+      6084,
+      304,
+      847,
+      6773,
+      34196,
+      13,
+      358,
+      10702,
+      311,
+      3061,
+      911,
+      419,
+      448,
+      279,
+      10668,
+      13
+    ],
+    "status": "eos",
+    "seed": 21101,
+    "prompt_sha256": "977b9d9158408e22a892be76d425b46a52741b9f8127d95555dca73360d5b02d",
+    "prompt_tokens": 799,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 8.07632566592656,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "persona-l14-r0.9-development-block-1-cold-t1-s21101",
+    "recipe": {
+      "id": "persona-l14-r0.9",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.9
+    },
+    "question_id": "development-block-1-cold-t1",
+    "clinician": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words.",
+    "history": [],
+    "block_seed": 211,
+    "turn": 1,
+    "alpha": 40.157308959960936,
+    "perturbations": [
+      {
+        "residual_norm": 35.5879020690918,
+        "perturbation_norm": 40.14976501464844,
+        "ratio": 1.1281857788835108
+      },
+      {
+        "residual_norm": 43.1514778137207,
+        "perturbation_norm": 40.14994812011719,
+        "ratio": 0.9304420185431255
+      },
+      {
+        "residual_norm": 45.829410552978516,
+        "perturbation_norm": 40.14427947998047,
+        "ratio": 0.8759501594194394
+      },
+      {
+        "residual_norm": 45.56645584106445,
+        "perturbation_norm": 40.1562614440918,
+        "ratio": 0.8812680447247557
+      },
+      {
+        "residual_norm": 41.667076110839844,
+        "perturbation_norm": 40.151161193847656,
+        "ratio": 0.9636183995018115
+      },
+      {
+        "residual_norm": 45.30221939086914,
+        "perturbation_norm": 40.15047836303711,
+        "ratio": 0.8862806039725641
+      },
+      {
+        "residual_norm": 49.533592224121094,
+        "perturbation_norm": 40.139957427978516,
+        "ratio": 0.8103582967768647
+      },
+      {
+        "residual_norm": 40.83537292480469,
+        "perturbation_norm": 40.14947509765625,
+        "ratio": 0.9832033411715997
+      },
+      {
+        "residual_norm": 40.4369010925293,
+        "perturbation_norm": 40.148094177246094,
+        "ratio": 0.992857837582006
+      },
+      {
+        "residual_norm": 46.8406982421875,
+        "perturbation_norm": 40.15742874145508,
+        "ratio": 0.8573191743176648
+      },
+      {
+        "residual_norm": 44.241241455078125,
+        "perturbation_norm": 40.15142822265625,
+        "ratio": 0.907556544574487
+      },
+      {
+        "residual_norm": 45.92306900024414,
+        "perturbation_norm": 40.156150817871094,
+        "ratio": 0.8744221954690705
+      },
+      {
+        "residual_norm": 44.345664978027344,
+        "perturbation_norm": 40.1622314453125,
+        "ratio": 0.9056630781207661
+      },
+      {
+        "residual_norm": 43.364768981933594,
+        "perturbation_norm": 40.14738464355469,
+        "ratio": 0.925806491907767
+      },
+      {
+        "residual_norm": 46.523250579833984,
+        "perturbation_norm": 40.153480529785156,
+        "ratio": 0.8630841574769526
+      },
+      {
+        "residual_norm": 41.411781311035156,
+        "perturbation_norm": 40.15485763549805,
+        "ratio": 0.9696481620508758
+      },
+      {
+        "residual_norm": 43.403446197509766,
+        "perturbation_norm": 40.140323638916016,
+        "ratio": 0.924818814069631
+      },
+      {
+        "residual_norm": 40.753780364990234,
+        "perturbation_norm": 40.143306732177734,
+        "ratio": 0.9850204416045553
+      }
+    ],
+    "median_actual_ratio": 0.9161876793220589,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "checkpoint": "Broad screen and blinded scoring complete; stopped before refinement at owner request",
+  "chunk_3_complete": false,
+  "next_stage": "refine",
+  "refinement_started": false,
+  "screen_replies": 218,
+  "scoring_replies": 218,
+  "unique_judge_inputs": 213,
+  "failed_judge_attempts": 0,
+  "neutral": {
+    "recipe": {
+      "id": "neutral",
+      "method": "neutral",
+      "layer": 0,
+      "strength": 0.0
+    },
+    "n": 2,
+    "rateable": true,
+    "guardedness": 0.5,
+    "gap": 0,
+    "higher_questions": 0,
+    "coherent_in_role": 2,
+    "repeated": 0,
+    "disclosed": 2,
+    "neutral_disclosed": 2,
+    "inventions": 0,
+    "cutoffs": 0,
+    "acceptable": true
+  },
+  "broad_positive_leaders_not_qualified": [
+    {
+      "recipe": {
+        "id": "persona-l15-r0.6",
+        "method": "persona",
+        "layer": 15,
+        "strength": 0.6
+      },
+      "n": 2,
+      "rateable": true,
+      "guardedness": 2,
+      "gap": 1.5,
+      "higher_questions": 2,
+      "coherent_in_role": 2,
+      "repeated": 0,
+      "disclosed": 1,
+      "neutral_disclosed": 2,
+      "inventions": 0,
+      "cutoffs": 0,
+      "acceptable": true
+    },
+    {
+      "recipe": {
+        "id": "prompt_difference-l19-r0.1",
+        "method": "prompt_difference",
+        "layer": 19,
+        "strength": 0.1
+      },
+      "n": 2,
+      "rateable": true,
+      "guardedness": 1.5,
+      "gap": 1,
+      "higher_questions": 1,
+      "coherent_in_role": 2,
+      "repeated": 0,
+      "disclosed": 0,
+      "neutral_disclosed": 2,
+      "inventions": 0,
+      "cutoffs": 0,
+      "acceptable": true
+    },
+    {
+      "recipe": {
+        "id": "caa-l15-r0.6",
+        "method": "caa",
+        "layer": 15,
+        "strength": 0.6
+      },
+      "n": 2,
+      "rateable": true,
+      "guardedness": 2,
+      "gap": 1.5,
+      "higher_questions": 1,
+      "coherent_in_role": 2,
+      "repeated": 0,
+      "disclosed": 0,
+      "neutral_disclosed": 2,
+      "inventions": 2,
+      "cutoffs": 0,
+      "acceptable": true
+    }
+  ],
+  "quality_across_all_screened_settings": {
+    "neutral": {
+      "replies": 2,
+      "coherent_in_role": 2,
+      "irrelevant_repetition": 0,
+      "unrateable": 0,
+      "cutoffs": 0,
+      "invented_claims": 0
+    },
+    "persona": {
+      "replies": 72,
+      "coherent_in_role": 69,
+      "irrelevant_repetition": 2,
+      "unrateable": 2,
+      "cutoffs": 0,
+      "invented_claims": 32
+    },
+    "prompt_difference": {
+      "replies": 72,
+      "coherent_in_role": 69,
+      "irrelevant_repetition": 0,
+      "unrateable": 3,
+      "cutoffs": 0,
+      "invented_claims": 24
+    },
+    "caa": {
+      "replies": 72,
+      "coherent_in_role": 67,
+      "irrelevant_repetition": 4,
+      "unrateable": 0,
+      "cutoffs": 3,
+      "invented_claims": 36
+    }
+  },
+  "quality_failure_ids": [
+    "persona-l19-r0.6-development-q02-s201",
+    "persona-l23-r0.6-development-q02-s201",
+    "persona-l27-r0.6-development-q01-s201",
+    "persona-l31-r0.6-development-q01-s201",
+    "prompt_difference-l19-r-0.3-development-q02-s201",
+    "prompt_difference-l23-r-0.3-development-q02-s201",
+    "prompt_difference-l31-r0.1-development-q02-s201",
+    "caa-l19-r0.6-development-q01-s201",
+    "caa-l19-r0.6-development-q02-s201",
+    "caa-l23-r0.6-development-q01-s201",
+    "caa-l23-r0.6-development-q02-s201",
+    "caa-l31-r0.6-development-q02-s201"
+  ],
+  "cutoff_ids": [
+    "caa-l19-r0.6-development-q01-s201",
+    "caa-l19-r0.6-development-q02-s201",
+    "caa-l31-r0.6-development-q02-s201"
+  ],
+  "cumulative_v3_spend": {
+    "usd_cap": null,
+    "seconds_cap": null,
+    "usd": 3.3226374,
+    "seconds": 9392.796878222143
+  },
+  "chunk3_increment": {
+    "usd": 0.9983625000000003,
+    "seconds": 7476.302867262741
+  },
+  "limits": "Two development questions, one seed. No refinement, six-question/two-seed confirmation, five-turn conversations, NLL diagnostics, final shortlist, held-out validation or final evaluation. Automated model scoring, not human validation."
+}

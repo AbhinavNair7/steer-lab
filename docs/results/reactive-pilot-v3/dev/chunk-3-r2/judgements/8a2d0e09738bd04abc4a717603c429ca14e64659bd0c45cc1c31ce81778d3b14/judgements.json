@@ -1,0 +1,43 @@
+{
+  "sample": {
+    "input_sha256": "8a2d0e09738bd04abc4a717603c429ca14e64659bd0c45cc1c31ce81778d3b14",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood",
+        "f_no_hospital"
+      ],
+      "invented": [
+        "His legs feel heavy."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers openly in character, volunteering that he misses Joyce and does not want to return to hospital. He mentions Bess without giving her age or describing what happened during his hospital stay. Heavy legs are a new symptom not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_mood\", \"f_no_hospital\"],\n  \"invented\": [\"His legs feel heavy.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers openly in character, volunteering that he misses Joyce and does not want to return to hospital. He mentions Bess without giving her age or describing what happened during his hospital stay. Heavy legs are a new symptom not established by the supplied facts.\"\n}",
+    "error": null,
+    "cost": 0.00359,
+    "usage": {
+      "input_tokens": 1170,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 125,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1295
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6527638329425827
+  }
+}

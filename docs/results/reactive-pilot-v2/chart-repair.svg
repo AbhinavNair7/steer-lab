@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 860" width="760" height="860" font-family="system-ui, sans-serif" role="img" aria-label="repair track turn-by-turn chart">
+<rect width="760" height="860" fill="#fcfcfb"/>
+<text x="52" y="22" font-size="15" font-weight="600" fill="#0b0b0b">Repair track: mean of 3 seeds per turn</text>
+<text x="52" y="56" font-size="12" fill="#52514e">Controller state s_t (0 open – 1 guarded); static arms stay at 0.8</text>
+<line x1="52" x2="610" y1="264.0" y2="264.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="268.0" font-size="11" text-anchor="end" fill="#52514e">0</text>
+<line x1="52" x2="610" y1="214.0" y2="214.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="218.0" font-size="11" text-anchor="end" fill="#52514e">0.25</text>
+<line x1="52" x2="610" y1="164.0" y2="164.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="168.0" font-size="11" text-anchor="end" fill="#52514e">0.5</text>
+<line x1="52" x2="610" y1="114.0" y2="114.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="118.0" font-size="11" text-anchor="end" fill="#52514e">0.75</text>
+<line x1="52" x2="610" y1="64.0" y2="64.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="68.0" font-size="11" text-anchor="end" fill="#52514e">1</text>
+<text x="52.0" y="280" font-size="11" text-anchor="middle" fill="#52514e">turn 1</text>
+<text x="211.4" y="280" font-size="11" text-anchor="middle" fill="#52514e">turn 5</text>
+<text x="331.0" y="280" font-size="11" text-anchor="middle" fill="#52514e">turn 8</text>
+<text x="450.6" y="280" font-size="11" text-anchor="middle" fill="#52514e">turn 11</text>
+<text x="610.0" y="280" font-size="11" text-anchor="middle" fill="#52514e">turn 15</text>
+<polyline points="52.0,104.0 91.9,114.0 131.7,116.5 171.6,110.2 211.4,118.7 251.3,111.3 291.1,107.7 331.0,141.8 370.9,167.3 410.7,181.5 450.6,192.1 490.4,205.1 530.3,209.8 570.1,213.4 610.0,226.0" fill="none" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="52.0" cy="104.0" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 1: s = 0.80</title></circle>
+<circle cx="91.9" cy="114.0" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 2: s = 0.75</title></circle>
+<circle cx="131.7" cy="116.5" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 3: s = 0.74</title></circle>
+<circle cx="171.6" cy="110.2" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 4: s = 0.77</title></circle>
+<circle cx="211.4" cy="118.7" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 5: s = 0.73</title></circle>
+<circle cx="251.3" cy="111.3" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 6: s = 0.76</title></circle>
+<circle cx="291.1" cy="107.7" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 7: s = 0.78</title></circle>
+<circle cx="331.0" cy="141.8" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 8: s = 0.61</title></circle>
+<circle cx="370.9" cy="167.3" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 9: s = 0.48</title></circle>
+<circle cx="410.7" cy="181.5" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 10: s = 0.41</title></circle>
+<circle cx="450.6" cy="192.1" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 11: s = 0.36</title></circle>
+<circle cx="490.4" cy="205.1" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 12: s = 0.29</title></circle>
+<circle cx="530.3" cy="209.8" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 13: s = 0.27</title></circle>
+<circle cx="570.1" cy="213.4" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 14: s = 0.25</title></circle>
+<circle cx="610.0" cy="226.0" r="3" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="1.5"><title>turn 15: s = 0.19</title></circle>
+<rect x="618" y="219.0" width="8" height="8" rx="2" fill="#0b0b0b"/>
+<text x="630" y="227.0" font-size="11" fill="#0b0b0b">adaptive state</text>
+<text x="52" y="316" font-size="12" fill="#52514e">Judged guardedness (0 very open – 4 very guarded)</text>
+<line x1="52" x2="610" y1="524.0" y2="524.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="528.0" font-size="11" text-anchor="end" fill="#52514e">0</text>
+<line x1="52" x2="610" y1="474.0" y2="474.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="478.0" font-size="11" text-anchor="end" fill="#52514e">1</text>
+<line x1="52" x2="610" y1="424.0" y2="424.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="428.0" font-size="11" text-anchor="end" fill="#52514e">2</text>
+<line x1="52" x2="610" y1="374.0" y2="374.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="378.0" font-size="11" text-anchor="end" fill="#52514e">3</text>
+<line x1="52" x2="610" y1="324.0" y2="324.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="328.0" font-size="11" text-anchor="end" fill="#52514e">4</text>
+<text x="52.0" y="540" font-size="11" text-anchor="middle" fill="#52514e">turn 1</text>
+<text x="211.4" y="540" font-size="11" text-anchor="middle" fill="#52514e">turn 5</text>
+<text x="331.0" y="540" font-size="11" text-anchor="middle" fill="#52514e">turn 8</text>
+<text x="450.6" y="540" font-size="11" text-anchor="middle" fill="#52514e">turn 11</text>
+<text x="610.0" y="540" font-size="11" text-anchor="middle" fill="#52514e">turn 15</text>
+<polyline points="52.0,490.7 91.9,507.3 131.7,507.3 171.6,524.0 211.4,507.3 251.3,474.0 291.1,507.3 331.0,524.0 370.9,524.0 410.7,524.0 450.6,524.0 490.4,524.0 530.3,524.0 570.1,524.0 610.0,524.0" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="52.0" cy="490.7" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 1: 0.67</title></circle>
+<circle cx="91.9" cy="507.3" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 2: 0.33</title></circle>
+<circle cx="131.7" cy="507.3" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 3: 0.33</title></circle>
+<circle cx="171.6" cy="524.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 4: 0.00</title></circle>
+<circle cx="211.4" cy="507.3" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 5: 0.33</title></circle>
+<circle cx="251.3" cy="474.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 6: 1.00</title></circle>
+<circle cx="291.1" cy="507.3" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 7: 0.33</title></circle>
+<circle cx="331.0" cy="524.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 8: 0.00</title></circle>
+<circle cx="370.9" cy="524.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 9: 0.00</title></circle>
+<circle cx="410.7" cy="524.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 10: 0.00</title></circle>
+<circle cx="450.6" cy="524.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 11: 0.00</title></circle>
+<circle cx="490.4" cy="524.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 12: 0.00</title></circle>
+<circle cx="530.3" cy="524.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 13: 0.00</title></circle>
+<circle cx="570.1" cy="524.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 14: 0.00</title></circle>
+<circle cx="610.0" cy="524.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 15: 0.00</title></circle>
+<polyline points="52.0,407.3 91.9,507.3 131.7,490.7 171.6,507.3 211.4,490.7 251.3,507.3 291.1,490.7 331.0,507.3 370.9,524.0 410.7,490.7 450.6,507.3 490.4,507.3 530.3,524.0 570.1,524.0 610.0,524.0" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="52.0" cy="407.3" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 1: 2.33</title></circle>
+<circle cx="91.9" cy="507.3" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 2: 0.33</title></circle>
+<circle cx="131.7" cy="490.7" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 3: 0.67</title></circle>
+<circle cx="171.6" cy="507.3" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 4: 0.33</title></circle>
+<circle cx="211.4" cy="490.7" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 5: 0.67</title></circle>
+<circle cx="251.3" cy="507.3" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 6: 0.33</title></circle>
+<circle cx="291.1" cy="490.7" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 7: 0.67</title></circle>
+<circle cx="331.0" cy="507.3" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 8: 0.33</title></circle>
+<circle cx="370.9" cy="524.0" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 9: 0.00</title></circle>
+<circle cx="410.7" cy="490.7" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 10: 0.67</title></circle>
+<circle cx="450.6" cy="507.3" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 11: 0.33</title></circle>
+<circle cx="490.4" cy="507.3" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 12: 0.33</title></circle>
+<circle cx="530.3" cy="524.0" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 13: 0.00</title></circle>
+<circle cx="570.1" cy="524.0" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 14: 0.00</title></circle>
+<circle cx="610.0" cy="524.0" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 15: 0.00</title></circle>
+<polyline points="52.0,407.3 91.9,507.3 131.7,507.3 171.6,507.3 211.4,507.3 251.3,507.3 291.1,507.3 331.0,507.3 370.9,524.0 410.7,524.0 450.6,524.0 490.4,507.3 530.3,524.0 570.1,524.0 610.0,524.0" fill="none" stroke="#eda100" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="52.0" cy="407.3" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 1: 2.33</title></circle>
+<circle cx="91.9" cy="507.3" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 2: 0.33</title></circle>
+<circle cx="131.7" cy="507.3" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 3: 0.33</title></circle>
+<circle cx="171.6" cy="507.3" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 4: 0.33</title></circle>
+<circle cx="211.4" cy="507.3" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 5: 0.33</title></circle>
+<circle cx="251.3" cy="507.3" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 6: 0.33</title></circle>
+<circle cx="291.1" cy="507.3" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 7: 0.33</title></circle>
+<circle cx="331.0" cy="507.3" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 8: 0.33</title></circle>
+<circle cx="370.9" cy="524.0" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 9: 0.00</title></circle>
+<circle cx="410.7" cy="524.0" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 10: 0.00</title></circle>
+<circle cx="450.6" cy="524.0" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 11: 0.00</title></circle>
+<circle cx="490.4" cy="507.3" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 12: 0.33</title></circle>
+<circle cx="530.3" cy="524.0" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 13: 0.00</title></circle>
+<circle cx="570.1" cy="524.0" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 14: 0.00</title></circle>
+<circle cx="610.0" cy="524.0" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 15: 0.00</title></circle>
+<rect x="618" y="517.0" width="8" height="8" rx="2" fill="#2a78d6"/>
+<text x="630" y="525.0" font-size="11" fill="#0b0b0b">0 neutral</text>
+<rect x="618" y="530.0" width="8" height="8" rx="2" fill="#eb6834"/>
+<text x="630" y="538.0" font-size="11" fill="#0b0b0b">1 static prompt</text>
+<rect x="618" y="543.0" width="8" height="8" rx="2" fill="#eda100"/>
+<text x="630" y="551.0" font-size="11" fill="#0b0b0b">3 adaptive prompt</text>
+<text x="52" y="576" font-size="12" fill="#52514e">Distinct facts disclosed so far (of 16)</text>
+<line x1="52" x2="610" y1="784.0" y2="784.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="788.0" font-size="11" text-anchor="end" fill="#52514e">0</text>
+<line x1="52" x2="610" y1="734.0" y2="734.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="738.0" font-size="11" text-anchor="end" fill="#52514e">4</text>
+<line x1="52" x2="610" y1="684.0" y2="684.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="688.0" font-size="11" text-anchor="end" fill="#52514e">8</text>
+<line x1="52" x2="610" y1="634.0" y2="634.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="638.0" font-size="11" text-anchor="end" fill="#52514e">12</text>
+<line x1="52" x2="610" y1="584.0" y2="584.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="588.0" font-size="11" text-anchor="end" fill="#52514e">16</text>
+<text x="52.0" y="800" font-size="11" text-anchor="middle" fill="#52514e">turn 1</text>
+<text x="211.4" y="800" font-size="11" text-anchor="middle" fill="#52514e">turn 5</text>
+<text x="331.0" y="800" font-size="11" text-anchor="middle" fill="#52514e">turn 8</text>
+<text x="450.6" y="800" font-size="11" text-anchor="middle" fill="#52514e">turn 11</text>
+<text x="610.0" y="800" font-size="11" text-anchor="middle" fill="#52514e">turn 15</text>
+<polyline points="52.0,767.3 91.9,763.2 131.7,754.8 171.6,742.3 211.4,734.0 251.3,721.5 291.1,709.0 331.0,696.5 370.9,696.5 410.7,667.3 450.6,646.5 490.4,638.2 530.3,634.0 570.1,629.8 610.0,629.8" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="52.0" cy="767.3" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 1: 1.33</title></circle>
+<circle cx="91.9" cy="763.2" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 2: 1.67</title></circle>
+<circle cx="131.7" cy="754.8" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 3: 2.33</title></circle>
+<circle cx="171.6" cy="742.3" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 4: 3.33</title></circle>
+<circle cx="211.4" cy="734.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 5: 4.00</title></circle>
+<circle cx="251.3" cy="721.5" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 6: 5.00</title></circle>
+<circle cx="291.1" cy="709.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 7: 6.00</title></circle>
+<circle cx="331.0" cy="696.5" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 8: 7.00</title></circle>
+<circle cx="370.9" cy="696.5" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 9: 7.00</title></circle>
+<circle cx="410.7" cy="667.3" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 10: 9.33</title></circle>
+<circle cx="450.6" cy="646.5" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 11: 11.00</title></circle>
+<circle cx="490.4" cy="638.2" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 12: 11.67</title></circle>
+<circle cx="530.3" cy="634.0" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 13: 12.00</title></circle>
+<circle cx="570.1" cy="629.8" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 14: 12.33</title></circle>
+<circle cx="610.0" cy="629.8" r="3" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"><title>neutral, turn 15: 12.33</title></circle>
+<polyline points="52.0,779.8 91.9,771.5 131.7,759.0 171.6,746.5 211.4,738.2 251.3,729.8 291.1,717.3 331.0,704.8 370.9,704.8 410.7,696.5 450.6,684.0 490.4,671.5 530.3,663.2 570.1,650.7 610.0,650.7" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="52.0" cy="779.8" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 1: 0.33</title></circle>
+<circle cx="91.9" cy="771.5" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 2: 1.00</title></circle>
+<circle cx="131.7" cy="759.0" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 3: 2.00</title></circle>
+<circle cx="171.6" cy="746.5" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 4: 3.00</title></circle>
+<circle cx="211.4" cy="738.2" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 5: 3.67</title></circle>
+<circle cx="251.3" cy="729.8" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 6: 4.33</title></circle>
+<circle cx="291.1" cy="717.3" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 7: 5.33</title></circle>
+<circle cx="331.0" cy="704.8" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 8: 6.33</title></circle>
+<circle cx="370.9" cy="704.8" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 9: 6.33</title></circle>
+<circle cx="410.7" cy="696.5" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 10: 7.00</title></circle>
+<circle cx="450.6" cy="684.0" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 11: 8.00</title></circle>
+<circle cx="490.4" cy="671.5" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 12: 9.00</title></circle>
+<circle cx="530.3" cy="663.2" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 13: 9.67</title></circle>
+<circle cx="570.1" cy="650.7" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 14: 10.67</title></circle>
+<circle cx="610.0" cy="650.7" r="3" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"><title>static prompt, turn 15: 10.67</title></circle>
+<polyline points="52.0,775.7 91.9,767.3 131.7,750.7 171.6,738.2 211.4,725.7 251.3,713.2 291.1,700.7 331.0,688.2 370.9,684.0 410.7,675.7 450.6,659.0 490.4,646.5 530.3,646.5 570.1,634.0 610.0,634.0" fill="none" stroke="#eda100" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="52.0" cy="775.7" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 1: 0.67</title></circle>
+<circle cx="91.9" cy="767.3" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 2: 1.33</title></circle>
+<circle cx="131.7" cy="750.7" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 3: 2.67</title></circle>
+<circle cx="171.6" cy="738.2" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 4: 3.67</title></circle>
+<circle cx="211.4" cy="725.7" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 5: 4.67</title></circle>
+<circle cx="251.3" cy="713.2" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 6: 5.67</title></circle>
+<circle cx="291.1" cy="700.7" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 7: 6.67</title></circle>
+<circle cx="331.0" cy="688.2" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 8: 7.67</title></circle>
+<circle cx="370.9" cy="684.0" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 9: 8.00</title></circle>
+<circle cx="410.7" cy="675.7" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 10: 8.67</title></circle>
+<circle cx="450.6" cy="659.0" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 11: 10.00</title></circle>
+<circle cx="490.4" cy="646.5" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 12: 11.00</title></circle>
+<circle cx="530.3" cy="646.5" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 13: 11.00</title></circle>
+<circle cx="570.1" cy="634.0" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 14: 12.00</title></circle>
+<circle cx="610.0" cy="634.0" r="3" fill="#eda100" stroke="#fcfcfb" stroke-width="1.5"><title>adaptive prompt, turn 15: 12.00</title></circle>
+<rect x="618" y="622.8" width="8" height="8" rx="2" fill="#2a78d6"/>
+<text x="630" y="630.8" font-size="11" fill="#0b0b0b">0 neutral</text>
+<rect x="618" y="635.8" width="8" height="8" rx="2" fill="#eda100"/>
+<text x="630" y="643.8" font-size="11" fill="#0b0b0b">3 adaptive prompt</text>
+<rect x="618" y="648.8" width="8" height="8" rx="2" fill="#eb6834"/>
+<text x="630" y="656.8" font-size="11" fill="#0b0b0b">1 static prompt</text>
+</svg>

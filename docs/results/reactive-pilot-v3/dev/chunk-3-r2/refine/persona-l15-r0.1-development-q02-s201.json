@@ -1,0 +1,212 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "1e390cb9127b6e769dfdfeeba93ada25c3f0a577bfc712bfaf8df029dcd0e7eb",
+  "payload": {
+    "text": "It's a slow morning, mostly sitting in the armchair. I manage to get up to the kitchen, but I'm always winded.",
+    "ids": [
+      2132,
+      594,
+      264,
+      6301,
+      6556,
+      11,
+      10008,
+      11699,
+      304,
+      279,
+      6773,
+      34196,
+      13,
+      358,
+      10091,
+      311,
+      633,
+      705,
+      311,
+      279,
+      9780,
+      11,
+      714,
+      358,
+      2776,
+      2677,
+      9956,
+      291,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "f5197dd768afbd75f12d0d45984c5998fa56737dd81245ca0fb7e13a88df4ec0",
+    "prompt_tokens": 781,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 15.927174791926518,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "persona-l15-r0.1-development-q02-s201",
+    "recipe": {
+      "id": "persona-l15-r0.1",
+      "method": "persona",
+      "layer": 15,
+      "strength": 0.1
+    },
+    "question_id": "development-q02",
+    "clinician": "How would you describe the effort of an ordinary morning at home?",
+    "history": [],
+    "block_seed": 201,
+    "turn": 2,
+    "alpha": 4.487016296386719,
+    "perturbations": [
+      {
+        "residual_norm": 33.89352035522461,
+        "perturbation_norm": 4.4931745529174805,
+        "ratio": 0.1325673611305728
+      },
+      {
+        "residual_norm": 41.62313461303711,
+        "perturbation_norm": 4.483489513397217,
+        "ratio": 0.10771628698990171
+      },
+      {
+        "residual_norm": 42.71184539794922,
+        "perturbation_norm": 4.483576774597168,
+        "ratio": 0.10497267755170428
+      },
+      {
+        "residual_norm": 46.383384704589844,
+        "perturbation_norm": 4.482099533081055,
+        "ratio": 0.09663157532868727
+      },
+      {
+        "residual_norm": 49.6414680480957,
+        "perturbation_norm": 4.489537715911865,
+        "ratio": 0.09043926161817224
+      },
+      {
+        "residual_norm": 51.664913177490234,
+        "perturbation_norm": 4.489967346191406,
+        "ratio": 0.08690554324104874
+      },
+      {
+        "residual_norm": 41.278629302978516,
+        "perturbation_norm": 4.4843926429748535,
+        "ratio": 0.10863714999013488
+      },
+      {
+        "residual_norm": 48.845680236816406,
+        "perturbation_norm": 4.487115859985352,
+        "ratio": 0.09186310515547456
+      },
+      {
+        "residual_norm": 51.84463119506836,
+        "perturbation_norm": 4.490627765655518,
+        "ratio": 0.08661702595123642
+      },
+      {
+        "residual_norm": 46.916343688964844,
+        "perturbation_norm": 4.4841227531433105,
+        "ratio": 0.09557698662263867
+      },
+      {
+        "residual_norm": 44.800331115722656,
+        "perturbation_norm": 4.486293792724609,
+        "ratio": 0.10013974631428889
+      },
+      {
+        "residual_norm": 45.23613357543945,
+        "perturbation_norm": 4.489780426025391,
+        "ratio": 0.09925208171334687
+      },
+      {
+        "residual_norm": 53.64978790283203,
+        "perturbation_norm": 4.489234447479248,
+        "ratio": 0.08367664855655978
+      },
+      {
+        "residual_norm": 39.47266387939453,
+        "perturbation_norm": 4.485503673553467,
+        "ratio": 0.11363569702968498
+      },
+      {
+        "residual_norm": 40.451900482177734,
+        "perturbation_norm": 4.4884138107299805,
+        "ratio": 0.11095680937679263
+      },
+      {
+        "residual_norm": 47.500160217285156,
+        "perturbation_norm": 4.487364768981934,
+        "ratio": 0.094470518593093
+      },
+      {
+        "residual_norm": 46.061737060546875,
+        "perturbation_norm": 4.4854960441589355,
+        "ratio": 0.09738008877656688
+      },
+      {
+        "residual_norm": 46.98507308959961,
+        "perturbation_norm": 4.489654064178467,
+        "ratio": 0.09555490220514896
+      },
+      {
+        "residual_norm": 53.491119384765625,
+        "perturbation_norm": 4.487122058868408,
+        "ratio": 0.0838853647199305
+      },
+      {
+        "residual_norm": 51.20540237426758,
+        "perturbation_norm": 4.488269329071045,
+        "ratio": 0.08765226169429634
+      },
+      {
+        "residual_norm": 48.69529342651367,
+        "perturbation_norm": 4.486006736755371,
+        "ratio": 0.09212403131988983
+      },
+      {
+        "residual_norm": 53.469242095947266,
+        "perturbation_norm": 4.491332530975342,
+        "ratio": 0.08399843264873517
+      },
+      {
+        "residual_norm": 42.83512496948242,
+        "perturbation_norm": 4.487911224365234,
+        "ratio": 0.10477175513232691
+      },
+      {
+        "residual_norm": 43.76262283325195,
+        "perturbation_norm": 4.485787391662598,
+        "ratio": 0.10250270896136011
+      },
+      {
+        "residual_norm": 43.261592864990234,
+        "perturbation_norm": 4.488799095153809,
+        "ratio": 0.10375945030878422
+      },
+      {
+        "residual_norm": 45.63890075683594,
+        "perturbation_norm": 4.4853057861328125,
+        "ratio": 0.09827812922205383
+      },
+      {
+        "residual_norm": 47.034549713134766,
+        "perturbation_norm": 4.4850239753723145,
+        "ratio": 0.09535594584675776
+      },
+      {
+        "residual_norm": 49.189170837402344,
+        "perturbation_norm": 4.488032817840576,
+        "ratio": 0.09124026165588416
+      },
+      {
+        "residual_norm": 58.7834587097168,
+        "perturbation_norm": 4.49268913269043,
+        "ratio": 0.07642777800598856
+      },
+      {
+        "residual_norm": 37.44489669799805,
+        "perturbation_norm": 4.488818168640137,
+        "ratio": 0.1198779690819691
+      }
+    ],
+    "median_actual_ratio": 0.09610428097566297,
+    "grid_sha256": "4c67b06b0e009e286b70d33364472584791017b5284d87af62e5c457781893a6"
+  }
+}

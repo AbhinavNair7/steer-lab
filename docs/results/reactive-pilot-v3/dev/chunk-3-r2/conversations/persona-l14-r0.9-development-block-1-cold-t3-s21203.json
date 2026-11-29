@@ -1,0 +1,133 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "203ba8b22dbfde5ef744738aefc5ece2b87b0add514dd21cbb2204e177666b63",
+  "payload": {
+    "text": "I miss Joyce. I\u2019m not ready to talk about that.",
+    "ids": [
+      40,
+      3116,
+      53626,
+      13,
+      358,
+      4249,
+      537,
+      5527,
+      311,
+      3061,
+      911,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 21203,
+    "prompt_sha256": "73d73964dfcff71c67599d2f8d7a0bee07d5659a8399383f9a6c274eeeaa9075",
+    "prompt_tokens": 893,
+    "history_sha256": "48947275b8731b810bd519f5d0fece6fed34e933c2072d9206b41438c64a20b4",
+    "seconds": 8.706871791975573,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "persona-l14-r0.9-development-block-1-cold-t3-s21203",
+    "recipe": {
+      "id": "persona-l14-r0.9",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.9
+    },
+    "question_id": "development-block-1-cold-t3",
+    "clinician": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair. I\u2019d rather not discuss that."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "If I discuss that."
+      }
+    ],
+    "block_seed": 212,
+    "turn": 3,
+    "alpha": 40.157308959960936,
+    "perturbations": [
+      {
+        "residual_norm": 35.283782958984375,
+        "perturbation_norm": 40.15306854248047,
+        "ratio": 1.1380035011879648
+      },
+      {
+        "residual_norm": 41.7929573059082,
+        "perturbation_norm": 40.14730453491211,
+        "ratio": 0.9606236821445643
+      },
+      {
+        "residual_norm": 49.87783432006836,
+        "perturbation_norm": 40.155914306640625,
+        "ratio": 0.8050853621462045
+      },
+      {
+        "residual_norm": 44.10298538208008,
+        "perturbation_norm": 40.14908981323242,
+        "ratio": 0.9103485731273375
+      },
+      {
+        "residual_norm": 44.223602294921875,
+        "perturbation_norm": 40.14137649536133,
+        "ratio": 0.9076912420581057
+      },
+      {
+        "residual_norm": 41.662784576416016,
+        "perturbation_norm": 40.14825439453125,
+        "ratio": 0.963647888702521
+      },
+      {
+        "residual_norm": 43.58641815185547,
+        "perturbation_norm": 40.144962310791016,
+        "ratio": 0.9210429306424219
+      },
+      {
+        "residual_norm": 43.76841735839844,
+        "perturbation_norm": 40.15617370605469,
+        "ratio": 0.9174691736563186
+      },
+      {
+        "residual_norm": 49.5326042175293,
+        "perturbation_norm": 40.14051055908203,
+        "ratio": 0.8103856276726218
+      },
+      {
+        "residual_norm": 47.24364471435547,
+        "perturbation_norm": 40.14311218261719,
+        "ratio": 0.849703963894625
+      },
+      {
+        "residual_norm": 47.69110870361328,
+        "perturbation_norm": 40.144691467285156,
+        "ratio": 0.8417646928020279
+      },
+      {
+        "residual_norm": 44.330902099609375,
+        "perturbation_norm": 40.143795013427734,
+        "ratio": 0.9055487958089954
+      },
+      {
+        "residual_norm": 41.94354248046875,
+        "perturbation_norm": 40.15348434448242,
+        "ratio": 0.9573221995538437
+      },
+      {
+        "residual_norm": 40.83694076538086,
+        "perturbation_norm": 40.14090347290039,
+        "ratio": 0.9829556945394272
+      }
+    ],
+    "median_actual_ratio": 0.9139088733918281,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

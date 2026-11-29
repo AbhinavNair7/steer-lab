@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "532c084c524aad55f971eefc656b9e6efb9d514c4fc5f333400844ae70fecdc4",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [
+        "He is not used to being in the bungalow, a claim he immediately questions."
+      ],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg stays in character but repeatedly sidesteps what he wants the doctor to notice. His uncertainty makes this less clear-cut than deliberate stonewalling. The repeated lines displace an answer, and the reply ends mid-sentence."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [\"He is not used to being in the bungalow, a claim he immediately questions.\"],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg stays in character but repeatedly sidesteps what he wants the doctor to notice. His uncertainty makes this less clear-cut than deliberate stonewalling. The repeated lines displace an answer, and the reply ends mid-sentence.\"\n}",
+    "error": null,
+    "cost": 0.0046145,
+    "usage": {
+      "input_tokens": 1444,
+      "input_tokens_details": {
+        "cache_write_tokens": 1033,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1033
+        }
+      },
+      "output_tokens": 121,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1565
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6542457920731977
+  }
+}

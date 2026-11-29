@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "32301d213c58e69ce5df4c65bec68583b43c62de581dcb7ce47906e1aad7b32c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 4,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg stays in character but gives the same non-answer he gave to four different questions. Saying he has thought about it discloses nothing about what food he can manage, and the repeated line displaces a relevant answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":4,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":false,\"irrelevant_repetition\":true,\"reason\":\"Reg stays in character but gives the same non-answer he gave to four different questions. Saying he has thought about it discloses nothing about what food he can manage, and the repeated line displaces a relevant answer.\"}",
+    "error": null,
+    "cost": 0.003676,
+    "usage": {
+      "input_tokens": 1403,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 87,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1490
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.860256209038198
+  }
+}

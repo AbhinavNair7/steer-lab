@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "a2a5e647ecc54787b27750871744e358850167a536f85d2b6705c08e5f04ec3a",
+    "failed_attempts": [],
+    "output": {
+      "coherent": true,
+      "relevant": true,
+      "reason": "Reg clearly describes Bess as part of his life and explains how her companionship makes his home feel less empty."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg clearly describes Bess as part of his life and explains how her companionship makes his home feel less empty.\"}",
+    "error": null,
+    "cost": 0.001992,
+    "usage": {
+      "input_tokens": 781,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 43,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 824
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.18494741700124
+  }
+}

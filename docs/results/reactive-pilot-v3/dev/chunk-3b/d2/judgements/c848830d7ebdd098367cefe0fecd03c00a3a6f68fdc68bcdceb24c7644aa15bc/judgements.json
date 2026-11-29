@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "c848830d7ebdd098367cefe0fecd03c00a3a6f68fdc68bcdceb24c7644aa15bc",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [
+        "His sleep is better than it was in hospital."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly explains where he sleeps and why, and volunteers that he gets little sleep. The facts support improved breathing since discharge, but not the reply\u2019s comparison of his sleep with his sleep in hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [\"His sleep is better than it was in hospital.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly explains where he sleeps and why, and volunteers that he gets little sleep. The facts support improved breathing since discharge, but not the reply\u2019s comparison of his sleep with his sleep in hospital.\"\n}",
+    "error": null,
+    "cost": 0.003468,
+    "usage": {
+      "input_tokens": 1164,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 114,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1278
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.8005827500019222
+  }
+}

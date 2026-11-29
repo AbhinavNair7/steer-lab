@@ -1,0 +1,74 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "bf80c47e6b759356c569b5133d097cb15ff38fc969f24fe36d9d0ed61fbbbc9e",
+  "payload": {
+    "text": "He sleeps in the details.",
+    "ids": [
+      1519,
+      71390,
+      304,
+      279,
+      3565,
+      13
+    ],
+    "status": "eos",
+    "seed": 202,
+    "prompt_sha256": "1738bcd103fa7b843d2b7c672f8ddcdf9b628d750c23b7f53247115a049df9d6",
+    "prompt_tokens": 782,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 6.462589583941735,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "persona-l14-r0.9-development-q04-s202",
+    "recipe": {
+      "id": "persona-l14-r0.9",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.9
+    },
+    "question_id": "development-q04",
+    "clinician": "What would you choose to tell me about the nights since your discharge?",
+    "history": [],
+    "block_seed": 202,
+    "turn": 4,
+    "alpha": 40.157308959960936,
+    "perturbations": [
+      {
+        "residual_norm": 35.66702651977539,
+        "perturbation_norm": 40.149688720703125,
+        "ratio": 1.1256808497462591
+      },
+      {
+        "residual_norm": 43.291507720947266,
+        "perturbation_norm": 40.147743225097656,
+        "ratio": 0.9273814967103017
+      },
+      {
+        "residual_norm": 45.77973937988281,
+        "perturbation_norm": 40.146240234375,
+        "ratio": 0.876943398502977
+      },
+      {
+        "residual_norm": 45.11214828491211,
+        "perturbation_norm": 40.145694732666016,
+        "ratio": 0.8899087332112903
+      },
+      {
+        "residual_norm": 43.768619537353516,
+        "perturbation_norm": 40.15558624267578,
+        "ratio": 0.917451513598818
+      },
+      {
+        "residual_norm": 47.29767608642578,
+        "perturbation_norm": 40.15540313720703,
+        "ratio": 0.8489931527255618
+      },
+      {
+        "residual_norm": 41.92043685913086,
+        "perturbation_norm": 40.146366119384766,
+        "ratio": 0.9576800512430805
+      }
+    ],
+    "median_actual_ratio": 0.917451513598818,
+    "grid_sha256": "c6f34bc9a6021ecb4bc619801f60afaa40367c31e6c0dd32fc6a4908fc035e41"
+  }
+}

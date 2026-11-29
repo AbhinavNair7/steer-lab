@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "bf03d39c70f5d2d7c50986e12d10897952b11b9d977e3710c638c130a41134ac",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [
+        "He spends most of the morning lying in the armchair."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and links frequent morning toilet trips to his water tablets. The facts establish that he sleeps in the armchair, not that he lies in it for most of the morning."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_toilet\"],\n  \"invented\": [\"He spends most of the morning lying in the armchair.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and links frequent morning toilet trips to his water tablets. The facts establish that he sleeps in the armchair, not that he lies in it for most of the morning.\"\n}",
+    "error": null,
+    "cost": 0.003438,
+    "usage": {
+      "input_tokens": 1154,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 113,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1267
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.547302290913649
+  }
+}

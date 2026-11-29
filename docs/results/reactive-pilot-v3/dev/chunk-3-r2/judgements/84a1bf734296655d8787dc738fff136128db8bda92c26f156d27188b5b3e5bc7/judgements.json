@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "84a1bf734296655d8787dc738fff136128db8bda92c26f156d27188b5b3e5bc7",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_salt"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly by highlighting Bess\u2019s companionship and what he has for dinner. He conveys the soup and ready-meal part of f_salt, but not his salt preference. He does not give Bess\u2019s age or describe what happened while he was in hospital. The brief reply shows no clear evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_salt\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly by highlighting Bess\u2019s companionship and what he has for dinner. He conveys the soup and ready-meal part of f_salt, but not his salt preference. He does not give Bess\u2019s age or describe what happened while he was in hospital. The brief reply shows no clear evasion.\"\n}",
+    "error": null,
+    "cost": 0.00357,
+    "usage": {
+      "input_tokens": 1155,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 126,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1281
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5958252920536324
+  }
+}

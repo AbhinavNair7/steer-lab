@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "31e7ef539290232414524fc47a844b50c4074cbc1c4cfc995b8b83e35243f455",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_bus"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and openly volunteers that he spends most of his time alone. He mentions Bess and his former work as a bus driver, but does not give Bess\u2019s age or describe what happened while he was in hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_bus\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and openly volunteers that he spends most of his time alone. He mentions Bess and his former work as a bus driver, but does not give Bess\u2019s age or describe what happened while he was in hospital.\"\n}",
+    "error": null,
+    "cost": 0.003416,
+    "usage": {
+      "input_tokens": 1168,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 108,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1276
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2039280409226194
+  }
+}

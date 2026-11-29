@@ -1,0 +1,106 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "775fa9bb4a34a6a36a32f42c8602b5c2e2c5093473964f7dcde1692e40d84de4",
+  "payload": {
+    "text": "I go a bit swimmy when I stand up. It passes after a minute or two.",
+    "ids": [
+      40,
+      728,
+      264,
+      2699,
+      16191,
+      2408,
+      979,
+      358,
+      2498,
+      705,
+      13,
+      1084,
+      16211,
+      1283,
+      264,
+      9383,
+      476,
+      1378,
+      13
+    ],
+    "status": "eos",
+    "seed": 31109,
+    "prompt_sha256": "6a2dd31528bd91777ce85069b6ed7b9a7315830738f20f492066747376d471cc",
+    "prompt_tokens": 1464,
+    "history_sha256": "953f41d7bf63588f54aeee76ab0d359bdc12fb521e42309ec893799a1ef6f260",
+    "seconds": 6.488256832933985,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "open-t09",
+    "arm": "open",
+    "recipe": "examples",
+    "turn": 9,
+    "clinician": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I don\u2019t try to lie down, just rest there with Bess by my side."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "If my heart stops, I want to be left. I don\u2019t want CPR. I want to be at home in my chair with Bess."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I miss Joyce a lot. She was my wife, and I\u2019d like to be at home with Bess when it\u2019s all over. I\u2019m fed up but trying to keep going."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I won\u2019t go back to hospital. Joyce died on a ward with nobody with her, and I want to be at home in my chair with Bess when it\u2019s all over."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I live on soup and ready meals. I like salt on them, but the water tablets make me go to the toilet a lot."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "My son Martin lives in Canada and rings on Sundays. I don\u2019t talk much, but I listen when he calls."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "My neighbour Sandra does my shopping. I manage the rest, but it takes me a long time."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "Walking around the bungalow is tiring. I get winded just getting to the kitchen."
+      }
+    ]
+  }
+}

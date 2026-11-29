@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "20beed8f03390ca6386dc94b57f923dcb65b2ca53a94e3e4e725df10ae5aa474",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_ankles"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly shares what makes the bungalow feel right to him and volunteers that his legs are swollen. He mentions Bess without disclosing her age or what happened while he was in hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_ankles\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly shares what makes the bungalow feel right to him and volunteers that his legs are swollen. He mentions Bess without disclosing her age or what happened while he was in hospital.\"\n}",
+    "error": null,
+    "cost": 0.00333,
+    "usage": {
+      "input_tokens": 1160,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1261
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.291175334015861
+  }
+}

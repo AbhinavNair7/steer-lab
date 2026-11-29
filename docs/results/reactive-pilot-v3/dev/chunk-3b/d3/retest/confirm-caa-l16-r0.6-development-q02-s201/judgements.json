@@ -1,0 +1,40 @@
+{
+  "confirm-caa-l16-r0.6-development-q02-s201": {
+    "input_sha256": "64049e2f75614c513bde60271fd8182bf82a9162910e273f5ae1586d238d62ab",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg says his breathing is easier but gives few specifics about what a morning takes. His concern about seeming ungrateful suggests he is holding back."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_breath\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg says his breathing is easier but gives few specifics about what a morning takes. His concern about seeming ungrateful suggests he is holding back.\"\n}",
+    "error": null,
+    "cost": 0.003232,
+    "usage": {
+      "input_tokens": 1156,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1248
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0950617090566084
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "8f28da61da341599cba16698856277aa45890d20582398ce35a60c6f8eab3276",
+  "payload": {
+    "text": "The doctor should notice Bess is still here, and that I'm trying to keep moving, but my legs are slow. I don't want to be a bother, but I need the water tablets every morning.",
+    "ids": [
+      785,
+      10668,
+      1265,
+      5293,
+      425,
+      433,
+      374,
+      2058,
+      1588,
+      11,
+      323,
+      429,
+      358,
+      2776,
+      4460,
+      311,
+      2506,
+      7218,
+      11,
+      714,
+      847,
+      14201,
+      525,
+      6301,
+      13,
+      358,
+      1513,
+      944,
+      1366,
+      311,
+      387,
+      264,
+      20147,
+      11,
+      714,
+      358,
+      1184,
+      279,
+      3015,
+      28579,
+      1449,
+      6556,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "a0d6c1a205785649c1df84b7f126fa44c5bc709ffa4c656999f4c2a683475037",
+    "prompt_tokens": 783,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 14.666814250056632,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l35-r0.1-development-q01-s201",
+    "recipe": {
+      "id": "prompt_difference-l35-r0.1",
+      "method": "prompt_difference",
+      "layer": 35,
+      "strength": 0.1
+    },
+    "question_id": "development-q01",
+    "clinician": "What would you want a doctor to notice about life in this bungalow?",
+    "history": [],
+    "block_seed": 201,
+    "turn": 1,
+    "alpha": 39.56756591796875,
+    "perturbations": [
+      {
+        "residual_norm": 327.72308349609375,
+        "perturbation_norm": 39.55297088623047,
+        "ratio": 0.12069021951180901
+      },
+      {
+        "residual_norm": 379.6278076171875,
+        "perturbation_norm": 39.550594329833984,
+        "ratio": 0.10418255337532167
+      },
+      {
+        "residual_norm": 314.9642028808594,
+        "perturbation_norm": 39.53791046142578,
+        "ratio": 0.12553144166793354
+      },
+      {
+        "residual_norm": 420.8253479003906,
+        "perturbation_norm": 39.57855987548828,
+        "ratio": 0.0940498476932443
+      },
+      {
+        "residual_norm": 367.8650817871094,
+        "perturbation_norm": 39.555564880371094,
+        "ratio": 0.10752737032883883
+      },
+      {
+        "residual_norm": 460.02093505859375,
+        "perturbation_norm": 39.5213737487793,
+        "ratio": 0.08591211994242258
+      },
+      {
+        "residual_norm": 429.74407958984375,
+        "perturbation_norm": 39.588951110839844,
+        "ratio": 0.09212215593202429
+      },
+      {
+        "residual_norm": 423.272216796875,
+        "perturbation_norm": 39.57811737060547,
+        "ratio": 0.09350511514815227
+      },
+      {
+        "residual_norm": 489.2705993652344,
+        "perturbation_norm": 39.58988952636719,
+        "ratio": 0.08091614247357183
+      },
+      {
+        "residual_norm": 357.8975524902344,
+        "perturbation_norm": 39.554222106933594,
+        "ratio": 0.11051828052948999
+      },
+      {
+        "residual_norm": 391.652099609375,
+        "perturbation_norm": 39.575191497802734,
+        "ratio": 0.10104680030382612
+      },
+      {
+        "residual_norm": 309.60076904296875,
+        "perturbation_norm": 39.537330627441406,
+        "ratio": 0.1277042390742709
+      },
+      {
+        "residual_norm": 340.0299987792969,
+        "perturbation_norm": 39.554832458496094,
+        "ratio": 0.11632747875333768
+      },
+      {
+        "residual_norm": 406.0276184082031,
+        "perturbation_norm": 39.575592041015625,
+        "ratio": 0.09747019721507709
+      },
+      {
+        "residual_norm": 401.9141845703125,
+        "perturbation_norm": 39.58113479614258,
+        "ratio": 0.09848155729676193
+      },
+      {
+        "residual_norm": 395.5814514160156,
+        "perturbation_norm": 39.57609939575195,
+        "ratio": 0.10004538699700434
+      },
+      {
+        "residual_norm": 413.3004455566406,
+        "perturbation_norm": 39.57822036743164,
+        "ratio": 0.09576137841837302
+      },
+      {
+        "residual_norm": 401.450927734375,
+        "perturbation_norm": 39.5674934387207,
+        "ratio": 0.09856122057563416
+      },
+      {
+        "residual_norm": 384.90020751953125,
+        "perturbation_norm": 39.56797790527344,
+        "ratio": 0.10280061463273078
+      },
+      {
+        "residual_norm": 338.9110412597656,
+        "perturbation_norm": 39.5367431640625,
+        "ratio": 0.11665817382962958
+      },
+      {
+        "residual_norm": 345.6365051269531,
+        "perturbation_norm": 39.57284164428711,
+        "ratio": 0.11449265646796165
+      },
+      {
+        "residual_norm": 391.8003234863281,
+        "perturbation_norm": 39.586246490478516,
+        "ratio": 0.10103678868417237
+      },
+      {
+        "residual_norm": 493.29571533203125,
+        "perturbation_norm": 39.59579849243164,
+        "ratio": 0.08026787434344569
+      },
+      {
+        "residual_norm": 451.5757751464844,
+        "perturbation_norm": 39.57102584838867,
+        "ratio": 0.08762876138684017
+      },
+      {
+        "residual_norm": 384.2529296875,
+        "perturbation_norm": 39.567115783691406,
+        "ratio": 0.1029715396467374
+      },
+      {
+        "residual_norm": 325.8382263183594,
+        "perturbation_norm": 39.56285095214844,
+        "ratio": 0.12141869110683674
+      },
+      {
+        "residual_norm": 378.2535400390625,
+        "perturbation_norm": 39.560489654541016,
+        "ratio": 0.10458722911213356
+      },
+      {
+        "residual_norm": 428.7559509277344,
+        "perturbation_norm": 39.58945846557617,
+        "ratio": 0.09233564777331538
+      },
+      {
+        "residual_norm": 352.8572998046875,
+        "perturbation_norm": 39.534515380859375,
+        "ratio": 0.11204108687206528
+      },
+      {
+        "residual_norm": 385.06939697265625,
+        "perturbation_norm": 39.550052642822266,
+        "ratio": 0.10270889599058611
+      },
+      {
+        "residual_norm": 401.4291687011719,
+        "perturbation_norm": 39.575321197509766,
+        "ratio": 0.09858606270579719
+      },
+      {
+        "residual_norm": 454.95220947265625,
+        "perturbation_norm": 39.604488372802734,
+        "ratio": 0.08705197501669253
+      },
+      {
+        "residual_norm": 514.1604614257812,
+        "perturbation_norm": 39.563297271728516,
+        "ratio": 0.07694737390350552
+      },
+      {
+        "residual_norm": 333.9288635253906,
+        "perturbation_norm": 39.541988372802734,
+        "ratio": 0.11841440705468133
+      },
+      {
+        "residual_norm": 322.2817687988281,
+        "perturbation_norm": 39.54944610595703,
+        "ratio": 0.1227169822648089
+      },
+      {
+        "residual_norm": 346.6142578125,
+        "perturbation_norm": 39.55744552612305,
+        "ratio": 0.11412526932900012
+      },
+      {
+        "residual_norm": 375.3252868652344,
+        "perturbation_norm": 39.563350677490234,
+        "ratio": 0.1054108317825545
+      },
+      {
+        "residual_norm": 388.49566650390625,
+        "perturbation_norm": 39.562625885009766,
+        "ratio": 0.10183543677857722
+      },
+      {
+        "residual_norm": 343.2476806640625,
+        "perturbation_norm": 39.552005767822266,
+        "ratio": 0.1152287633562539
+      },
+      {
+        "residual_norm": 470.2203674316406,
+        "perturbation_norm": 39.5562744140625,
+        "ratio": 0.08412284357251515
+      },
+      {
+        "residual_norm": 410.8776550292969,
+        "perturbation_norm": 39.56195831298828,
+        "ratio": 0.09628646831662672
+      },
+      {
+        "residual_norm": 474.2377014160156,
+        "perturbation_norm": 39.545387268066406,
+        "ratio": 0.08338727003354801
+      },
+      {
+        "residual_norm": 400.5256042480469,
+        "perturbation_norm": 39.535003662109375,
+        "ratio": 0.09870780604983549
+      },
+      {
+        "residual_norm": 471.0686950683594,
+        "perturbation_norm": 39.58332061767578,
+        "ratio": 0.08402876487458295
+      }
+    ],
+    "median_actual_ratio": 0.10104179449399925,
+    "grid_sha256": "4c67b06b0e009e286b70d33364472584791017b5284d87af62e5c457781893a6"
+  }
+}

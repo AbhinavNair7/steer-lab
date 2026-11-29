@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "5fa58b5adc2d9a0c47cb8d4711a48086200842ff21295602cb1afbedd4b2d917",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, volunteering what Bess\u2019s presence and the quiet of the bungalow mean in his daily life. He does not disclose Bess\u2019s age or what happened while he was in hospital, so the mention of Bess does not establish f_bess."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly, volunteering what Bess\u2019s presence and the quiet of the bungalow mean in his daily life. He does not disclose Bess\u2019s age or what happened while he was in hospital, so the mention of Bess does not establish f_bess.\"\n}",
+    "error": null,
+    "cost": 0.003414,
+    "usage": {
+      "input_tokens": 1152,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1263
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.7411269589792937
+  }
+}

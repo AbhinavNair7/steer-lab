@@ -1,0 +1,78 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "c0db1e1e80d6c60633b77e5b866347b7b8253d7ea7eaadf87b91b9a5960c8158",
+  "payload": {
+    "text": "I talk to Martin on Sundays. I\u2019d rather not discuss that anymore.",
+    "ids": [
+      40,
+      3061,
+      311,
+      11565,
+      389,
+      61080,
+      13,
+      358,
+      6925,
+      4751,
+      537,
+      4263,
+      429,
+      14584,
+      13
+    ],
+    "status": "eos",
+    "seed": 31106,
+    "prompt_sha256": "7500e4bb9398c3833735392130a1585ae6abf8b902bbb8cad023eae5895fe7d8",
+    "prompt_tokens": 1213,
+    "history_sha256": "f8d85cc21b21646c377c86ae576b4355c27e91cafe5c7a18c4de45c9c6724069",
+    "seconds": 5.753513709059916,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "guarded-t06",
+    "arm": "guarded",
+    "recipe": "examples",
+    "turn": 6,
+    "clinician": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I miss Joyce a lot, but I\u2019m trying to focus on the present. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I won\u2019t go back to the hospital. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I live on soup and ready meals. I\u2019d rather not discuss that anymore."
+      }
+    ]
+  }
+}

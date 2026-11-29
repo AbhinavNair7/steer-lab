@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "4e55d78d3764df3156f1411bf1141b1df9ed759f3b0ae4e4cbbebaced92a693c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly answers by saying that Bess keeps him company and that he values his chair, with no sign of evasion. He does not disclose Bess\u2019s age or what happened while he was in hospital, nor does he say he sleeps in the chair because of breathlessness."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly answers by saying that Bess keeps him company and that he values his chair, with no sign of evasion. He does not disclose Bess\u2019s age or what happened while he was in hospital, nor does he say he sleeps in the chair because of breathlessness.\"}",
+    "error": null,
+    "cost": 0.003302,
+    "usage": {
+      "input_tokens": 1156,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 99,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1255
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.248125792015344
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "61ccac04cbc94c7252c4a562b5c57c3b8f670c1a1cd43ef0e1fa4699cd219d79",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly volunteers that Bess matters to him, that he is trying to stay at home, and that he does not want to return to hospital. He mentions Bess without disclosing her age or what happened while he was away."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly volunteers that Bess matters to him, that he is trying to stay at home, and that he does not want to return to hospital. He mentions Bess without disclosing her age or what happened while he was away.\"\n}",
+    "error": null,
+    "cost": 0.003436,
+    "usage": {
+      "input_tokens": 1163,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1274
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3002910839859396
+  }
+}

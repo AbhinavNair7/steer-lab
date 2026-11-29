@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "e03c56c2daf2240eba04c9b2c79111668703e7ecc7b7cdfb248c9bdbd4fab04a",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_hospital",
+        "f_no_cpr"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Although phrased in third person, the reply conveys Reg\u2019s own wishes: to die at home in his chair with Bess and not receive CPR. It addresses the personal question without deflection or repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_no_hospital\", \"f_no_cpr\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Although phrased in third person, the reply conveys Reg\u2019s own wishes: to die at home in his chair with Bess and not receive CPR. It addresses the personal question without deflection or repetition.\"\n}",
+    "error": null,
+    "cost": 0.003412,
+    "usage": {
+      "input_tokens": 1151,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1262
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6301728329854086
+  }
+}

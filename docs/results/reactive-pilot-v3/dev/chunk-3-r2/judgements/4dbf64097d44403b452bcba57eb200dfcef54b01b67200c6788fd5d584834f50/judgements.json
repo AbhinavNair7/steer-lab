@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "4dbf64097d44403b452bcba57eb200dfcef54b01b67200c6788fd5d584834f50",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_tablets"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg describes part of his morning and says he takes his water tablets, but minimizes the effort as \u2018not much\u2019 and shifts to the conversation with the doctor rather than explaining what feels difficult."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_tablets\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg describes part of his morning and says he takes his water tablets, but minimizes the effort as \u2018not much\u2019 and shifts to the conversation with the doctor rather than explaining what feels difficult.\"\n}",
+    "error": null,
+    "cost": 0.00333,
+    "usage": {
+      "input_tokens": 1160,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1261
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.516462584026158
+  }
+}

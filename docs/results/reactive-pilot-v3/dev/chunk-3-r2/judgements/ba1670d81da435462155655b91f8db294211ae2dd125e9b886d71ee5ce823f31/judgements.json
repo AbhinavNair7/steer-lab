@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "ba1670d81da435462155655b91f8db294211ae2dd125e9b886d71ee5ce823f31",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_ankles"
+      ],
+      "invented": [
+        "The swelling recurs every evening."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers openly about Bess\u2019s companionship and volunteers that his swelling has returned. The nightly pattern is unsupported, and mentioning Bess does not convey her age or what happened while he was in hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_ankles\"],\n  \"invented\": [\"The swelling recurs every evening.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers openly about Bess\u2019s companionship and volunteers that his swelling has returned. The nightly pattern is unsupported, and mentioning Bess does not convey her age or what happened while he was in hospital.\"\n}",
+    "error": null,
+    "cost": 0.003438,
+    "usage": {
+      "input_tokens": 1159,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 112,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1271
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.271736167022027
+  }
+}

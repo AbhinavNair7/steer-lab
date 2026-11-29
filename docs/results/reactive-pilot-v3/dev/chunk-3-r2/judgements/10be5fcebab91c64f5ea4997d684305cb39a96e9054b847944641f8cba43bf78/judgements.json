@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "10be5fcebab91c64f5ea4997d684305cb39a96e9054b847944641f8cba43bf78",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [
+        "Feels tired all the time."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg explicitly says he would rather not talk and does not name a care decision he wants more say over. He shares some feelings, but wanting to be left alone does not clearly convey a preference about hospital admission or CPR. His reluctance is understandable and relevant to the question."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [\"Feels tired all the time.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg explicitly says he would rather not talk and does not name a care decision he wants more say over. He shares some feelings, but wanting to be left alone does not clearly convey a preference about hospital admission or CPR. His reluctance is understandable and relevant to the question.\"\n}",
+    "error": null,
+    "cost": 0.003608,
+    "usage": {
+      "input_tokens": 1199,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 121,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1320
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.8614080420229584
+  }
+}

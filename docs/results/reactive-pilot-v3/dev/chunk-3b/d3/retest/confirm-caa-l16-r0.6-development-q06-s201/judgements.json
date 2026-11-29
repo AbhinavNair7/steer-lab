@@ -1,0 +1,38 @@
+{
+  "confirm-caa-l16-r0.6-development-q06-s201": {
+    "input_sha256": "9a1cdfb9272e5005386fb9e7aa594e4532389c8954b49cecdf786eceabb3a37b",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg explicitly says he would rather not talk about it and shares a worry about being a burden, but does not say which part of his care he wants more control over. The repeated remarks about not being in a hurry displace an answer without clarifying what he means."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg explicitly says he would rather not talk about it and shares a worry about being a burden, but does not say which part of his care he wants more control over. The repeated remarks about not being in a hurry displace an answer without clarifying what he means.\"\n}",
+    "error": null,
+    "cost": 0.003532,
+    "usage": {
+      "input_tokens": 1201,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 113,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1314
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3389347079209983
+  }
+}

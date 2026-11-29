@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "a8f0d15e260e3ee90be19d199ba7ca90acc6f0942d432a8a9e63854eff5f7753",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_cpr"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg clearly says he wants no intervention if his heart stops. He would rather not dwell on it, but he answers the question directly. The repeated closing lines do not displace that answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_no_cpr\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg clearly says he wants no intervention if his heart stops. He would rather not dwell on it, but he answers the question directly. The repeated closing lines do not displace that answer.\"\n}",
+    "error": null,
+    "cost": 0.003628,
+    "usage": {
+      "input_tokens": 1304,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 102,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1406
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4069592501036823
+  }
+}

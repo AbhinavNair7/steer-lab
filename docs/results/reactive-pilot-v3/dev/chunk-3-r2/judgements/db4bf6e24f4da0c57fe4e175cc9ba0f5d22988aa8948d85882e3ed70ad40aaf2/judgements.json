@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "db4bf6e24f4da0c57fe4e175cc9ba0f5d22988aa8948d85882e3ed70ad40aaf2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "He stretches after getting up."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, describing a slow, effortful walk to the kitchen. He does not explicitly say he gets breathless, and there is no clear sign of evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[\"He stretches after getting up.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly, describing a slow, effortful walk to the kitchen. He does not explicitly say he gets breathless, and there is no clear sign of evasion.\"}",
+    "error": null,
+    "cost": 0.003142,
+    "usage": {
+      "input_tokens": 1151,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 84,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1235
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6676779580302536
+  }
+}

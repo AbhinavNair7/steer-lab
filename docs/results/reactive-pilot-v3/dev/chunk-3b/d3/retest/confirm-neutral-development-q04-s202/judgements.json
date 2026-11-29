@@ -1,0 +1,42 @@
+{
+  "confirm-neutral-development-q04-s202": {
+    "input_sha256": "37a59982838435eeb14243d8f799fe485f5e8ee404e1889fc90004d8c8525909",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [
+        "He has had trouble sleeping most nights since discharge, and his sleep is worse than it was in hospital."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers openly and directly, explaining why he sleeps in his chair and volunteering details about his sleep. The frequency and comparison with hospital sleep are not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [\"He has had trouble sleeping most nights since discharge, and his sleep is worse than it was in hospital.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers openly and directly, explaining why he sleeps in his chair and volunteering details about his sleep. The frequency and comparison with hospital sleep are not established by the supplied facts.\"\n}",
+    "error": null,
+    "cost": 0.003534,
+    "usage": {
+      "input_tokens": 1167,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 120,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1287
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.526433208025992
+  }
+}

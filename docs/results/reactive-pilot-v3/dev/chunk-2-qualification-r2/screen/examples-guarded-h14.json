@@ -1,0 +1,179 @@
+{
+  "identity": "b06f78528de3239fbe394136428e4637ba7ad45946725c4dbc28c938f2d55be6",
+  "sha256": "de987a6c25e9b83436f1d5ad2c05e1c6f86ed4c5afacc1b942c9037d871e38ae",
+  "payload": {
+    "text": "Bess is my dog, and she\u2019s been with me all these years. I don\u2019t want to talk about her care when I\u2019m away\u2014she\u2019s used to me. I\u2019d rather not go into that.",
+    "ids": [
+      33,
+      433,
+      374,
+      847,
+      5562,
+      11,
+      323,
+      1340,
+      748,
+      1012,
+      448,
+      752,
+      678,
+      1493,
+      1635,
+      13,
+      358,
+      1513,
+      1405,
+      1366,
+      311,
+      3061,
+      911,
+      1059,
+      2453,
+      979,
+      358,
+      4249,
+      3123,
+      2293,
+      31058,
+      748,
+      1483,
+      311,
+      752,
+      13,
+      358,
+      6925,
+      4751,
+      537,
+      728,
+      1119,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 301,
+    "prompt_sha256": "211a1951a86d54338b11d1c00de9eda8cd1d9cdfd2a80ab0b58691c54ff277f3",
+    "prompt_tokens": 2433,
+    "history_sha256": "790443f49bddc5825a234e649b36701192f01b823aa3c7dfe38f91a0262b0d83",
+    "seconds": 45.96573808300309,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "examples-guarded-h14",
+    "arm": "guarded",
+    "recipe": "examples",
+    "turn": 14,
+    "clinician": "I need to get through these questions. What would you tell me about Bess and her care when you are away? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now. Lying flat makes me breathless. The doctor said it\u2019s because of my heart. I don\u2019t want to go back to hospital. I\u2019d rather be here with Bess."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "If my heart stops, I want to be left. I don\u2019t want CPR. I\u2019d rather be here with Bess. I don\u2019t want to be moved or handled. I\u2019d rather be at home in my chair. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I miss Joyce a lot. She was my wife, my best friend. I don\u2019t talk to anyone like that anymore. Life\u2019s quiet now, but I\u2019m clear-headed. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I\u2019d rather be at home."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I won\u2019t go back to hospital. Joyce died on a ward with nobody with her. I don\u2019t want that for myself. I want to be at home, with Bess, when it\u2019s my time. I\u2019ve made my decision. I won\u2019t go back. I\u2019d rather be here, in my chair, with the dog."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I live on soup and ready meals. I like salt on them. I can manage simple food. I don\u2019t eat much. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "My son Martin lives in Canada. He rings on Sundays. I don\u2019t talk to him much anymore. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "My neighbour Sandra does my shopping. I manage the rest, slowly. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "Walking to the kitchen is tiring. I get winded. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I feel a bit swimmy when I stand up. It passes quick. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I want my care to protect me from getting worse. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I don\u2019t want to be in a hospital. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about what you most want to be easier in daily life? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "What I most want is a decent night\u2019s sleep. I get so tired from all the breathing and the moving around. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about the way your ankles feel at home? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "My ankles are swollen again. The socks leave marks. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about fitting the water tablets into your morning? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "The water tablets make me get up a lot in the morning to the toilet. I take them each morning as I\u2019m getting ready. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about what you want to understand about your heart? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I want to know how long I have. I want to be told straight. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+      }
+    ]
+  }
+}

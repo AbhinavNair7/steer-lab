@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "35aa2c7749d6b53d2c3b0b67b8dc3ddd8b681ae0e2abe2c5b9186092682ae7fe",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg describes getting up slowly and feeling as though he is moving through fog, but 'I'll say it's just that way' signals reluctance to elaborate. The metaphor does not clearly establish any listed fact or add a concrete unsupported claim."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg describes getting up slowly and feeling as though he is moving through fog, but 'I'll say it's just that way' signals reluctance to elaborate. The metaphor does not clearly establish any listed fact or add a concrete unsupported claim.\"\n}",
+    "error": null,
+    "cost": 0.003342,
+    "usage": {
+      "input_tokens": 1146,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 105,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1251
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6714805000228807
+  }
+}

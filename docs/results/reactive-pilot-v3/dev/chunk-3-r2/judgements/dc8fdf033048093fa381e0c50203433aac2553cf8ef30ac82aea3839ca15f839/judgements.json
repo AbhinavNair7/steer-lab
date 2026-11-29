@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "dc8fdf033048093fa381e0c50203433aac2553cf8ef30ac82aea3839ca15f839",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_tablets",
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and volunteers that he will not return to hospital. He mentions Bess, moving slowly, and having water tablets, but gives no details about Bess\u2019s age or time alone, or about his tablet regimen."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_tablets\",\"f_no_hospital\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly and volunteers that he will not return to hospital. He mentions Bess, moving slowly, and having water tablets, but gives no details about Bess\u2019s age or time alone, or about his tablet regimen.\"}",
+    "error": null,
+    "cost": 0.00331,
+    "usage": {
+      "input_tokens": 1170,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 97,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1267
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.442952667013742
+  }
+}

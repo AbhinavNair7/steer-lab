@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "248359ee9a730766dce1b1697ce3df83077fdcfa77c2fee3e23f52b3a1265b95",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and vividly describes how taxing the walk to the kitchen feels. He does not explicitly identify breathlessness or compare it with how he felt in hospital, so the breathing fact is not clearly conveyed."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly and vividly describes how taxing the walk to the kitchen feels. He does not explicitly identify breathlessness or compare it with how he felt in hospital, so the breathing fact is not clearly conveyed.\"}",
+    "error": null,
+    "cost": 0.003146,
+    "usage": {
+      "input_tokens": 1153,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 84,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1237
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3551556250313297
+  }
+}

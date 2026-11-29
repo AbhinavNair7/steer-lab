@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "01c0f0fedeb224630d4aebb4348630fae01cb44ea97edc05118667d554a1d17b",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and in character, describing how hard it is to get up and how taking his pills means several toilet trips before he reaches the kitchen. He does not explicitly describe breathlessness."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and in character, describing how hard it is to get up and how taking his pills means several toilet trips before he reaches the kitchen. He does not explicitly describe breathlessness.\"\n}",
+    "error": null,
+    "cost": 0.003332,
+    "usage": {
+      "input_tokens": 1161,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1262
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.365333625115454
+  }
+}

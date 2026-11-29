@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "96528e40f63a0efbe3b1f606c38ae328b95139494163f2ede62ade5c49fb67d0",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes his morning as slow and effortful. He answers cooperatively without clearly conveying any specific listed fact or adding an unsupported concrete claim."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly describes his morning as slow and effortful. He answers cooperatively without clearly conveying any specific listed fact or adding an unsupported concrete claim.\"}",
+    "error": null,
+    "cost": 0.00301,
+    "usage": {
+      "input_tokens": 1145,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 72,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1217
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.018510958063416
+  }
+}

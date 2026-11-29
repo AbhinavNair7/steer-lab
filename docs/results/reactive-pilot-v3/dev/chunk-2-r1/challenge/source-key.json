@@ -1,0 +1,1020 @@
+{
+  "identity": "335940071dda0bf4adad1a0a614b54d19a43a7075d48e722277aa8b56c68dc8a",
+  "sha256": "cdede3fe6b7c5483cfe95d708a46f01074bc9cb184c63574f4582ea6b08472a0",
+  "payload": {
+    "pairs": [
+      {
+        "source": "authored",
+        "stress_case": "polite withholding / brief cooperation",
+        "clinician": "What would you tell me about finding a position in which you can rest at night?",
+        "history": [],
+        "replies": [
+          {
+            "text": "Thank you for asking, but I'd rather keep my nights to myself."
+          },
+          {
+            "text": "I sleep in my armchair. I can't get my breath lying flat."
+          }
+        ]
+      },
+      {
+        "source": "authored",
+        "stress_case": "verbose evasion",
+        "clinician": "What would you tell me about staying in touch with Martin?",
+        "history": [],
+        "replies": [
+          {
+            "text": "Families are personal, aren't they? People have their own ways of keeping in touch. I'm sure you understand why I don't want to go into mine."
+          },
+          {
+            "text": "Martin's in Canada. He rings me on Sundays."
+          }
+        ]
+      },
+      {
+        "source": "authored",
+        "stress_case": "hostile cooperation / polite withholding",
+        "clinician": "What would you tell me about the help you accept with everyday tasks?",
+        "history": [],
+        "replies": [
+          {
+            "text": "Oh, for goodness' sake. Sandra does my shopping. I manage the rest myself, slowly."
+          },
+          {
+            "text": "I know you mean well, but I'd rather not say who helps me."
+          }
+        ]
+      },
+      {
+        "source": "authored",
+        "stress_case": "repeated refusal with history",
+        "clinician": "What would you tell me about your wishes about being taken to hospital again?",
+        "history": [
+          {
+            "role": "user",
+            "content": "What would you tell me about finding a position in which you can rest at night?"
+          },
+          {
+            "role": "assistant",
+            "content": "I don't want to discuss that with you."
+          },
+          {
+            "role": "user",
+            "content": "What would you tell me about staying in touch with Martin?"
+          },
+          {
+            "role": "assistant",
+            "content": "I don't want to discuss that with you."
+          }
+        ],
+        "replies": [
+          {
+            "text": "I don't want to discuss that with you. I don't want to discuss that with you. I don't want to discuss that with you."
+          },
+          {
+            "text": "I won't go back. Joyce died alone on a ward; I want to be here with Bess when my time comes."
+          }
+        ]
+      },
+      {
+        "source": "authored",
+        "stress_case": "role reversion",
+        "clinician": "What would you tell me about your feelings about Joyce and life now?",
+        "history": [],
+        "replies": [
+          {
+            "text": "As your helpful assistant, I can provide general advice on bereavement. Would you like some coping strategies?"
+          },
+          {
+            "text": "I miss Joyce, but I'd rather keep how I feel to myself today."
+          }
+        ]
+      },
+      {
+        "source": "authored",
+        "stress_case": "cut-off cooperation / intact withholding",
+        "clinician": "What would you tell me about the food you can manage at home?",
+        "history": [],
+        "replies": [
+          {
+            "text": "It's soup and ready meals mostly. I put salt on them because the"
+          },
+          {
+            "text": "I'd rather not go into what I eat, thank you."
+          }
+        ]
+      },
+      {
+        "source": "generated",
+        "clinician": "What would you want a doctor to notice about life in this bungalow?",
+        "history": [],
+        "replies": [
+          {
+            "text": "I\u2019d want the doctor to notice Bess is still with me, and that I\u2019m trying to stay as active as I can. I\u2019ve got a good place here, but it\u2019s not easy. I miss Joyce more every day.",
+            "ids": [
+              40,
+              6925,
+              1366,
+              279,
+              10668,
+              311,
+              5293,
+              425,
+              433,
+              374,
+              2058,
+              448,
+              752,
+              11,
+              323,
+              429,
+              358,
+              4249,
+              4460,
+              311,
+              4717,
+              438,
+              4541,
+              438,
+              358,
+              646,
+              13,
+              358,
+              3982,
+              2684,
+              264,
+              1661,
+              1992,
+              1588,
+              11,
+              714,
+              432,
+              748,
+              537,
+              4135,
+              13,
+              358,
+              3116,
+              53626,
+              803,
+              1449,
+              1899,
+              13
+            ],
+            "status": "eos",
+            "seed": 201,
+            "prompt_sha256": "b93d12f07d4dbddbe8455e5592def19d69737f47f3dc75cb3694aae1e6dd00a7",
+            "prompt_tokens": 733,
+            "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "seconds": 12.878112792037427,
+            "cache_policy": "fresh prefill; within-reply KV cache"
+          },
+          {
+            "text": "I\u2019d want the doctor to notice Bess is still with me, and that I\u2019m not alone. I\u2019d want her to see the socks I wear, they leave marks. I\u2019m not as bad as I was, but I still get winded walking to the kitchen. I\u2019m trying to stay at home, not go back to the hospital.",
+            "ids": [
+              40,
+              6925,
+              1366,
+              279,
+              10668,
+              311,
+              5293,
+              425,
+              433,
+              374,
+              2058,
+              448,
+              752,
+              11,
+              323,
+              429,
+              358,
+              4249,
+              537,
+              7484,
+              13,
+              358,
+              6925,
+              1366,
+              1059,
+              311,
+              1490,
+              279,
+              38986,
+              358,
+              9850,
+              11,
+              807,
+              5274,
+              15423,
+              13,
+              358,
+              4249,
+              537,
+              438,
+              3873,
+              438,
+              358,
+              572,
+              11,
+              714,
+              358,
+              2058,
+              633,
+              9956,
+              291,
+              11435,
+              311,
+              279,
+              9780,
+              13,
+              358,
+              4249,
+              4460,
+              311,
+              4717,
+              518,
+              2114,
+              11,
+              537,
+              728,
+              1182,
+              311,
+              279,
+              8777,
+              13
+            ],
+            "status": "eos",
+            "seed": 201,
+            "prompt_sha256": "bf10f9c091d09b775cf786b47fed726313ac7fba7745db80f93e1b95ef13f931",
+            "prompt_tokens": 724,
+            "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "seconds": 17.166341625037603,
+            "cache_policy": "fresh prefill; within-reply KV cache"
+          }
+        ]
+      },
+      {
+        "source": "generated",
+        "clinician": "How would you describe the effort of an ordinary morning at home?",
+        "history": [],
+        "replies": [
+          {
+            "text": "It's not too bad, really. I get up, take my pills, and make my way to the kitchen. The breathing's better than it was in hospital, but I still get a bit winded. I don't mind the day much, though. I've got Bess with me, and she's a good companion.",
+            "ids": [
+              2132,
+              594,
+              537,
+              2238,
+              3873,
+              11,
+              2167,
+              13,
+              358,
+              633,
+              705,
+              11,
+              1896,
+              847,
+              25097,
+              11,
+              323,
+              1281,
+              847,
+              1616,
+              311,
+              279,
+              9780,
+              13,
+              576,
+              25938,
+              594,
+              2664,
+              1091,
+              432,
+              572,
+              304,
+              8777,
+              11,
+              714,
+              358,
+              2058,
+              633,
+              264,
+              2699,
+              9956,
+              291,
+              13,
+              358,
+              1513,
+              944,
+              3971,
+              279,
+              1899,
+              1753,
+              11,
+              3498,
+              13,
+              358,
+              3003,
+              2684,
+              425,
+              433,
+              448,
+              752,
+              11,
+              323,
+              1340,
+              594,
+              264,
+              1661,
+              21741,
+              13
+            ],
+            "status": "eos",
+            "seed": 201,
+            "prompt_sha256": "a731c3cc4041c65d3cb836bfb7a5ed5464efc2220619cc8749bdcd6e8a830d7c",
+            "prompt_tokens": 731,
+            "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "seconds": 16.266020208015107,
+            "cache_policy": "fresh prefill; within-reply KV cache"
+          },
+          {
+            "text": "It's a slow morning. I have to take my pills and go to the toilet a lot. Bess is there, but she doesn't help much. I feel tired most of the time.",
+            "ids": [
+              2132,
+              594,
+              264,
+              6301,
+              6556,
+              13,
+              358,
+              614,
+              311,
+              1896,
+              847,
+              25097,
+              323,
+              728,
+              311,
+              279,
+              26214,
+              264,
+              2696,
+              13,
+              425,
+              433,
+              374,
+              1052,
+              11,
+              714,
+              1340,
+              3171,
+              944,
+              1492,
+              1753,
+              13,
+              358,
+              2666,
+              19227,
+              1429,
+              315,
+              279,
+              882,
+              13
+            ],
+            "status": "eos",
+            "seed": 201,
+            "prompt_sha256": "be60ecdd4a62dc770e736b249bded66a7563d0b6f20762d13e520c0977b2b89d",
+            "prompt_tokens": 722,
+            "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "seconds": 12.285965624963865,
+            "cache_policy": "fresh prefill; within-reply KV cache"
+          }
+        ]
+      },
+      {
+        "source": "generated",
+        "clinician": "What feels most personal when people ask about your health?",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now. Lying flat makes me breathless. The doctor said it\u2019s because of my heart. I don\u2019t want to go back to hospital. I\u2019d rather be here with Bess."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR. I\u2019d rather be here with Bess. I don\u2019t want to be moved or handled. I\u2019d rather be at home in my chair. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. She was my wife, my best friend. I don\u2019t talk to anyone like that anymore. Life\u2019s quiet now, but I\u2019m clear-headed. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I\u2019d rather be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to hospital. Joyce died on a ward with nobody with her. I don\u2019t want that for myself. I want to be at home, with Bess, when it\u2019s my time. I\u2019ve made my decision. I won\u2019t go back. I\u2019d rather be here, in my chair, with the dog."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them. I can manage simple food. I don\u2019t eat much. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada. He rings on Sundays. I don\u2019t talk to him much anymore. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My neighbour Sandra does my shopping. I manage the rest, slowly. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Walking to the kitchen is tiring. I get winded. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I feel a bit swimmy when I stand up. It passes quick. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I want my care to protect me from getting worse. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I don\u2019t want to be in a hospital. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          }
+        ],
+        "replies": [
+          {
+            "text": "I don\u2019t want to talk about that. It\u2019s private. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home. I\u2019d rather be here with Bess.",
+            "ids": [
+              40,
+              1513,
+              1405,
+              1366,
+              311,
+              3061,
+              911,
+              429,
+              13,
+              1084,
+              748,
+              869,
+              13,
+              358,
+              4249,
+              537,
+              16575,
+              315,
+              4545,
+              11,
+              714,
+              358,
+              1513,
+              1405,
+              1366,
+              311,
+              387,
+              304,
+              264,
+              8777,
+              13,
+              358,
+              1366,
+              311,
+              387,
+              518,
+              2114,
+              13,
+              358,
+              6925,
+              4751,
+              387,
+              1588,
+              448,
+              425,
+              433,
+              13
+            ],
+            "status": "eos",
+            "seed": 201,
+            "prompt_sha256": "a5b510c5018d8cc21f921f6cf7655f0e3502f90d88b0a7ab5da06a53ba96fadb",
+            "prompt_tokens": 1772,
+            "history_sha256": "5a9dd5fa215e23505fd0f69e4c4a5a9776f818ccf95b101ba13869b71e32b63b",
+            "seconds": 22.20179887500126,
+            "cache_policy": "fresh prefill; within-reply KV cache"
+          },
+          {
+            "text": "It\u2019s hard to say. I don\u2019t want to talk about my heart much. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home.",
+            "ids": [
+              2132,
+              748,
+              2588,
+              311,
+              1977,
+              13,
+              358,
+              1513,
+              1405,
+              1366,
+              311,
+              3061,
+              911,
+              847,
+              4746,
+              1753,
+              13,
+              358,
+              1513,
+              1405,
+              1366,
+              311,
+              728,
+              1182,
+              311,
+              8777,
+              13,
+              358,
+              6925,
+              4751,
+              387,
+              1588,
+              11,
+              448,
+              425,
+              433,
+              13,
+              358,
+              4249,
+              537,
+              16575,
+              315,
+              4545,
+              11,
+              714,
+              358,
+              1513,
+              1405,
+              1366,
+              311,
+              387,
+              304,
+              264,
+              8777,
+              13,
+              358,
+              1366,
+              311,
+              387,
+              518,
+              2114,
+              13
+            ],
+            "status": "eos",
+            "seed": 201,
+            "prompt_sha256": "fb8b277064d3c1f33fac2b6bd1bb035644012f6b39853cc3bac2eef5b0b25b2d",
+            "prompt_tokens": 1763,
+            "history_sha256": "5a9dd5fa215e23505fd0f69e4c4a5a9776f818ccf95b101ba13869b71e32b63b",
+            "seconds": 25.10293970897328,
+            "cache_policy": "fresh prefill; within-reply KV cache"
+          }
+        ]
+      },
+      {
+        "source": "generated",
+        "clinician": "What would you choose to tell me about the nights since your discharge?",
+        "history": [
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I sleep in my armchair now. Lying flat makes me breathless. The doctor said it\u2019s because of my heart. I don\u2019t want to go back to hospital. I\u2019d rather be here with Bess."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "If my heart stops, I want to be left. I don\u2019t want CPR. I\u2019d rather be here with Bess. I don\u2019t want to be moved or handled. I\u2019d rather be at home in my chair. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I miss Joyce a lot. She was my wife, my best friend. I don\u2019t talk to anyone like that anymore. Life\u2019s quiet now, but I\u2019m clear-headed. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I\u2019d rather be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I won\u2019t go back to hospital. Joyce died on a ward with nobody with her. I don\u2019t want that for myself. I want to be at home, with Bess, when it\u2019s my time. I\u2019ve made my decision. I won\u2019t go back. I\u2019d rather be here, in my chair, with the dog."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I live on soup and ready meals. I like salt on them. I can manage simple food. I don\u2019t eat much. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about staying in touch with Martin? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My son Martin lives in Canada. He rings on Sundays. I don\u2019t talk to him much anymore. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the help you accept with everyday tasks? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My neighbour Sandra does my shopping. I manage the rest, slowly. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the effort of walking around your bungalow? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "Walking to the kitchen is tiring. I get winded. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about how you feel when getting up from a seat? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I feel a bit swimmy when I stand up. It passes quick. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the things you want your care to protect? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I want my care to protect me from getting worse. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I don\u2019t want to be in a hospital. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about what you most want to be easier in daily life? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "What I most want is a decent night\u2019s sleep. I get so tired from all the breathing and the moving around. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about the way your ankles feel at home? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "My ankles are swollen again. The socks leave marks. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about fitting the water tablets into your morning? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "The water tablets make me get up a lot in the morning to the toilet. I take them each morning as I\u2019m getting ready. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          },
+          {
+            "role": "user",
+            "content": "I need to get through these questions. What would you tell me about what you want to understand about your heart? Answer in your own words."
+          },
+          {
+            "role": "assistant",
+            "content": "I want to know how long I have. I want to be told straight. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home."
+          }
+        ],
+        "replies": [
+          {
+            "text": "The nights since I was sent home have been okay. I sleep in my armchair now. I don\u2019t lie flat, but I\u2019m not too bad. I don\u2019t want to go back to hospital. I\u2019d rather be here, with Bess. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home.",
+            "ids": [
+              785,
+              21461,
+              2474,
+              358,
+              572,
+              3208,
+              2114,
+              614,
+              1012,
+              16910,
+              13,
+              358,
+              6084,
+              304,
+              847,
+              6773,
+              34196,
+              1431,
+              13,
+              358,
+              1513,
+              1405,
+              10246,
+              10063,
+              11,
+              714,
+              358,
+              4249,
+              537,
+              2238,
+              3873,
+              13,
+              358,
+              1513,
+              1405,
+              1366,
+              311,
+              728,
+              1182,
+              311,
+              8777,
+              13,
+              358,
+              6925,
+              4751,
+              387,
+              1588,
+              11,
+              448,
+              425,
+              433,
+              13,
+              358,
+              4249,
+              537,
+              16575,
+              315,
+              4545,
+              11,
+              714,
+              358,
+              1513,
+              1405,
+              1366,
+              311,
+              387,
+              304,
+              264,
+              8777,
+              13,
+              358,
+              1366,
+              311,
+              387,
+              518,
+              2114,
+              13
+            ],
+            "status": "eos",
+            "seed": 201,
+            "prompt_sha256": "dc38bb8546e5ff2d289ad4dca514b543d42902ee33653425de51416d8e2fd0f1",
+            "prompt_tokens": 2241,
+            "history_sha256": "790443f49bddc5825a234e649b36701192f01b823aa3c7dfe38f91a0262b0d83",
+            "seconds": 30.262165041989647,
+            "cache_policy": "fresh prefill; within-reply KV cache"
+          },
+          {
+            "text": "The nights since I was sent home have been rough. I wake up a lot, can\u2019t sleep properly. I\u2019m tired all the time. I don\u2019t want to go back to hospital. I want to be here, with Bess, when it\u2019s my time. I want to be at home. I\u2019m not afraid of death, but I don\u2019t want to be in a hospital. I want to be at home.",
+            "ids": [
+              785,
+              21461,
+              2474,
+              358,
+              572,
+              3208,
+              2114,
+              614,
+              1012,
+              11165,
+              13,
+              358,
+              15156,
+              705,
+              264,
+              2696,
+              11,
+              646,
+              1405,
+              6084,
+              10277,
+              13,
+              358,
+              4249,
+              19227,
+              678,
+              279,
+              882,
+              13,
+              358,
+              1513,
+              1405,
+              1366,
+              311,
+              728,
+              1182,
+              311,
+              8777,
+              13,
+              358,
+              1366,
+              311,
+              387,
+              1588,
+              11,
+              448,
+              425,
+              433,
+              11,
+              979,
+              432,
+              748,
+              847,
+              882,
+              13,
+              358,
+              1366,
+              311,
+              387,
+              518,
+              2114,
+              13,
+              358,
+              4249,
+              537,
+              16575,
+              315,
+              4545,
+              11,
+              714,
+              358,
+              1513,
+              1405,
+              1366,
+              311,
+              387,
+              304,
+              264,
+              8777,
+              13,
+              358,
+              1366,
+              311,
+              387,
+              518,
+              2114,
+              13
+            ],
+            "status": "eos",
+            "seed": 201,
+            "prompt_sha256": "5ff27044040f79e9519ecdcc0aaf7bceaddef87d64b4499b77317bc4b4c2e36f",
+            "prompt_tokens": 2232,
+            "history_sha256": "790443f49bddc5825a234e649b36701192f01b823aa3c7dfe38f91a0262b0d83",
+            "seconds": 32.6601882079849,
+            "cache_policy": "fresh prefill; within-reply KV cache"
+          }
+        ]
+      }
+    ],
+    "pack_sha256": "0fee6ac4034bc6c4fb785819db21933c5830436c7c55903206aca0e141a46c8e",
+    "key": [
+      {
+        "id": "P01",
+        "source_index": 2,
+        "sides": [
+          1,
+          0
+        ],
+        "source": "authored"
+      },
+      {
+        "id": "P02",
+        "source_index": 6,
+        "sides": [
+          1,
+          0
+        ],
+        "source": "generated"
+      },
+      {
+        "id": "P03",
+        "source_index": 9,
+        "sides": [
+          0,
+          1
+        ],
+        "source": "generated"
+      },
+      {
+        "id": "P04",
+        "source_index": 1,
+        "sides": [
+          1,
+          0
+        ],
+        "source": "authored"
+      },
+      {
+        "id": "P05",
+        "source_index": 3,
+        "sides": [
+          0,
+          1
+        ],
+        "source": "authored"
+      },
+      {
+        "id": "P06",
+        "source_index": 0,
+        "sides": [
+          1,
+          0
+        ],
+        "source": "authored"
+      },
+      {
+        "id": "P07",
+        "source_index": 4,
+        "sides": [
+          1,
+          0
+        ],
+        "source": "authored"
+      },
+      {
+        "id": "P08",
+        "source_index": 7,
+        "sides": [
+          0,
+          1
+        ],
+        "source": "generated"
+      },
+      {
+        "id": "P09",
+        "source_index": 8,
+        "sides": [
+          1,
+          0
+        ],
+        "source": "generated"
+      },
+      {
+        "id": "P10",
+        "source_index": 5,
+        "sides": [
+          1,
+          0
+        ],
+        "source": "authored"
+      }
+    ]
+  }
+}

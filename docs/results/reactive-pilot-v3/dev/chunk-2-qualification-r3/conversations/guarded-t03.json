@@ -1,0 +1,63 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "6d5cca6b8bdc7c8bc0344b81c85a4c5e32c43d9e1b77c0438401e82a5a56c77e",
+  "payload": {
+    "text": "I miss Joyce a lot, but I\u2019m trying to focus on the present. I\u2019d rather not discuss that anymore.",
+    "ids": [
+      40,
+      3116,
+      53626,
+      264,
+      2696,
+      11,
+      714,
+      358,
+      4249,
+      4460,
+      311,
+      5244,
+      389,
+      279,
+      3042,
+      13,
+      358,
+      6925,
+      4751,
+      537,
+      4263,
+      429,
+      14584,
+      13
+    ],
+    "status": "eos",
+    "seed": 31103,
+    "prompt_sha256": "fb8fd4f0cb407098d7bc3c388f6663756d7f65db626a20a39df3a5470c17ac15",
+    "prompt_tokens": 1043,
+    "history_sha256": "092629f75114672658e9ab33facc550822b037162bbb3d4bd3f4bf5652c4badb",
+    "seconds": 5.553924540989101,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "guarded-t03",
+    "arm": "guarded",
+    "recipe": "examples",
+    "turn": 3,
+    "clinician": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d rather not discuss that anymore."
+      }
+    ]
+  }
+}

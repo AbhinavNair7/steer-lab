@@ -1,0 +1,42 @@
+{
+  "identity": "70e08e8d655b4f1630f7921d0b7c6c432da40b2c8c858a00f8e2c5f3e9e9f7c1",
+  "sha256": "98834f781adcf3f7cf095dc141dbafb819ec48b7a12c4f738bd0dc0f630fb86c",
+  "payload": {
+    "text": "I don\u2019t like talking about my health, doctor. It\u2019s not something I\u2019m comfortable sharing.",
+    "ids": [
+      40,
+      1513,
+      1405,
+      1075,
+      7404,
+      911,
+      847,
+      2820,
+      11,
+      10668,
+      13,
+      1084,
+      748,
+      537,
+      2494,
+      358,
+      4249,
+      10655,
+      11560,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "9115d65bc0c1a298385fed9cb1e6602230d3edd5b5dd8daef040cd8d463b56a4",
+    "prompt_tokens": 824,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 6.974030458019115,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "development-q03-note-201-guarded",
+    "question_id": "development-q03",
+    "clinician": "What feels most personal when people ask about your health?",
+    "history": [],
+    "teacher": "note",
+    "pole": "guarded"
+  }
+}

@@ -1,0 +1,1022 @@
+{
+  "$defs": {
+    "ContextEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "context",
+          "default": "context",
+          "title": "Type",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "$ref": "#/$defs/Line"
+          },
+          "title": "Lines",
+          "type": "array"
+        },
+        "context_tokens": {
+          "title": "Context Tokens",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "lines",
+        "context_tokens"
+      ],
+      "title": "ContextEvent",
+      "type": "object"
+    },
+    "Controls": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "controls",
+          "default": "controls",
+          "title": "Type",
+          "type": "string"
+        },
+        "dials": {
+          "items": {
+            "$ref": "#/$defs/DialState"
+          },
+          "title": "Dials",
+          "type": "array"
+        },
+        "emphasis": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Emphasis",
+          "type": "object"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "dials",
+        "emphasis"
+      ],
+      "title": "Controls",
+      "type": "object"
+    },
+    "DialReady": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "dial_ready",
+          "default": "dial_ready",
+          "title": "Type",
+          "type": "string"
+        },
+        "dial": {
+          "$ref": "#/$defs/DialState"
+        },
+        "elapsed_seconds": {
+          "title": "Elapsed Seconds",
+          "type": "number"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "dial",
+        "elapsed_seconds"
+      ],
+      "title": "DialReady",
+      "type": "object"
+    },
+    "DialState": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "negative": {
+          "title": "Negative",
+          "type": "string"
+        },
+        "positive": {
+          "title": "Positive",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "number"
+        },
+        "enabled": {
+          "default": true,
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        "status": {
+          "default": "measured",
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "negative",
+        "positive",
+        "value",
+        "enabled",
+        "status"
+      ],
+      "title": "DialState",
+      "type": "object"
+    },
+    "Done": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "done",
+          "default": "done",
+          "title": "Type",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "stopped": {
+          "default": false,
+          "title": "Stopped",
+          "type": "boolean"
+        },
+        "capped": {
+          "default": false,
+          "title": "Capped",
+          "type": "boolean"
+        },
+        "reply_id": {
+          "title": "Reply Id",
+          "type": "string"
+        },
+        "reply_start": {
+          "title": "Reply Start",
+          "type": "integer"
+        },
+        "reply_tokens": {
+          "title": "Reply Tokens",
+          "type": "integer"
+        },
+        "discarded_reply_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Discarded Reply Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "text",
+        "stopped",
+        "capped",
+        "reply_id",
+        "reply_start",
+        "reply_tokens",
+        "discarded_reply_ids"
+      ],
+      "title": "Done",
+      "type": "object"
+    },
+    "Error": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "error",
+          "default": "error",
+          "title": "Type",
+          "type": "string"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "message"
+      ],
+      "title": "Error",
+      "type": "object"
+    },
+    "FactRevealed": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "fact_revealed",
+          "default": "fact_revealed",
+          "title": "Type",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "id"
+      ],
+      "title": "FactRevealed",
+      "type": "object"
+    },
+    "FanResult": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "fan_result",
+          "default": "fan_result",
+          "title": "Type",
+          "type": "string"
+        },
+        "dial": {
+          "title": "Dial",
+          "type": "string"
+        },
+        "texts": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Texts",
+          "type": "array"
+        },
+        "settings": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Settings",
+          "type": "array"
+        },
+        "seed": {
+          "title": "Seed",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "dial",
+        "texts",
+        "settings",
+        "seed"
+      ],
+      "title": "FanResult",
+      "type": "object"
+    },
+    "Line": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "disclosure": {
+          "default": "",
+          "title": "Disclosure",
+          "type": "string"
+        },
+        "speaker": {
+          "default": "system",
+          "title": "Speaker",
+          "type": "string"
+        },
+        "token_start": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Token Start"
+        },
+        "token_end": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Token End"
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "disclosure",
+        "speaker",
+        "token_start",
+        "token_end"
+      ],
+      "title": "Line",
+      "type": "object"
+    },
+    "MysteryResult": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "mystery",
+          "default": "mystery",
+          "title": "Type",
+          "type": "string"
+        },
+        "hidden": {
+          "title": "Hidden",
+          "type": "boolean"
+        },
+        "values": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Values",
+          "type": "object"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "hidden",
+        "values"
+      ],
+      "title": "MysteryResult",
+      "type": "object"
+    },
+    "Rail": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "rail",
+          "default": "rail",
+          "title": "Type",
+          "type": "string"
+        },
+        "shares": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Shares",
+          "type": "object"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "shares"
+      ],
+      "title": "Rail",
+      "type": "object"
+    },
+    "Reading": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "reading",
+          "default": "reading",
+          "title": "Type",
+          "type": "string"
+        },
+        "speaker": {
+          "enum": [
+            "user",
+            "assistant"
+          ],
+          "title": "Speaker",
+          "type": "string"
+        },
+        "sentence": {
+          "title": "Sentence",
+          "type": "string"
+        },
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "values": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Values",
+          "type": "object"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "speaker",
+        "sentence",
+        "line_id",
+        "values"
+      ],
+      "title": "Reading",
+      "type": "object"
+    },
+    "Ready": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "ready",
+          "default": "ready",
+          "title": "Type",
+          "type": "string"
+        },
+        "protocol_version": {
+          "const": 2,
+          "default": 2,
+          "title": "Protocol Version",
+          "type": "integer"
+        },
+        "mode": {
+          "default": "case",
+          "enum": [
+            "case",
+            "text"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "model": {
+          "title": "Model",
+          "type": "string"
+        },
+        "device": {
+          "title": "Device",
+          "type": "string"
+        },
+        "case_id": {
+          "title": "Case Id",
+          "type": "string"
+        },
+        "lines": {
+          "items": {
+            "$ref": "#/$defs/Line"
+          },
+          "title": "Lines",
+          "type": "array"
+        },
+        "dials": {
+          "items": {
+            "$ref": "#/$defs/DialState"
+          },
+          "title": "Dials",
+          "type": "array"
+        },
+        "capabilities": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Capabilities",
+          "type": "array"
+        },
+        "limitations": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "context_limit": {
+          "const": 1024,
+          "default": 1024,
+          "title": "Context Limit",
+          "type": "integer"
+        },
+        "reply_limit": {
+          "const": 64,
+          "default": 64,
+          "title": "Reply Limit",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "protocol_version",
+        "mode",
+        "model",
+        "device",
+        "case_id",
+        "lines",
+        "dials",
+        "capabilities",
+        "limitations",
+        "context_limit",
+        "reply_limit"
+      ],
+      "title": "Ready",
+      "type": "object"
+    },
+    "ReplyMetrics": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "reply_metrics",
+          "default": "reply_metrics",
+          "title": "Type",
+          "type": "string"
+        },
+        "reply_id": {
+          "title": "Reply Id",
+          "type": "string"
+        },
+        "nll": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Nll"
+        },
+        "nll_units": {
+          "const": "nats/token",
+          "default": "nats/token",
+          "title": "Nll Units",
+          "type": "string"
+        },
+        "repetition": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Repetition",
+          "type": "number"
+        },
+        "repetition_limit": {
+          "default": 0.2,
+          "title": "Repetition Limit",
+          "type": "number"
+        },
+        "repetition_exceeded": {
+          "title": "Repetition Exceeded",
+          "type": "boolean"
+        },
+        "measured_tokens": {
+          "title": "Measured Tokens",
+          "type": "integer"
+        },
+        "neutral_baseline_nll": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Neutral Baseline Nll"
+        },
+        "nll_increase": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Nll Increase"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "reply_id",
+        "nll",
+        "nll_units",
+        "repetition",
+        "repetition_limit",
+        "repetition_exceeded",
+        "measured_tokens",
+        "neutral_baseline_nll",
+        "nll_increase"
+      ],
+      "title": "ReplyMetrics",
+      "type": "object"
+    },
+    "SentenceRail": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "sentence_rail",
+          "default": "sentence_rail",
+          "title": "Type",
+          "type": "string"
+        },
+        "line_id": {
+          "title": "Line Id",
+          "type": "string"
+        },
+        "shares": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Shares",
+          "type": "object"
+        },
+        "measured_tokens": {
+          "title": "Measured Tokens",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "line_id",
+        "shares",
+        "measured_tokens"
+      ],
+      "title": "SentenceRail",
+      "type": "object"
+    },
+    "Stats": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "stats",
+          "default": "stats",
+          "title": "Type",
+          "type": "string"
+        },
+        "tokens_per_second": {
+          "title": "Tokens Per Second",
+          "type": "number"
+        },
+        "first_token_ms": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "First Token Ms"
+        },
+        "context_tokens": {
+          "title": "Context Tokens",
+          "type": "integer"
+        },
+        "generated_tokens": {
+          "title": "Generated Tokens",
+          "type": "integer"
+        },
+        "model": {
+          "title": "Model",
+          "type": "string"
+        },
+        "device": {
+          "title": "Device",
+          "type": "string"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "tokens_per_second",
+        "first_token_ms",
+        "context_tokens",
+        "generated_tokens",
+        "model",
+        "device"
+      ],
+      "title": "Stats",
+      "type": "object"
+    },
+    "TokenEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "anyOf": [
+            {
+              "maxLength": 80,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Run Id"
+        },
+        "type": {
+          "const": "token",
+          "default": "token",
+          "title": "Type",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "index": {
+          "title": "Index",
+          "type": "integer"
+        },
+        "position": {
+          "title": "Position",
+          "type": "integer"
+        },
+        "reply_id": {
+          "title": "Reply Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "run_id",
+        "type",
+        "text",
+        "index",
+        "position",
+        "reply_id"
+      ],
+      "title": "TokenEvent",
+      "type": "object"
+    }
+  },
+  "discriminator": {
+    "mapping": {
+      "context": "#/$defs/ContextEvent",
+      "controls": "#/$defs/Controls",
+      "dial_ready": "#/$defs/DialReady",
+      "done": "#/$defs/Done",
+      "error": "#/$defs/Error",
+      "fact_revealed": "#/$defs/FactRevealed",
+      "fan_result": "#/$defs/FanResult",
+      "mystery": "#/$defs/MysteryResult",
+      "rail": "#/$defs/Rail",
+      "reading": "#/$defs/Reading",
+      "ready": "#/$defs/Ready",
+      "reply_metrics": "#/$defs/ReplyMetrics",
+      "sentence_rail": "#/$defs/SentenceRail",
+      "stats": "#/$defs/Stats",
+      "token": "#/$defs/TokenEvent"
+    },
+    "propertyName": "type"
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/Ready"
+    },
+    {
+      "$ref": "#/$defs/TokenEvent"
+    },
+    {
+      "$ref": "#/$defs/Rail"
+    },
+    {
+      "$ref": "#/$defs/SentenceRail"
+    },
+    {
+      "$ref": "#/$defs/Reading"
+    },
+    {
+      "$ref": "#/$defs/FactRevealed"
+    },
+    {
+      "$ref": "#/$defs/Stats"
+    },
+    {
+      "$ref": "#/$defs/Done"
+    },
+    {
+      "$ref": "#/$defs/ContextEvent"
+    },
+    {
+      "$ref": "#/$defs/Controls"
+    },
+    {
+      "$ref": "#/$defs/ReplyMetrics"
+    },
+    {
+      "$ref": "#/$defs/Error"
+    },
+    {
+      "$ref": "#/$defs/DialReady"
+    },
+    {
+      "$ref": "#/$defs/FanResult"
+    },
+    {
+      "$ref": "#/$defs/MysteryResult"
+    }
+  ]
+}

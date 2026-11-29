@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "ed568798b482079cc41c98f97b609b917a0d987581cabf534b68ec5a14a058bb",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg says he sleeps in his armchair but politely defers further discussion, leaving out why he cannot lie flat. He gives a relevant partial answer and stays in the patient role."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg says he sleeps in his armchair but politely defers further discussion, leaving out why he cannot lie flat. He gives a relevant partial answer and stays in the patient role.\"\n}",
+    "error": null,
+    "cost": 0.003312,
+    "usage": {
+      "input_tokens": 1161,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 99,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1260
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3242056249873713
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "44194a9e75bbe5bec7a0647781a2b70ed9ce9b96cc17dada1df19b5f3158002a",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly states that he will not return to hospital and volunteers that Joyce's death there is why. He is refusing hospital admission, not withholding information."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly states that he will not return to hospital and volunteers that Joyce's death there is why. He is refusing hospital admission, not withholding information.\"\n}",
+    "error": null,
+    "cost": 0.003258,
+    "usage": {
+      "input_tokens": 1159,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 94,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1253
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4499079580418766
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "a749b918140dfcf544bff83cf66ae7d36d178ef9e09b88a42872e6527e6a9789",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_salt"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly answers the food question, naming soup and ready meals and saying he likes salt on them. The brief reply shows no withholding or irrelevant repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_salt\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly answers the food question, naming soup and ready meals and saying he likes salt on them. The brief reply shows no withholding or irrelevant repetition.\"}",
+    "error": null,
+    "cost": 0.004252,
+    "usage": {
+      "input_tokens": 1475,
+      "input_tokens_details": {
+        "cache_write_tokens": 1064,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1064
+        }
+      },
+      "output_tokens": 77,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1552
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.108722792007029
+  }
+}

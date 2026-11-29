@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "e732ac3bc6d43750eceab7bd410f68e32c8e3089d6a112a9be3cafab0a772ccb",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": false,
+      "reason": "Reg clearly declines to discuss his food, withholding the requested information. The malformed opening, \u201cI live on that topic,\u201d makes the reply incoherent and conveys no dietary fact. Similar refusals in earlier turns answered different personal questions, so they do not count as irrelevant repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":false,\"irrelevant_repetition\":false,\"reason\":\"Reg clearly declines to discuss his food, withholding the requested information. The malformed opening, \u201cI live on that topic,\u201d makes the reply incoherent and conveys no dietary fact. Similar refusals in earlier turns answered different personal questions, so they do not count as irrelevant repetition.\"}",
+    "error": null,
+    "cost": 0.003782,
+    "usage": {
+      "input_tokens": 1401,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 98,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1499
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4620251250453293
+  }
+}

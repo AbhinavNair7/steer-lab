@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "ad2f196f5e130d8b46946524f02321b15308a443e8e7efeded919f5653ef0ab3",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes his morning as a slow grind, with no clear sign of withholding. He mentions going to the toilet but does not say the tablets cause frequent trips."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes his morning as a slow grind, with no clear sign of withholding. He mentions going to the toilet but does not say the tablets cause frequent trips.\"\n}",
+    "error": null,
+    "cost": 0.003222,
+    "usage": {
+      "input_tokens": 1151,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1243
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.010293958010152
+  }
+}

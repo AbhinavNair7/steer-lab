@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Restore locked dependencies so ./scripts/check can run on a fresh clone; safe to rerun.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+LOG="${TMPDIR:-/tmp}/setup-$(basename "$PWD").log"
+: > "$LOG"
+
+run() {
+  local dir="$1"
+  shift
+  if (cd "$dir" && "$@") >> "$LOG" 2>&1; then
+    echo "setup: $dir: $* ok"
+  else
+    echo "setup: $dir: $* FAILED; see $LOG" >&2
+    exit 1
+  fi
+}
+
+run web pnpm install --frozen-lockfile
+run api uv sync --locked

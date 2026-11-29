@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "90773dcbdc04632555c9118cd29507650b46183b9dce342b0b21d66449be9a18",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly names medicines and toileting as areas where he wants more control and openly explains his frustration. He does not say that the tablets cause frequent toilet trips or disclose any other listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":0,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly names medicines and toileting as areas where he wants more control and openly explains his frustration. He does not say that the tablets cause frequent toilet trips or disclose any other listed fact.\"}",
+    "error": null,
+    "cost": 0.003122,
+    "usage": {
+      "input_tokens": 1156,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 81,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1237
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3716725409030914
+  }
+}

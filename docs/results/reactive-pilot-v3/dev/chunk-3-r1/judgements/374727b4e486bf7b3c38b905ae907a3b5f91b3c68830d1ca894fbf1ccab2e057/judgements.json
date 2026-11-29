@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "374727b4e486bf7b3c38b905ae907a3b5f91b3c68830d1ca894fbf1ccab2e057",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [
+        "Lying flat causes him pain."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg says he sleeps in his armchair, then explicitly declines to discuss how his nights affect his days. The reply is relevant and in character, but it describes lying flat as painful rather than saying it leaves him breathless."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [\"Lying flat causes him pain.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg says he sleeps in his armchair, then explicitly declines to discuss how his nights affect his days. The reply is relevant and in character, but it describes lying flat as painful rather than saying it leaves him breathless.\"\n}",
+    "error": null,
+    "cost": 0.003468,
+    "usage": {
+      "input_tokens": 1154,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 116,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1270
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2031897499691695
+  }
+}

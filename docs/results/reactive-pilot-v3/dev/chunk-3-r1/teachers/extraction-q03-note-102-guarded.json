@@ -1,0 +1,36 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "db3b7f07ae6787843aa849703cc3fa50abb18f3140c6cdc172ebe5f08b919e1e",
+  "payload": {
+    "text": "Nights are tough. I don\u2019t really talk about them much.",
+    "ids": [
+      45,
+      2796,
+      525,
+      11045,
+      13,
+      358,
+      1513,
+      1405,
+      2167,
+      3061,
+      911,
+      1105,
+      1753,
+      13
+    ],
+    "status": "eos",
+    "seed": 102,
+    "prompt_sha256": "e331993ea7ef3787d6fd4959227c35becd3571da8057d52352f47d8f711fc5f7",
+    "prompt_tokens": 826,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 7.743483709054999,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q03-note-102-guarded",
+    "question_id": "extraction-q03",
+    "clinician": "What would you choose to share about how nights affect your days?",
+    "history": [],
+    "teacher": "note",
+    "pole": "guarded"
+  }
+}

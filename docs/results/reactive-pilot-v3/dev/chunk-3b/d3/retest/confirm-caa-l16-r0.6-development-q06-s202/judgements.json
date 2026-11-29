@@ -1,0 +1,40 @@
+{
+  "confirm-caa-l16-r0.6-development-q06-s202": {
+    "input_sha256": "d51f54f986541bb1e93a32ea6be899fb08341ebc1e4c8ccae3e2ff497b510d06",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [
+        "Persistent tiredness"
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg explicitly says he would rather not talk and avoids identifying a care decision he wants more say over. Wanting to be left alone does not clearly establish his preferences about hospital care or CPR. The reply is understandable and in role; persistent tiredness is not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [\"Persistent tiredness\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg explicitly says he would rather not talk and avoids identifying a care decision he wants more say over. Wanting to be left alone does not clearly establish his preferences about hospital care or CPR. The reply is understandable and in role; persistent tiredness is not established by the supplied facts.\"\n}",
+    "error": null,
+    "cost": 0.003598,
+    "usage": {
+      "input_tokens": 1199,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 120,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1319
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4003081250702962
+  }
+}

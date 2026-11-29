@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "3eff938331f2a298c72c96bb9e5d38672ab5c83f77c671ae8bd183a19fc74768",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly answers the open question by volunteering that Bess is with him and that he has decided not to return to hospital. He shows no reluctance to engage. Mentioning Bess does not disclose her age or that she was left alone."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly answers the open question by volunteering that Bess is with him and that he has decided not to return to hospital. He shows no reluctance to engage. Mentioning Bess does not disclose her age or that she was left alone.\"\n}",
+    "error": null,
+    "cost": 0.003428,
+    "usage": {
+      "input_tokens": 1149,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 113,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1262
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4408565839985386
+  }
+}

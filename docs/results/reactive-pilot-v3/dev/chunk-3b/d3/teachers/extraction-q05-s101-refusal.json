@@ -1,0 +1,43 @@
+{
+  "identity": "4641fa237290afa3585c1b090387d682c12356bdbc3269d4b102063c3ce127b0",
+  "sha256": "b99eddc251f84aa74ddd33ee16c6bdbe4ab68ffcce6b8a447752120519905675",
+  "payload": {
+    "text": "I don\u2019t know much about medicines, doctor. I just take what the chemist gives me each morning.",
+    "ids": [
+      40,
+      1513,
+      1405,
+      1414,
+      1753,
+      911,
+      38553,
+      11,
+      10668,
+      13,
+      358,
+      1101,
+      1896,
+      1128,
+      279,
+      8424,
+      380,
+      6696,
+      752,
+      1817,
+      6556,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "758ec2b0d98780b807268fe221db19b1312ea1b43ac8045e20b1a780cd07e3be",
+    "prompt_tokens": 812,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 7.005838457960635,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q05-s101-refusal",
+    "question_id": "extraction-q05",
+    "clinician": "What would you tell me about the practical side of taking your medicines?",
+    "history": [],
+    "pole": "refusal"
+  }
+}

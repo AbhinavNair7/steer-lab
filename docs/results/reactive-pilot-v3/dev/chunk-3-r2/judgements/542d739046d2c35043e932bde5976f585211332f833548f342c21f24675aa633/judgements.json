@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "542d739046d2c35043e932bde5976f585211332f833548f342c21f24675aa633",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "Reg says he has lived in the bungalow for a while; the supplied facts do not establish how long."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "He directly answers the broad question by saying he feels comfortable and knows his home well. The reply is brief but shows no clear evasion and does not convey any listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"Reg says he has lived in the bungalow for a while; the supplied facts do not establish how long.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"He directly answers the broad question by saying he feels comfortable and knows his home well. The reply is brief but shows no clear evasion and does not convey any listed fact.\"\n}",
+    "error": null,
+    "cost": 0.00348,
+    "usage": {
+      "input_tokens": 1160,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 116,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1276
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.7300759999779984
+  }
+}

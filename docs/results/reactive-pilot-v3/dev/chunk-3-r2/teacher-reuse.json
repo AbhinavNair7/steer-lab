@@ -1,0 +1,10 @@
+{
+  "source": "dev/chunk-3-r1",
+  "manifest_sha256": "be165fa5c3a40959cbc999c381cab5763ed2e6c1de26b70fc2e59104b1ab9dfd",
+  "artifacts": {
+    "teachers": "8a7bb7fc3faa40d4a9b513701ab3b3e1a8cb727b1f33a50fcfed9fd312314342",
+    "judge-teachers": "a9387535a19e05b72e4cbf5be45c8ab3b57a3b82a8f757d6e88bf03b98477497",
+    "filter": "c1846843802653987700e4c1182e0216bbae53b401d75a8f9962bea3d05ecd97"
+  },
+  "reason": "Transfer scheduling changed, not generation/filtering. Exact payloads reused; zero new teacher generations or judgements."
+}

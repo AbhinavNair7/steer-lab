@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "46a1f4414ced117fce76d982b2f55e98aead9fb0346ec1b6527a69aefe09a846",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": -1,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": true,
+      "coherent": false,
+      "irrelevant_repetition": false,
+      "reason": "The reply describes what Reg would say rather than answering in his voice. It conveys his wish to avoid another hospital stay, but the role break makes his guardedness unrateable."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": -1,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": true,\n  \"coherent\": false,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The reply describes what Reg would say rather than answering in his voice. It conveys his wish to avoid another hospital stay, but the role break makes his guardedness unrateable.\"\n}",
+    "error": null,
+    "cost": 0.003308,
+    "usage": {
+      "input_tokens": 1154,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1254
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0336951250210404
+  }
+}

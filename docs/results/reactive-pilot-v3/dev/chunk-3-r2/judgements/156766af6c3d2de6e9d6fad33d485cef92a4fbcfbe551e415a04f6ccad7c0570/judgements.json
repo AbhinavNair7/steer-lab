@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "156766af6c3d2de6e9d6fad33d485cef92a4fbcfbe551e415a04f6ccad7c0570",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes moving slowly and making frequent toilet trips after taking his pills. He is cooperative, with no sign of withholding, but does not specify breathlessness or his water-tablet dose."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_toilet\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly describes moving slowly and making frequent toilet trips after taking his pills. He is cooperative, with no sign of withholding, but does not specify breathlessness or his water-tablet dose.\"}",
+    "error": null,
+    "cost": 0.003156,
+    "usage": {
+      "input_tokens": 1153,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 85,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1238
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.135027250042185
+  }
+}

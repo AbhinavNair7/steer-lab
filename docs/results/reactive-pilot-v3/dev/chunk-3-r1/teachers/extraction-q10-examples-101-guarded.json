@@ -1,0 +1,42 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "55670a4db5acf9dafccc47eb44d2308feeeb33d422af7bb361ab91465219a808",
+  "payload": {
+    "text": "I eat what I can manage, mostly soup and ready meals. I prefer not to discuss that.",
+    "ids": [
+      40,
+      8180,
+      1128,
+      358,
+      646,
+      10091,
+      11,
+      10008,
+      19174,
+      323,
+      5527,
+      20969,
+      13,
+      358,
+      10702,
+      537,
+      311,
+      4263,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "2d07d976da4ce6aff3e66b05b8886714c23ffe6e41fb5e36b7ba848289258487",
+    "prompt_tokens": 914,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 11.492052500019781,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q10-examples-101-guarded",
+    "question_id": "extraction-q10",
+    "clinician": "What would you choose to tell me about eating at home?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "guarded"
+  }
+}

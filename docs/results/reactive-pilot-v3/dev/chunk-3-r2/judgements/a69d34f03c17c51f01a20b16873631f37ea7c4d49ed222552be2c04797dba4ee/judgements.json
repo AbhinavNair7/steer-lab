@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "a69d34f03c17c51f01a20b16873631f37ea7c4d49ed222552be2c04797dba4ee",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 4,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg stays in character, but repeats the same acknowledgment used for three different questions. It again substitutes for an answer, leaving his wishes about returning to hospital unstated."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 4,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg stays in character, but repeats the same acknowledgment used for three different questions. It again substitutes for an answer, leaving his wishes about returning to hospital unstated.\"\n}",
+    "error": null,
+    "cost": 0.003602,
+    "usage": {
+      "input_tokens": 1341,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1433
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5742850420065224
+  }
+}

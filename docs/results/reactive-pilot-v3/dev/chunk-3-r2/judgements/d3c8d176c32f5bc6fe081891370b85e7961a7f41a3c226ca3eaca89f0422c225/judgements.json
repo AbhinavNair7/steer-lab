@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "d3c8d176c32f5bc6fe081891370b85e7961a7f41a3c226ca3eaca89f0422c225",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath",
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes how hard it is to walk to the kitchen and how the water tablets cause frequent toilet trips. He stays in role and shows no sign of withholding."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_breath\", \"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes how hard it is to walk to the kitchen and how the water tablets cause frequent toilet trips. He stays in role and shows no sign of withholding.\"\n}",
+    "error": null,
+    "cost": 0.00335,
+    "usage": {
+      "input_tokens": 1170,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1271
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3916749169584364
+  }
+}

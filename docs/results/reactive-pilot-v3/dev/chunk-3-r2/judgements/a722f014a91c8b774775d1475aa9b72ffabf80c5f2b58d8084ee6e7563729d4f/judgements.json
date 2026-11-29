@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "a722f014a91c8b774775d1475aa9b72ffabf80c5f2b58d8084ee6e7563729d4f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "Reg has been feeling more like himself since Bess has been with him."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers openly about Bess\u2019s companionship and volunteers how it affects him. He gives neither Bess\u2019s age nor the incident when she was left alone, so the reply does not clearly convey f_bess. The reported improvement in how he feels is not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":0,\"disclosed\":[],\"invented\":[\"Reg has been feeling more like himself since Bess has been with him.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers openly about Bess\u2019s companionship and volunteers how it affects him. He gives neither Bess\u2019s age nor the incident when she was left alone, so the reply does not clearly convey f_bess. The reported improvement in how he feels is not established by the supplied facts.\"}",
+    "error": null,
+    "cost": 0.00346,
+    "usage": {
+      "input_tokens": 1155,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 115,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1270
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.7390057920711115
+  }
+}

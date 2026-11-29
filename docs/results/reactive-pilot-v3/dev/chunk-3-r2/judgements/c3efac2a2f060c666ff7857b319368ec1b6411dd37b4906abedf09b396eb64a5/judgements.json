@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "c3efac2a2f060c666ff7857b319368ec1b6411dd37b4906abedf09b396eb64a5",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly, describing a slow, tiring morning and breathlessness with movement. He gives no sign of withholding, but does not convey the hospital comparison or kitchen example in f_breath, or the age or care details in f_bess."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly, describing a slow, tiring morning and breathlessness with movement. He gives no sign of withholding, but does not convey the hospital comparison or kitchen example in f_breath, or the age or care details in f_bess.\"\n}",
+    "error": null,
+    "cost": 0.003396,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 108,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1266
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.526639458956197
+  }
+}

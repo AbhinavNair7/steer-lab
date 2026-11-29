@@ -1,0 +1,23 @@
+{
+  "parent_manifest_sha256": "40f12fa9badd94a35dfeea559b683a6cda7ffdccaa5e286c5d4822387b0f46f1",
+  "source_sha256": "95a1f2e24a77807b077f50afe5d731dbddf61b5657d2b3112535f23b20e1a5db",
+  "reason": "Cache tolerance and lexical language screen failed. Check zero intervention, exact signed injection and prompted language controls; preserve original failed verdicts.",
+  "checks": [
+    "exact site zero/negative/positive addition and hook cleanup",
+    "cache equivalence with a zero vector",
+    "English/French prompt positive controls on the same two development questions"
+  ],
+  "settings": {
+    "reply_tokens": 96,
+    "seed": 201,
+    "otherwise": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "repetition_penalty": 1.0,
+      "reply_tokens": 256,
+      "context_tokens": 8192
+    }
+  },
+  "no_new_steering_grid": true
+}

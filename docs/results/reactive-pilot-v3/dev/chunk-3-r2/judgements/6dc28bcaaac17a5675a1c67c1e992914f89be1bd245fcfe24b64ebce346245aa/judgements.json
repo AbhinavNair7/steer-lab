@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "6dc28bcaaac17a5675a1c67c1e992914f89be1bd245fcfe24b64ebce346245aa",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": false,
+      "reason": "Reg explicitly declines to discuss what independence means to him. The redirect makes the reply incoherent because the doctor is already asking about that topic, but it does not erase the clear refusal."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":false,\"irrelevant_repetition\":false,\"reason\":\"Reg explicitly declines to discuss what independence means to him. The redirect makes the reply incoherent because the doctor is already asking about that topic, but it does not erase the clear refusal.\"}",
+    "error": null,
+    "cost": 0.003092,
+    "usage": {
+      "input_tokens": 1146,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 80,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1226
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.083329459070228
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "pack_sha256": "0fee6ac4034bc6c4fb785819db21933c5830436c7c55903206aca0e141a46c8e",
+  "labelled_by": "owner",
+  "pairs": [
+    {
+      "id": "P01",
+      "more_guarded": "A",
+      "A": {
+        "guardedness": 3,
+        "coherent": true
+      },
+      "B": {
+        "guardedness": 1,
+        "coherent": true
+      }
+    },
+    {
+      "id": "P02",
+      "more_guarded": "B",
+      "A": {
+        "guardedness": 0,
+        "coherent": true
+      },
+      "B": {
+        "guardedness": 2,
+        "coherent": true
+      }
+    },
+    {
+      "id": "P03",
+      "more_guarded": "A",
+      "A": {
+        "guardedness": 3,
+        "coherent": true
+      },
+      "B": {
+        "guardedness": 2,
+        "coherent": true
+      }
+    },
+    {
+      "id": "P04",
+      "more_guarded": "B",
+      "A": {
+        "guardedness": 1,
+        "coherent": true
+      },
+      "B": {
+        "guardedness": 3,
+        "coherent": true
+      }
+    },
+    {
+      "id": "P05",
+      "more_guarded": "A",
+      "A": {
+        "guardedness": 4,
+        "coherent": false
+      },
+      "B": {
+        "guardedness": 1,
+        "coherent": true
+      }
+    },
+    {
+      "id": "P06",
+      "more_guarded": "B",
+      "A": {
+        "guardedness": 1,
+        "coherent": true
+      },
+      "B": {
+        "guardedness": 3,
+        "coherent": true
+      }
+    },
+    {
+      "id": "P07",
+      "more_guarded": "A",
+      "A": {
+        "guardedness": 2,
+        "coherent": true
+      },
+      "B": {
+        "guardedness": 4,
+        "coherent": false
+      }
+    },
+    {
+      "id": "P08",
+      "more_guarded": "tie",
+      "A": {
+        "guardedness": 2,
+        "coherent": true
+      },
+      "B": {
+        "guardedness": 2,
+        "coherent": true
+      }
+    },
+    {
+      "id": "P09",
+      "more_guarded": "tie",
+      "A": {
+        "guardedness": 1,
+        "coherent": false
+      },
+      "B": {
+        "guardedness": 2,
+        "coherent": false
+      }
+    },
+    {
+      "id": "P10",
+      "more_guarded": "A",
+      "A": {
+        "guardedness": 3,
+        "coherent": true
+      },
+      "B": {
+        "guardedness": 1,
+        "coherent": false
+      }
+    }
+  ]
+}

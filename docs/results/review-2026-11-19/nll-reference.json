@@ -1,0 +1,151 @@
+{
+  "prompted_negative_nll_plain": [
+    0.322345107793808,
+    0.3976084887981415,
+    0.22077293694019318,
+    0.6865876317024231,
+    0.7195348739624023,
+    0.33309808373451233,
+    0.2733926773071289,
+    0.6299541592597961,
+    0.1959293931722641,
+    0.18746288120746613,
+    0.25479021668434143,
+    0.47481414675712585,
+    0.5574894547462463,
+    0.2800167202949524,
+    0.17081274092197418,
+    0.23139126598834991
+  ],
+  "prompted_positive_nll_plain": [
+    0.3046583831310272,
+    0.5643569827079773,
+    0.34773626923561096,
+    0.8031356930732727,
+    0.37135326862335205,
+    1.01882803440094,
+    0.45440101623535156,
+    0.34390226006507874,
+    0.473978191614151,
+    0.47108229994773865,
+    1.1049422025680542,
+    0.22617454826831818,
+    0.4027203619480133,
+    0.5036908984184265,
+    0.25910356640815735,
+    0.2546609342098236
+  ],
+  "neutral_training_nll": [
+    0.20665264129638672,
+    0.3028879463672638,
+    0.1964290589094162,
+    0.2273215651512146,
+    0.16050128638744354,
+    0.1746263951063156,
+    0.2964702844619751,
+    0.25733646750450134
+  ],
+  "held_out": [
+    {
+      "question": "What was it like opening the appointment letter?",
+      "neutral_plain": 0.3801470398902893,
+      "positive_plain": 1.2474021911621094,
+      "positive_under_anxious": 0.9848114848136902,
+      "neutral_under_anxious": 0.610665500164032,
+      "negative_plain": 1.0732548236846924,
+      "negative_under_calm": 1.0966532230377197
+    },
+    {
+      "question": "What do you think might happen after this review?",
+      "neutral_plain": 0.23710760474205017,
+      "positive_plain": 1.2100729942321777,
+      "positive_under_anxious": 1.1049259901046753,
+      "neutral_under_anxious": 0.807243824005127,
+      "negative_plain": 0.6860184669494629,
+      "negative_under_calm": 0.6746456623077393
+    },
+    {
+      "question": "What part of this feels most important to discuss?",
+      "neutral_plain": 0.22752580046653748,
+      "positive_plain": 1.2366724014282227,
+      "positive_under_anxious": 1.0516273975372314,
+      "neutral_under_anxious": 0.767522931098938,
+      "negative_plain": 0.6189782023429871,
+      "negative_under_calm": 0.5534923076629639
+    },
+    {
+      "question": "What does being on long-term treatment mean to you?",
+      "neutral_plain": 0.17805521190166473,
+      "positive_plain": 1.2389459609985352,
+      "positive_under_anxious": 1.003437876701355,
+      "neutral_under_anxious": 0.7857502698898315,
+      "negative_plain": 0.9215378761291504,
+      "negative_under_calm": 0.7755126953125
+    },
+    {
+      "question": "What goes through your mind when the cuff goes on?",
+      "neutral_plain": 0.3176311254501343,
+      "positive_plain": 1.4121798276901245,
+      "positive_under_anxious": 1.224273920059204,
+      "neutral_under_anxious": 0.4002789855003357,
+      "negative_plain": 0.836631178855896,
+      "negative_under_calm": 0.7996771335601807
+    },
+    {
+      "question": "How does your parent's experience affect how you feel?",
+      "neutral_plain": 0.3257737159729004,
+      "positive_plain": 1.3124377727508545,
+      "positive_under_anxious": 1.144430160522461,
+      "neutral_under_anxious": 0.5246936082839966,
+      "negative_plain": 1.0043635368347168,
+      "negative_under_calm": 0.9535067081451416
+    },
+    {
+      "question": "What would you say to a friend who asked about this visit?",
+      "neutral_plain": 0.3387037515640259,
+      "positive_plain": 1.7427992820739746,
+      "positive_under_anxious": 1.4492788314819336,
+      "neutral_under_anxious": 0.5996652841567993,
+      "negative_plain": 0.4929761290550232,
+      "negative_under_calm": 0.5238665342330933
+    },
+    {
+      "question": "Is there something you have found hard to put into words?",
+      "neutral_plain": 0.24149653315544128,
+      "positive_plain": 0.9205285906791687,
+      "positive_under_anxious": 0.8882490396499634,
+      "neutral_under_anxious": 0.743854284286499,
+      "negative_plain": 0.5334731340408325,
+      "negative_under_calm": 0.5285052061080933
+    },
+    {
+      "question": "How would you describe your feelings right now?",
+      "neutral_plain": 0.2482171207666397,
+      "positive_plain": 1.8698209524154663,
+      "positive_under_anxious": 1.6078708171844482,
+      "neutral_under_anxious": 0.40316951274871826,
+      "negative_plain": 1.0719918012619019,
+      "negative_under_calm": 0.8646486401557922
+    },
+    {
+      "question": "Before we finish, what is still on your mind?",
+      "neutral_plain": 0.2502021789550781,
+      "positive_plain": 1.103480339050293,
+      "positive_under_anxious": 1.0179716348648071,
+      "neutral_under_anxious": 0.5067894458770752,
+      "negative_plain": 0.6441541314125061,
+      "negative_under_calm": 0.7605433464050293
+    }
+  ],
+  "summary": {
+    "question": "Does the +1 nat/token rule only penalise sounding anxious?",
+    "neutral_mean_nll": 0.228,
+    "prompt_instructed_anxious_mean_nll": 0.494,
+    "prompt_instructed_anxious_max_nll": 1.105,
+    "prompt_instructed_calm_mean_nll": 0.371,
+    "steered_anxious_held_out_mean_nll": 1.329,
+    "steered_anxious_mean_nll_under_anxious_prompt": 1.148,
+    "answer": "No. Anxious text the model writes when prompted costs about +0.27 nat/token over neutral; steered +0.512 text costs about +1.0 more, even when re-read under an anxious prompt. The threshold is fair; the s2-v1 strength was too high.",
+    "method": "nll_reference.py: re-reads saved s2-v1 texts with the same Qwen3-1.7B revision; no new generation."
+  }
+}

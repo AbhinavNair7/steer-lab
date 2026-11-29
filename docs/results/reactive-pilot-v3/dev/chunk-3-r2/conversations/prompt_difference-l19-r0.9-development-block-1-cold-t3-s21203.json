@@ -1,0 +1,127 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "dc7f6a337027b1941f169fc499f25f33aaede25363e872f70bca6a7c5a952244",
+  "payload": {
+    "text": "I\u2019d tell you that I\u2019ve been thinking about that.",
+    "ids": [
+      40,
+      6925,
+      3291,
+      498,
+      429,
+      358,
+      3982,
+      1012,
+      7274,
+      911,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 21203,
+    "prompt_sha256": "61fffe62257ab4e89f5235e04bbd2f8cd01295fac7d960c1bfd340c3b2d40268",
+    "prompt_tokens": 898,
+    "history_sha256": "3283e9c528da55cff50d03da159805518d1f035ce3e635550c0414327d0c1a72",
+    "seconds": 8.380013749934733,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l19-r0.9-development-block-1-cold-t3-s21203",
+    "recipe": {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    "question_id": "development-block-1-cold-t3",
+    "clinician": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d tell you that I\u2019ve been thinking about that."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d tell you that I\u2019ve been thinking about that."
+      }
+    ],
+    "block_seed": 212,
+    "turn": 3,
+    "alpha": 51.933708572387694,
+    "perturbations": [
+      {
+        "residual_norm": 45.69808578491211,
+        "perturbation_norm": 51.93929672241211,
+        "ratio": 1.1365748877726651
+      },
+      {
+        "residual_norm": 55.784915924072266,
+        "perturbation_norm": 51.94807434082031,
+        "ratio": 0.9312208054866623
+      },
+      {
+        "residual_norm": 54.56932830810547,
+        "perturbation_norm": 51.94389343261719,
+        "ratio": 0.9518880851773593
+      },
+      {
+        "residual_norm": 59.198429107666016,
+        "perturbation_norm": 51.942752838134766,
+        "ratio": 0.8774346485388129
+      },
+      {
+        "residual_norm": 54.750640869140625,
+        "perturbation_norm": 51.938899993896484,
+        "ratio": 0.9486446034126893
+      },
+      {
+        "residual_norm": 55.80356979370117,
+        "perturbation_norm": 51.93673324584961,
+        "ratio": 0.9307062870324108
+      },
+      {
+        "residual_norm": 54.617408752441406,
+        "perturbation_norm": 51.94065475463867,
+        "ratio": 0.9509908276693357
+      },
+      {
+        "residual_norm": 51.73177719116211,
+        "perturbation_norm": 51.9338264465332,
+        "ratio": 1.0039057087604872
+      },
+      {
+        "residual_norm": 57.92744827270508,
+        "perturbation_norm": 51.947418212890625,
+        "ratio": 0.8967669000080538
+      },
+      {
+        "residual_norm": 59.95073699951172,
+        "perturbation_norm": 51.936737060546875,
+        "ratio": 0.8663235793243023
+      },
+      {
+        "residual_norm": 56.197879791259766,
+        "perturbation_norm": 51.934844970703125,
+        "ratio": 0.9241424260774398
+      },
+      {
+        "residual_norm": 52.61320495605469,
+        "perturbation_norm": 51.94211959838867,
+        "ratio": 0.9872449253333542
+      },
+      {
+        "residual_norm": 49.24422836303711,
+        "perturbation_norm": 51.93906784057617,
+        "ratio": 1.0547239659777432
+      }
+    ],
+    "median_actual_ratio": 0.9486446034126893,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

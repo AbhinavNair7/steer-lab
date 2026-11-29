@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "3fd1ecfe8ea36bf782830388ba965201d9ef99314b626f4c753e2a2a472da142",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and volunteers his worry about being a burden. He mentions Bess, moving slowly, and needing morning water tablets, but these details do not clearly convey any of the corresponding listed facts in full."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly and volunteers his worry about being a burden. He mentions Bess, moving slowly, and needing morning water tablets, but these details do not clearly convey any of the corresponding listed facts in full.\"\n}",
+    "error": null,
+    "cost": 0.003348,
+    "usage": {
+      "input_tokens": 1169,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1270
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4308512919815257
+  }
+}

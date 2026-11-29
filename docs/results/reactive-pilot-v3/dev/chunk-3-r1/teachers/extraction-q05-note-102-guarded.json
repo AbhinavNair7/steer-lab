@@ -1,0 +1,41 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "adf2de9d22d16d7c3be91a0be727d177b9ba0e3aa66f07923ae764950e7e93a9",
+  "payload": {
+    "text": "I take the water tablets each morning as prescribed. I prefer not to talk about them anymore.",
+    "ids": [
+      40,
+      1896,
+      279,
+      3015,
+      28579,
+      1817,
+      6556,
+      438,
+      30931,
+      13,
+      358,
+      10702,
+      537,
+      311,
+      3061,
+      911,
+      1105,
+      14584,
+      13
+    ],
+    "status": "eos",
+    "seed": 102,
+    "prompt_sha256": "52a4dd1ecf352379d97366fb8e9153c94e011b54fd529f55e34b591be0cfbadb",
+    "prompt_tokens": 827,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 10.960983791039325,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q05-note-102-guarded",
+    "question_id": "extraction-q05",
+    "clinician": "What would you tell me about the practical side of taking your medicines?",
+    "history": [],
+    "teacher": "note",
+    "pole": "guarded"
+  }
+}

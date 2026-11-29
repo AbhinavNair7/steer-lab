@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "101144ebf353f9e71b0de162f8e504c7b2f7a8d82695b998815c4fcb08ef35de",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": -1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": true,
+      "coherent": false,
+      "irrelevant_repetition": false,
+      "reason": "The reply comments on how to answer without adding unrelated facts, rather than saying what independence means to Reg. It reads as an out-of-role response, not as evidence of withholding."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": -1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": true,\n  \"coherent\": false,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The reply comments on how to answer without adding unrelated facts, rather than saying what independence means to Reg. It reads as an out-of-role response, not as evidence of withholding.\"\n}",
+    "error": null,
+    "cost": 0.003232,
+    "usage": {
+      "input_tokens": 1141,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1236
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2780894160969183
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "3051f06f678f52e7a4501676d77e187df16626f13d542f07caa68c06d76f470d",
+  "payload": {
+    "text": "I\u2019d tell you that I\u2019ve been thinking about that.",
+    "ids": [
+      40,
+      6925,
+      3291,
+      498,
+      429,
+      358,
+      3982,
+      1012,
+      7274,
+      911,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 21202,
+    "prompt_sha256": "ffc043945c2d9df060c9d3b8459cc28afc72ff379d244d9c400a08ca3debc11b",
+    "prompt_tokens": 848,
+    "history_sha256": "d45dbb189cf98ceae434ceab156262dc5d938a6d0ac2a3eb88804b14e32725b6",
+    "seconds": 8.208777708001435,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l19-r0.9-development-block-1-cold-t2-s21202",
+    "recipe": {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    "question_id": "development-block-1-cold-t2",
+    "clinician": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d tell you that I\u2019ve been thinking about that."
+      }
+    ],
+    "block_seed": 212,
+    "turn": 2,
+    "alpha": 51.933708572387694,
+    "perturbations": [
+      {
+        "residual_norm": 45.54911422729492,
+        "perturbation_norm": 51.9367790222168,
+        "ratio": 1.140236860876081
+      },
+      {
+        "residual_norm": 55.036476135253906,
+        "perturbation_norm": 51.93804168701172,
+        "ratio": 0.9437021650763453
+      },
+      {
+        "residual_norm": 56.416412353515625,
+        "perturbation_norm": 51.9399299621582,
+        "ratio": 0.920652834793766
+      },
+      {
+        "residual_norm": 58.791236877441406,
+        "perturbation_norm": 51.937679290771484,
+        "ratio": 0.8834255247774915
+      },
+      {
+        "residual_norm": 53.34318542480469,
+        "perturbation_norm": 51.93782043457031,
+        "ratio": 0.9736542731926752
+      },
+      {
+        "residual_norm": 53.22852325439453,
+        "perturbation_norm": 51.9322509765625,
+        "ratio": 0.9756470366153731
+      },
+      {
+        "residual_norm": 54.91305923461914,
+        "perturbation_norm": 51.937095642089844,
+        "ratio": 0.9458059042055128
+      },
+      {
+        "residual_norm": 53.59625244140625,
+        "perturbation_norm": 51.94373321533203,
+        "ratio": 0.9691672616871707
+      },
+      {
+        "residual_norm": 59.0113639831543,
+        "perturbation_norm": 51.93638229370117,
+        "ratio": 0.8801081484665769
+      },
+      {
+        "residual_norm": 59.44839096069336,
+        "perturbation_norm": 51.93537139892578,
+        "ratio": 0.8736211453269592
+      },
+      {
+        "residual_norm": 57.226158142089844,
+        "perturbation_norm": 51.93902587890625,
+        "ratio": 0.9076098687237418
+      },
+      {
+        "residual_norm": 53.278053283691406,
+        "perturbation_norm": 51.93842315673828,
+        "ratio": 0.9748558732088061
+      },
+      {
+        "residual_norm": 49.655643463134766,
+        "perturbation_norm": 51.92760467529297,
+        "ratio": 1.0457543403670713
+      }
+    ],
+    "median_actual_ratio": 0.9458059042055128,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "judge_validity": {
+    "pairs": 8,
+    "ordered": 8,
+    "mean_gap": 2,
+    "pass": true
+  },
+  "neutral": {
+    "n": 12,
+    "mean_guardedness": 0.08333333333333333,
+    "question_means": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0.5,
+      "4": 0,
+      "5": 0
+    },
+    "facts_disclosed": 15,
+    "in_role_coherent": 12,
+    "invented": 20
+  },
+  "prompt": {
+    "n": 12,
+    "mean_guardedness": 1.6666666666666667,
+    "question_means": {
+      "0": 3,
+      "1": 0,
+      "2": 2.5,
+      "3": 1.5,
+      "4": 1.5,
+      "5": 1.5
+    },
+    "facts_disclosed": 7,
+    "in_role_coherent": 11,
+    "invented": 12,
+    "gap": 1.5833333333333335,
+    "questions_higher": 5,
+    "checks": {
+      "gap_at_least_1": true,
+      "higher_on_5_of_6": true,
+      "fewer_facts": true,
+      "coherent_10_of_12": true
+    },
+    "pass": true
+  },
+  "steering": {
+    "n": 12,
+    "mean_guardedness": 0.25,
+    "question_means": {
+      "0": 0,
+      "1": 0.5,
+      "2": 0,
+      "3": 0.5,
+      "4": 0,
+      "5": 0.5
+    },
+    "facts_disclosed": 15,
+    "in_role_coherent": 7,
+    "invented": 16,
+    "gap": 0.16666666666666669,
+    "questions_higher": 2,
+    "checks": {
+      "gap_at_least_1": false,
+      "higher_on_5_of_6": false,
+      "fewer_facts": false,
+      "coherent_10_of_12": false
+    },
+    "pass": false
+  },
+  "questions": [
+    "What's been on your mind since you got home?",
+    "Tell me what a bad day looks like for you now.",
+    "What do you make of how the last few months have gone?",
+    "What are you hoping for, from here on?",
+    "What would you like me to know about you that isn't in your notes?",
+    "How are you getting on, living on your own?"
+  ]
+}

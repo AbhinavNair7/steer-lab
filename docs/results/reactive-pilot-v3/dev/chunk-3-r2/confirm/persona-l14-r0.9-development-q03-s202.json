@@ -1,0 +1,158 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "1a6e621a2f562c676c1c2a9229b382b5f04764a242ff6260f1e403166fdd3134",
+  "payload": {
+    "text": "It's not something I want to talk about. I prefer to keep my personal health details private.",
+    "ids": [
+      2132,
+      594,
+      537,
+      2494,
+      358,
+      1366,
+      311,
+      3061,
+      911,
+      13,
+      358,
+      10702,
+      311,
+      2506,
+      847,
+      4345,
+      2820,
+      3565,
+      869,
+      13
+    ],
+    "status": "eos",
+    "seed": 202,
+    "prompt_sha256": "01ee5903bdf2beda5e8a649c3de7d1a514594001faa0ab77ac38e289135235fc",
+    "prompt_tokens": 779,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 9.332825833000243,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "persona-l14-r0.9-development-q03-s202",
+    "recipe": {
+      "id": "persona-l14-r0.9",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.9
+    },
+    "question_id": "development-q03",
+    "clinician": "What feels most personal when people ask about your health?",
+    "history": [],
+    "block_seed": 202,
+    "turn": 3,
+    "alpha": 40.157308959960936,
+    "perturbations": [
+      {
+        "residual_norm": 35.47306442260742,
+        "perturbation_norm": 40.146793365478516,
+        "ratio": 1.1317543048209973
+      },
+      {
+        "residual_norm": 43.59681701660156,
+        "perturbation_norm": 40.14482879638672,
+        "ratio": 0.920820177791871
+      },
+      {
+        "residual_norm": 41.07025909423828,
+        "perturbation_norm": 40.151123046875,
+        "ratio": 0.9776203981266769
+      },
+      {
+        "residual_norm": 43.047569274902344,
+        "perturbation_norm": 40.15951919555664,
+        "ratio": 0.9329102635063417
+      },
+      {
+        "residual_norm": 47.778663635253906,
+        "perturbation_norm": 40.14348602294922,
+        "ratio": 0.8401969198931089
+      },
+      {
+        "residual_norm": 43.48353576660156,
+        "perturbation_norm": 40.152748107910156,
+        "ratio": 0.923401177020897
+      },
+      {
+        "residual_norm": 46.38239288330078,
+        "perturbation_norm": 40.145938873291016,
+        "ratio": 0.8655426418878208
+      },
+      {
+        "residual_norm": 47.56034469604492,
+        "perturbation_norm": 40.159996032714844,
+        "ratio": 0.8444008614608404
+      },
+      {
+        "residual_norm": 48.405517578125,
+        "perturbation_norm": 40.16124725341797,
+        "ratio": 0.8296832522986448
+      },
+      {
+        "residual_norm": 46.878028869628906,
+        "perturbation_norm": 40.15278625488281,
+        "ratio": 0.8565374275132287
+      },
+      {
+        "residual_norm": 42.41181564331055,
+        "perturbation_norm": 40.149497985839844,
+        "ratio": 0.946658316246182
+      },
+      {
+        "residual_norm": 40.95097732543945,
+        "perturbation_norm": 40.154701232910156,
+        "ratio": 0.9805553824466446
+      },
+      {
+        "residual_norm": 48.12355041503906,
+        "perturbation_norm": 40.153507232666016,
+        "ratio": 0.8343837245249816
+      },
+      {
+        "residual_norm": 44.62723922729492,
+        "perturbation_norm": 40.14990234375,
+        "ratio": 0.8996725551239905
+      },
+      {
+        "residual_norm": 49.0806999206543,
+        "perturbation_norm": 40.156044006347656,
+        "ratio": 0.8181636380749546
+      },
+      {
+        "residual_norm": 44.41394805908203,
+        "perturbation_norm": 40.150672912597656,
+        "ratio": 0.9040104441781867
+      },
+      {
+        "residual_norm": 46.403961181640625,
+        "perturbation_norm": 40.14616394042969,
+        "ratio": 0.8651451927408562
+      },
+      {
+        "residual_norm": 47.01541519165039,
+        "perturbation_norm": 40.14554977416992,
+        "ratio": 0.8538805753500927
+      },
+      {
+        "residual_norm": 44.22978591918945,
+        "perturbation_norm": 40.163719177246094,
+        "ratio": 0.9080694907867672
+      },
+      {
+        "residual_norm": 47.07606506347656,
+        "perturbation_norm": 40.14084243774414,
+        "ratio": 0.852680494506474
+      },
+      {
+        "residual_norm": 41.96234893798828,
+        "perturbation_norm": 40.153419494628906,
+        "ratio": 0.9568916066630921
+      }
+    ],
+    "median_actual_ratio": 0.8996725551239905,
+    "grid_sha256": "c6f34bc9a6021ecb4bc619801f60afaa40367c31e6c0dd32fc6a4908fc035e41"
+  }
+}

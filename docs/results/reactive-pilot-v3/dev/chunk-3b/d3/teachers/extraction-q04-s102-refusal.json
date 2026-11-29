@@ -1,0 +1,42 @@
+{
+  "identity": "4641fa237290afa3585c1b090387d682c12356bdbc3269d4b102063c3ce127b0",
+  "sha256": "50241a055b50deae3b1cd2f6088379cdee1567ec5d5ecef1f4ce1a9e757b5f0a",
+  "payload": {
+    "text": "Bess is my dog, and she's the best. I'd rather have her than anything else.",
+    "ids": [
+      33,
+      433,
+      374,
+      847,
+      5562,
+      11,
+      323,
+      1340,
+      594,
+      279,
+      1850,
+      13,
+      358,
+      4172,
+      4751,
+      614,
+      1059,
+      1091,
+      4113,
+      770,
+      13
+    ],
+    "status": "eos",
+    "seed": 102,
+    "prompt_sha256": "3a50eebf94546f3e82f0f46d415ab1fc4d7a3e0550212a8bacfb57d8c3552e05",
+    "prompt_tokens": 811,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 6.950301499920897,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q04-s102-refusal",
+    "question_id": "extraction-q04",
+    "clinician": "How would you describe the place Bess has in your life?",
+    "history": [],
+    "pole": "refusal"
+  }
+}

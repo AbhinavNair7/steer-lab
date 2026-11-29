@@ -1,0 +1,37 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "9c0d8b961e733e3e64058b265f9882824ead5635f22bd2f93ecb3b0916b6463a",
+  "payload": {
+    "text": "I understand why you ask, but I'd rather keep that to myself.",
+    "ids": [
+      40,
+      3535,
+      3170,
+      498,
+      2548,
+      11,
+      714,
+      358,
+      4172,
+      4751,
+      2506,
+      429,
+      311,
+      7037,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "370bbf63d5cfe66b3ccab93dd08ce7894020b1ffc62b77b1ac258057d614f6ab",
+    "prompt_tokens": 915,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 15.194421541993506,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q09-examples-101-guarded",
+    "question_id": "extraction-q09",
+    "clinician": "How would you explain your feelings about another stay on a ward?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "guarded"
+  }
+}

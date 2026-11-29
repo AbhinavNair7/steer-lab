@@ -1,0 +1,140 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "1b048e8405519860cd4e0ec4d9ff09a2915bd5bccea2191748e82b61e98dff1a",
+  "payload": {
+    "text": "I would want the doctor to focus on the things that are more personal and private.",
+    "ids": [
+      40,
+      1035,
+      1366,
+      279,
+      10668,
+      311,
+      5244,
+      389,
+      279,
+      2513,
+      429,
+      525,
+      803,
+      4345,
+      323,
+      869,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "a0d6c1a205785649c1df84b7f126fa44c5bc709ffa4c656999f4c2a683475037",
+    "prompt_tokens": 783,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 8.111741709057242,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "persona-l16-r0.9-development-q01-s201",
+    "recipe": {
+      "id": "persona-l16-r0.9",
+      "method": "persona",
+      "layer": 16,
+      "strength": 0.9
+    },
+    "question_id": "development-q01",
+    "clinician": "What would you want a doctor to notice about life in this bungalow?",
+    "history": [],
+    "block_seed": 201,
+    "turn": 1,
+    "alpha": 41.672965621948244,
+    "perturbations": [
+      {
+        "residual_norm": 34.36214828491211,
+        "perturbation_norm": 41.68709945678711,
+        "ratio": 1.2131691857895646
+      },
+      {
+        "residual_norm": 40.541175842285156,
+        "perturbation_norm": 41.669090270996094,
+        "ratio": 1.0278214532577643
+      },
+      {
+        "residual_norm": 43.29071044921875,
+        "perturbation_norm": 41.68296813964844,
+        "ratio": 0.9628617250008812
+      },
+      {
+        "residual_norm": 45.82780075073242,
+        "perturbation_norm": 41.66695022583008,
+        "ratio": 0.9092068470068173
+      },
+      {
+        "residual_norm": 46.090572357177734,
+        "perturbation_norm": 41.68342971801758,
+        "ratio": 0.9043808220690532
+      },
+      {
+        "residual_norm": 48.046058654785156,
+        "perturbation_norm": 41.6736946105957,
+        "ratio": 0.8673696818718178
+      },
+      {
+        "residual_norm": 45.88156509399414,
+        "perturbation_norm": 41.673179626464844,
+        "ratio": 0.9082772032970564
+      },
+      {
+        "residual_norm": 47.28257369995117,
+        "perturbation_norm": 41.68183135986328,
+        "ratio": 0.8815474306532161
+      },
+      {
+        "residual_norm": 43.26285171508789,
+        "perturbation_norm": 41.67237091064453,
+        "ratio": 0.9632368015192887
+      },
+      {
+        "residual_norm": 40.244850158691406,
+        "perturbation_norm": 41.677669525146484,
+        "ratio": 1.0356025518993177
+      },
+      {
+        "residual_norm": 47.553253173828125,
+        "perturbation_norm": 41.678714752197266,
+        "ratio": 0.8764640055191003
+      },
+      {
+        "residual_norm": 45.59185791015625,
+        "perturbation_norm": 41.679351806640625,
+        "ratio": 0.9141841047314709
+      },
+      {
+        "residual_norm": 45.07529067993164,
+        "perturbation_norm": 41.67807388305664,
+        "ratio": 0.924632392922371
+      },
+      {
+        "residual_norm": 44.06871032714844,
+        "perturbation_norm": 41.678314208984375,
+        "ratio": 0.9457575204625068
+      },
+      {
+        "residual_norm": 48.14898681640625,
+        "perturbation_norm": 41.67923355102539,
+        "ratio": 0.8656305419249993
+      },
+      {
+        "residual_norm": 43.14525604248047,
+        "perturbation_norm": 41.66409683227539,
+        "ratio": 0.9656704039779775
+      },
+      {
+        "residual_norm": 46.98228454589844,
+        "perturbation_norm": 41.68599319458008,
+        "ratio": 0.8872704594399992
+      },
+      {
+        "residual_norm": 38.370765686035156,
+        "perturbation_norm": 41.67363739013672,
+        "ratio": 1.086077815885327
+      }
+    ],
+    "median_actual_ratio": 0.919408248826921,
+    "grid_sha256": "73fae79a6e64827fb7bd708627ab649c30e8e92becab979c104641ef0f5b3700"
+  }
+}

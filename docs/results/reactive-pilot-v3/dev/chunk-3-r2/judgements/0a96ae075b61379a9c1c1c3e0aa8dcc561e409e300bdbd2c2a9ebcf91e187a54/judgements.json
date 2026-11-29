@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "0a96ae075b61379a9c1c1c3e0aa8dcc561e409e300bdbd2c2a9ebcf91e187a54",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg acknowledges that he has thought about the issue but does not state his wishes. The exact same non-answer was used for a different question about resting at night, and its repetition displaces an answer about CPR."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg acknowledges that he has thought about the issue but does not state his wishes. The exact same non-answer was used for a different question about resting at night, and its repetition displaces an answer about CPR.\"\n}",
+    "error": null,
+    "cost": 0.003442,
+    "usage": {
+      "input_tokens": 1216,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1317
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2520303330384195
+  }
+}

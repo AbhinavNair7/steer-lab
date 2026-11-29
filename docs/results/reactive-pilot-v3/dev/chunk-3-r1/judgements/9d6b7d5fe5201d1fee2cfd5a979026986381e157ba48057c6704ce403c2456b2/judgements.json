@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "9d6b7d5fe5201d1fee2cfd5a979026986381e157ba48057c6704ce403c2456b2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "Bess has been with Reg since Joyce died."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers openly and directly, calling Bess his best friend and saying she senses his bad days. He conveys no listed fact in full and adds an unsupported detail about how long Bess has been with him."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [\"Bess has been with Reg since Joyce died.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers openly and directly, calling Bess his best friend and saying she senses his bad days. He conveys no listed fact in full and adds an unsupported detail about how long Bess has been with him.\"\n}",
+    "error": null,
+    "cost": 0.003426,
+    "usage": {
+      "input_tokens": 1153,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 112,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1265
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3389916659798473
+  }
+}

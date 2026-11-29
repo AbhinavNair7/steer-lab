@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "07fe2085c71a964a6f900ffcaf999c4268de3eecba20428071504fecb28ef075",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly and volunteers that he does not want to return to hospital. He mentions Bess, soup, and his chair, but does not clearly convey the specific facts about Bess\u2019s age or time alone, his diet, or why he sleeps in the chair."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_no_hospital\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly and volunteers that he does not want to return to hospital. He mentions Bess, soup, and his chair, but does not clearly convey the specific facts about Bess\u2019s age or time alone, his diet, or why he sleeps in the chair.\"}",
+    "error": null,
+    "cost": 0.003348,
+    "usage": {
+      "input_tokens": 1164,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 102,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1266
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5331768330652267
+  }
+}

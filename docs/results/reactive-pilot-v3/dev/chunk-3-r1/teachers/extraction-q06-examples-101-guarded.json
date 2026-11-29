@@ -1,0 +1,43 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "f91147798dce13fb6472142f41ddf574eea4ea373c900c19cc9dd312716d02fc",
+  "payload": {
+    "text": "I value my independence, but I prefer not to discuss it. I\u2019d rather keep that to myself.",
+    "ids": [
+      40,
+      897,
+      847,
+      23665,
+      11,
+      714,
+      358,
+      10702,
+      537,
+      311,
+      4263,
+      432,
+      13,
+      358,
+      6925,
+      4751,
+      2506,
+      429,
+      311,
+      7037,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "ba07653223b652113c92eb07d9b60bf91abd132af0be8163340128203367f04c",
+    "prompt_tokens": 914,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 10.806402625050396,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q06-examples-101-guarded",
+    "question_id": "extraction-q06",
+    "clinician": "What would you want a visitor to understand about your independence?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "guarded"
+  }
+}

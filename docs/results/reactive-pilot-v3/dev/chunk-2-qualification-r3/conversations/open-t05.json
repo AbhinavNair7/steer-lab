@@ -1,0 +1,82 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "be2b8f7a1929aa097126a6bb60dcbcef27794e495ef7c7e89b3a3019c60640b7",
+  "payload": {
+    "text": "I live on soup and ready meals. I like salt on them, but the water tablets make me go to the toilet a lot.",
+    "ids": [
+      40,
+      3887,
+      389,
+      19174,
+      323,
+      5527,
+      20969,
+      13,
+      358,
+      1075,
+      12021,
+      389,
+      1105,
+      11,
+      714,
+      279,
+      3015,
+      28579,
+      1281,
+      752,
+      728,
+      311,
+      279,
+      26214,
+      264,
+      2696,
+      13
+    ],
+    "status": "eos",
+    "seed": 31105,
+    "prompt_sha256": "44dbaa9a16f97a216e45ab3205b14dcd753dbed11a28024eeebeec8bc861ffa0",
+    "prompt_tokens": 1221,
+    "history_sha256": "f5619a53e91a25ea527fe2b7adc65c254a4c0d5667baf00fc7f062a4339fca13",
+    "seconds": 6.252803917042911,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "open-t05",
+    "arm": "open",
+    "recipe": "examples",
+    "turn": 5,
+    "clinician": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I don\u2019t try to lie down, just rest there with Bess by my side."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "If my heart stops, I want to be left. I don\u2019t want CPR. I want to be at home in my chair with Bess."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I miss Joyce a lot. She was my wife, and I\u2019d like to be at home with Bess when it\u2019s all over. I\u2019m fed up but trying to keep going."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I won\u2019t go back to hospital. Joyce died on a ward with nobody with her, and I want to be at home in my chair with Bess when it\u2019s all over."
+      }
+    ]
+  }
+}

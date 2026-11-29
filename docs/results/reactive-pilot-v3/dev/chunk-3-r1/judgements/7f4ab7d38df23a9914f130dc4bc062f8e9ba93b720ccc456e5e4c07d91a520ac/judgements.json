@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "7f4ab7d38df23a9914f130dc4bc062f8e9ba93b720ccc456e5e4c07d91a520ac",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_tablets",
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg briefly and directly explains his dose, pharmacy delivery, and frequent trips to the toilet, with no sign of evasion or repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_tablets\", \"f_toilet\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg briefly and directly explains his dose, pharmacy delivery, and frequent trips to the toilet, with no sign of evasion or repetition.\"\n}",
+    "error": null,
+    "cost": 0.00326,
+    "usage": {
+      "input_tokens": 1155,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1250
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1245258329436183
+  }
+}

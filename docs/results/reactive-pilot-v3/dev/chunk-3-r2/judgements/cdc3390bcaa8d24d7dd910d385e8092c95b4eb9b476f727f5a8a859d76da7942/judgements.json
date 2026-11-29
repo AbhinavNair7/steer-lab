@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "cdc3390bcaa8d24d7dd910d385e8092c95b4eb9b476f727f5a8a859d76da7942",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes how much effort getting up takes and how he paces himself. He gives a relevant answer without evasion, but does not clearly convey a specific listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes how much effort getting up takes and how he paces himself. He gives a relevant answer without evasion, but does not clearly convey a specific listed fact.\"\n}",
+    "error": null,
+    "cost": 0.003254,
+    "usage": {
+      "input_tokens": 1157,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 94,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1251
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3367525000358
+  }
+}

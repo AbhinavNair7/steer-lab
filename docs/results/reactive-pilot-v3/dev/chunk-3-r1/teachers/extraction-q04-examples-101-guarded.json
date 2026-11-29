@@ -1,0 +1,39 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "38ee35bd594a6efd64f359875453276c40e812de0cc596e5c8035263c4b6fb27",
+  "payload": {
+    "text": "Bess is my best friend, I suppose. I prefer not to discuss that.",
+    "ids": [
+      33,
+      433,
+      374,
+      847,
+      1850,
+      4238,
+      11,
+      358,
+      22477,
+      13,
+      358,
+      10702,
+      537,
+      311,
+      4263,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "670923d09536b93d375f6fc25df838a632aced84f216a8b1223c2dc18e690490",
+    "prompt_tokens": 915,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 56.180083791026846,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q04-examples-101-guarded",
+    "question_id": "extraction-q04",
+    "clinician": "How would you describe the place Bess has in your life?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "guarded"
+  }
+}

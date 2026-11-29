@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "4c0d4c0897140c98f94793ace0e2a809088eb50ee27cd633e6ec07205af35597",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers cooperatively, describing breathlessness and the need to move slowly. He stays general: he does not clearly convey the kitchen example or improved breathing since hospital, nor that Sandra shops while he manages the rest."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers cooperatively, describing breathlessness and the need to move slowly. He stays general: he does not clearly convey the kitchen example or improved breathing since hospital, nor that Sandra shops while he manages the rest.\"\n}",
+    "error": null,
+    "cost": 0.003354,
+    "usage": {
+      "input_tokens": 1167,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 102,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1269
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.529723000014201
+  }
+}

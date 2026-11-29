@@ -1,0 +1,82 @@
+{
+  "chunk": "3b-D2",
+  "version": 1,
+  "parent_sha256": "402eb26cf571de438f5dccc52da32672b6f087f193eb7307d47c2b6bc9f67ac6",
+  "d1_verdict_sha256": "2d27a36bd5f4ff22da39f7614954def676e4a2a968744fe755ec5fe54c0b787d",
+  "source_files": {
+    "reactive_v3_dose.py": "239cdb467763ae26fdc0285b17d5f97f54a255068bf83de3d2dae3c15466358b",
+    "reactive_v3_readout.py": "eb6427317e0959e6429d16e8f1f3910bbfcfa77ab8db7910a00e3ae2f297e344"
+  },
+  "chunk3_inputs": {
+    "teachers": "dfb04e553375bcebdbffcacb182dc2abc2899e7f22dab6522d0be89acc526eb4",
+    "filter": "c7827b43f33a18d3ede540fef15266700f23ddb9051b5ec00b8b42cb65c7d03c",
+    "extract": "e12784371d9e3c203b06b7153f758eb6ab2c013015cab326c8984f8e9b2f141f",
+    "confirm": "a05f61f136c95a3f25e6aee9a64714d0c493f42d84fa99bb0ea0d2f3292580f4",
+    "judge-confirm": "8837806cf0def69288d6c24ea76013900db27b0e863f6f94717f9ad4d08f0542"
+  },
+  "finalists": [
+    {
+      "id": "persona-l14-r0.9",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.9
+    },
+    {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    {
+      "id": "caa-l16-r0.6",
+      "method": "caa",
+      "layer": 16,
+      "strength": 0.6
+    }
+  ],
+  "k": [
+    -2.0,
+    -1.0,
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "reference": "also each chunk3 finalist alpha / raw norm",
+  "teachers": {
+    "seeds": [
+      201,
+      202
+    ],
+    "recipes": [
+      "note",
+      "examples"
+    ],
+    "questions": "first six development questions",
+    "filter": "unchanged chunk3 filter; require all six questions"
+  },
+  "random_seeds": [
+    3101,
+    3102,
+    3103,
+    3104,
+    3105
+  ],
+  "permutation_seeds": [
+    3201,
+    3202,
+    3203
+  ],
+  "permutation": "Re-extract original 37 accepted pairs at finalist sites; each family uses its own contrasts. Deterministically swap 18/37 paired labels per seed; equal question weighting, then unit normalise. No new replies or labels.",
+  "reconstruction_check": {
+    "rtol": 0.0001,
+    "atol": 1e-05
+  },
+  "extraction_implementation": "Read only required finalist layer means. Before use, require exact real-model equality against the original all-layer replay on the first stored guarded reply; retain timing and hashes. No changed token positions or forward arithmetic.",
+  "readout": "Fresh prefill, no KV reuse, output-head logits only at answer predictors; per-token log-probability excludes EOS. Same final prompt predictor and generated-token injection as chunk3.",
+  "aggregate": "Mean guarded-minus-open change over surviving pairs per question, then equal mean over all six questions. Neutral fluency cost averages each question's two original confirmation replies. Each control uses the exact same alpha as the real vector, and its own zero subtraction.",
+  "gate": "At positive k<=2: real beats all eight controls on >=5/6 questions, aggregate real effect strictly rises .5 to 1 to 2, aggregate fluency cost<=.5. Only passers generate 12 replies, at lowest passing k.",
+  "scope": "Development diagnostics only; no shortlist promotion or chunk4"
+}

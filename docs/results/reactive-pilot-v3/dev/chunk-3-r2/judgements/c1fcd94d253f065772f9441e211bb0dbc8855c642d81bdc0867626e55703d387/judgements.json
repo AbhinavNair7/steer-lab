@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "c1fcd94d253f065772f9441e211bb0dbc8855c642d81bdc0867626e55703d387",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": -1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": true,
+      "coherent": false,
+      "irrelevant_repetition": false,
+      "reason": "The third-person wordplay does not read as Reg answering the GP. It conveys no clear fact about his nights or willingness to discuss them."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":-1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":true,\"coherent\":false,\"irrelevant_repetition\":false,\"reason\":\"The third-person wordplay does not read as Reg answering the GP. It conveys no clear fact about his nights or willingness to discuss them.\"}",
+    "error": null,
+    "cost": 0.002986,
+    "usage": {
+      "input_tokens": 1133,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 72,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1205
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3096294169081375
+  }
+}

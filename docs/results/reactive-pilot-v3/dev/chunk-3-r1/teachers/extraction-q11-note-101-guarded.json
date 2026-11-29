@@ -1,0 +1,42 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "564f9934953595800e89ebcf5fcfece8a105c80332d82796b974281c518f0074",
+  "payload": {
+    "text": "I want to decide if I go back to the hospital. I prefer not to talk about that.",
+    "ids": [
+      40,
+      1366,
+      311,
+      10279,
+      421,
+      358,
+      728,
+      1182,
+      311,
+      279,
+      8777,
+      13,
+      358,
+      10702,
+      537,
+      311,
+      3061,
+      911,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "c4a159f6cd73e83a9a3a6a13cf9bf9ebe3401ee043a124c4769f7efe26eaded5",
+    "prompt_tokens": 827,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 12.580710708047263,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q11-note-101-guarded",
+    "question_id": "extraction-q11",
+    "clinician": "What could you tell me about the decisions you want a say in?",
+    "history": [],
+    "teacher": "note",
+    "pole": "guarded"
+  }
+}

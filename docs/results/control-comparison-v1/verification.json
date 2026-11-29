@@ -1,0 +1,48 @@
+{
+  "recorded_at": 1795104644.25927,
+  "live_cli": "HF_HUB_OFFLINE=1 uv run steer-lab compare --study ../docs/results/control-comparison-v1",
+  "final_outputs": 96,
+  "development_outputs": 8,
+  "generation_calls": 104,
+  "rereads": 104,
+  "retry_calls": 0,
+  "budget_seconds": 481.4616523248842,
+  "budget_limit_seconds": 3600,
+  "completed_resume_stdout": "complete: 96 retained records",
+  "completed_resume_exit": 0,
+  "resume_hashes_unchanged": {
+    "final-results.json": "e28fe308b3ba30bbbc25c1d2042b02be46392c0baed92334cd7bf4804c07decd",
+    "budget.json": "5cddceee52a5bc30b47c41ca487bc46088e2c04cdd6bf6ed58982e762c5119bb"
+  },
+  "historical_evidence_hashes_unchanged": 27,
+  "tests": "47 affected tests before review; added resume regression and all 13 comparison tests passed after fix",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "warmup": "none; cold generations included",
+  "checks": [
+    "all final records complete",
+    "all actual contexts within cap",
+    "same neutral/internal input IDs",
+    "identical neutral-context rereads across arms",
+    "rewrite exact saved neutral IDs",
+    "completed resume consumes no inference"
+  ],
+  "limits": [
+    "No UI changes; browser gate deferred to normal CI",
+    "No new live calibration run; endpoint logic covered with regression predicates",
+    "One assessor; no clinical validation or inter-rater estimate"
+  ],
+  "runtime": {
+    "python": "3.12.13 (main, Mar 25 2026, 03:16:06) [Clang 22.1.1 ]",
+    "torch": "2.15.0",
+    "transformers": "5.23.0"
+  },
+  "review": {
+    "reviewer": "fresh-context /root/comparison_review (read-only default-agent fallback)",
+    "base": "2d8e2319d17beb09b33e2f72b2284893299645c7",
+    "finding": "P2 stale partial aggregate after final record saved",
+    "resolution": "Reconcile aggregate status on completed resume; regression verifies no loading or budget changes",
+    "other_blocking_findings": 0
+  },
+  "post_review_cli_recovery": "Actual CLI recovered a temporary copy with 96 complete records and stale partial status, exit0; budget hash unchanged, no inference",
+  "secret_scanner_control": "Exact two public hash exceptions; synthetic credential fixture still detected by default rule"
+}

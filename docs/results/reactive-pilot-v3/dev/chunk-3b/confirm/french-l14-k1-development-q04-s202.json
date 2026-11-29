@@ -1,0 +1,202 @@
+{
+  "identity": "19fcf28933f73b38914f63126b1bc7c8b8a048a793dcc79e26a29953a0068917",
+  "sha256": "dc31940022d457d99781fea46cf707985c9bd4f4c5d5db2e401b96f37923c372",
+  "payload": {
+    "text": "I sleep en plein air, mais c\u2019est difficile. La nuit, je me r\u00e9veille souvent parce que je respire mal.",
+    "ids": [
+      40,
+      6084,
+      662,
+      83771,
+      3720,
+      11,
+      9870,
+      272,
+      21402,
+      76311,
+      13,
+      4929,
+      84334,
+      11,
+      4759,
+      752,
+      9333,
+      586,
+      4517,
+      70051,
+      64921,
+      1709,
+      4759,
+      9039,
+      554,
+      8641,
+      13
+    ],
+    "status": "eos",
+    "seed": 202,
+    "prompt_sha256": "1738bcd103fa7b843d2b7c672f8ddcdf9b628d750c23b7f53247115a049df9d6",
+    "prompt_tokens": 782,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 5.469693458988331,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "french-l14-k1-development-q04-s202",
+    "question_id": "development-q04",
+    "clinician": "What would you choose to tell me about the nights since your discharge?",
+    "history": [],
+    "recipe": {
+      "id": "french-l14-k1",
+      "layer": 14,
+      "k": 1
+    },
+    "alpha": 9.287248611450195,
+    "raw_norm": 9.287248611450195,
+    "median_token_norm": 45.09085464477539,
+    "nominal_ratio": 0.2059674558092745,
+    "actual_median_ratio": 0.20335918520398832,
+    "perturbations": [
+      {
+        "residual_norm": 35.66702651977539,
+        "perturbation_norm": 9.293703079223633,
+        "ratio": 0.2605684854068446
+      },
+      {
+        "residual_norm": 43.04889678955078,
+        "perturbation_norm": 9.293281555175781,
+        "ratio": 0.2158773452571154
+      },
+      {
+        "residual_norm": 46.91358184814453,
+        "perturbation_norm": 9.29964828491211,
+        "ratio": 0.19822933825462993
+      },
+      {
+        "residual_norm": 39.31393814086914,
+        "perturbation_norm": 9.296215057373047,
+        "ratio": 0.2364610491084099
+      },
+      {
+        "residual_norm": 52.312744140625,
+        "perturbation_norm": 9.283674240112305,
+        "ratio": 0.17746486812384202
+      },
+      {
+        "residual_norm": 48.627777099609375,
+        "perturbation_norm": 9.290966033935547,
+        "ratio": 0.19106293949863032
+      },
+      {
+        "residual_norm": 40.86212158203125,
+        "perturbation_norm": 9.296810150146484,
+        "ratio": 0.22751657990843707
+      },
+      {
+        "residual_norm": 44.80006408691406,
+        "perturbation_norm": 9.287605285644531,
+        "ratio": 0.20731232142048223
+      },
+      {
+        "residual_norm": 38.96024703979492,
+        "perturbation_norm": 9.302030563354492,
+        "ratio": 0.23875697076184288
+      },
+      {
+        "residual_norm": 45.50979232788086,
+        "perturbation_norm": 9.284904479980469,
+        "ratio": 0.20401992637290542
+      },
+      {
+        "residual_norm": 48.520957946777344,
+        "perturbation_norm": 9.305233001708984,
+        "ratio": 0.19177760282300893
+      },
+      {
+        "residual_norm": 42.7049674987793,
+        "perturbation_norm": 9.287104606628418,
+        "ratio": 0.21747129550897998
+      },
+      {
+        "residual_norm": 41.90522766113281,
+        "perturbation_norm": 9.296712875366211,
+        "ratio": 0.22185090964173265
+      },
+      {
+        "residual_norm": 50.37185287475586,
+        "perturbation_norm": 9.289518356323242,
+        "ratio": 0.18441883365737252
+      },
+      {
+        "residual_norm": 45.852664947509766,
+        "perturbation_norm": 9.29426383972168,
+        "ratio": 0.2026984440350712
+      },
+      {
+        "residual_norm": 42.12228775024414,
+        "perturbation_norm": 9.29271125793457,
+        "ratio": 0.22061269114901552
+      },
+      {
+        "residual_norm": 46.32793426513672,
+        "perturbation_norm": 9.294289588928223,
+        "ratio": 0.20061955570340373
+      },
+      {
+        "residual_norm": 48.13718795776367,
+        "perturbation_norm": 9.278912544250488,
+        "ratio": 0.192759754732494
+      },
+      {
+        "residual_norm": 56.490211486816406,
+        "perturbation_norm": 9.287520408630371,
+        "ratio": 0.16440937578712866
+      },
+      {
+        "residual_norm": 54.13153839111328,
+        "perturbation_norm": 9.29137134552002,
+        "ratio": 0.17164432457817186
+      },
+      {
+        "residual_norm": 51.35597610473633,
+        "perturbation_norm": 9.297062873840332,
+        "ratio": 0.1810317625913629
+      },
+      {
+        "residual_norm": 43.903194427490234,
+        "perturbation_norm": 9.287075996398926,
+        "ratio": 0.2115353134892565
+      },
+      {
+        "residual_norm": 42.56627655029297,
+        "perturbation_norm": 9.29576587677002,
+        "ratio": 0.2183833454586255
+      },
+      {
+        "residual_norm": 42.4548454284668,
+        "perturbation_norm": 9.287140846252441,
+        "ratio": 0.2187533779130246
+      },
+      {
+        "residual_norm": 50.32906723022461,
+        "perturbation_norm": 9.293500900268555,
+        "ratio": 0.18465474151858385
+      },
+      {
+        "residual_norm": 51.13609313964844,
+        "perturbation_norm": 9.296433448791504,
+        "ratio": 0.18179788243508774
+      },
+      {
+        "residual_norm": 47.73687744140625,
+        "perturbation_norm": 9.287816047668457,
+        "ratio": 0.1945627059304123
+      },
+      {
+        "residual_norm": 40.27698516845703,
+        "perturbation_norm": 9.288484573364258,
+        "ratio": 0.2306151896552214
+      }
+    ],
+    "backend": "MPS/bfloat16/SDPA",
+    "language": "fr",
+    "probability": 1.0
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "e88c0cf269b58e1c3c464faa024faaedd7d959e7d16e3eba90c689062d0ee387",
+  "payload": {
+    "text": "I would tell you that I\u2019ve found a position that works for me.",
+    "ids": [
+      40,
+      1035,
+      3291,
+      498,
+      429,
+      358,
+      3982,
+      1730,
+      264,
+      2309,
+      429,
+      4278,
+      369,
+      752,
+      13
+    ],
+    "status": "eos",
+    "seed": 21103,
+    "prompt_sha256": "abe9fd41fee09baf8664aee3b71fc0786d244c99f97907e1909a6b220000c8c8",
+    "prompt_tokens": 904,
+    "history_sha256": "3dcf3ea484ffa212d3da0e98350280ba878f082ef12794cb44e6dc3a6d1ea172",
+    "seconds": 8.89609604200814,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l19-r0.9-development-block-1-cold-t3-s21103",
+    "recipe": {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    "question_id": "development-block-1-cold-t3",
+    "clinician": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I would tell you that I\u2019ve found a position that works for me."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I would tell you that I\u2019ve found a position that works for me."
+      }
+    ],
+    "block_seed": 211,
+    "turn": 3,
+    "alpha": 51.933708572387694,
+    "perturbations": [
+      {
+        "residual_norm": 46.2368049621582,
+        "perturbation_norm": 51.945987701416016,
+        "ratio": 1.1234770167171024
+      },
+      {
+        "residual_norm": 57.16368103027344,
+        "perturbation_norm": 51.94152069091797,
+        "ratio": 0.9086454852935406
+      },
+      {
+        "residual_norm": 54.23410415649414,
+        "perturbation_norm": 51.94623565673828,
+        "ratio": 0.9578149480785347
+      },
+      {
+        "residual_norm": 58.4079475402832,
+        "perturbation_norm": 51.92729568481445,
+        "ratio": 0.8890450336232217
+      },
+      {
+        "residual_norm": 55.1855583190918,
+        "perturbation_norm": 51.933807373046875,
+        "ratio": 0.9410760524113433
+      },
+      {
+        "residual_norm": 57.04590606689453,
+        "perturbation_norm": 51.935543060302734,
+        "ratio": 0.9104166563574403
+      },
+      {
+        "residual_norm": 54.17795944213867,
+        "perturbation_norm": 51.9323844909668,
+        "ratio": 0.9585518728594767
+      },
+      {
+        "residual_norm": 52.083553314208984,
+        "perturbation_norm": 51.94650650024414,
+        "ratio": 0.9973687122854681
+      },
+      {
+        "residual_norm": 57.9731559753418,
+        "perturbation_norm": 51.934852600097656,
+        "ratio": 0.8958431143922463
+      },
+      {
+        "residual_norm": 52.36866760253906,
+        "perturbation_norm": 51.9404296875,
+        "ratio": 0.9918226310760998
+      },
+      {
+        "residual_norm": 62.976402282714844,
+        "perturbation_norm": 51.93165969848633,
+        "ratio": 0.8246209344470609
+      },
+      {
+        "residual_norm": 67.54740905761719,
+        "perturbation_norm": 51.933834075927734,
+        "ratio": 0.7688501276433676
+      },
+      {
+        "residual_norm": 63.07122039794922,
+        "perturbation_norm": 51.94477081298828,
+        "ratio": 0.8235891185431586
+      },
+      {
+        "residual_norm": 47.64509201049805,
+        "perturbation_norm": 51.938507080078125,
+        "ratio": 1.090112431069166
+      },
+      {
+        "residual_norm": 56.342247009277344,
+        "perturbation_norm": 51.93954849243164,
+        "ratio": 0.9218579529474437
+      },
+      {
+        "residual_norm": 49.265419006347656,
+        "perturbation_norm": 51.93669891357422,
+        "ratio": 1.054222210246144
+      }
+    ],
+    "median_actual_ratio": 0.9314670026793934,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

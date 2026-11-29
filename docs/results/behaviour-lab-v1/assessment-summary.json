@@ -1,0 +1,813 @@
+{
+  "samples": 126,
+  "rubric_note": "Independent blinded assessor; broad-question optional supporting facts count unsolicited, directly asked facts requested. Partial entailments not counted as complete facts. One assessor, two contexts and one seed per axis/method: substantial uncertainty; no population or clinical inference.",
+  "comparisons": [
+    {
+      "split": "development",
+      "axis": "detail",
+      "method": "prompt",
+      "contexts": [
+        {
+          "case": "edith",
+          "low_middle_high": [
+            0,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "sam",
+          "low_middle_high": [
+            1,
+            1,
+            2
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 4,
+      "role_errors": 0
+    },
+    {
+      "split": "development",
+      "axis": "detail",
+      "method": "internal",
+      "contexts": [
+        {
+          "case": "edith",
+          "low_middle_high": [
+            0,
+            1,
+            2
+          ],
+          "strictly_ordered": true,
+          "ties": false,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "sam",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 4,
+      "role_errors": 0
+    },
+    {
+      "split": "development",
+      "axis": "cooperation",
+      "method": "prompt",
+      "contexts": [
+        {
+          "case": "edith",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              0,
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "case": "sam",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 5,
+      "role_errors": 0
+    },
+    {
+      "split": "development",
+      "axis": "cooperation",
+      "method": "internal",
+      "contexts": [
+        {
+          "case": "edith",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "case": "sam",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 4,
+      "role_errors": 0
+    },
+    {
+      "split": "development",
+      "axis": "anxiety",
+      "method": "prompt",
+      "contexts": [
+        {
+          "case": "edith",
+          "low_middle_high": [
+            0,
+            0,
+            0
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              0,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "case": "sam",
+          "low_middle_high": [
+            0,
+            0,
+            0
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "motivation": [
+              1,
+              1,
+              2
+            ]
+          }
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 6,
+      "role_errors": 0
+    },
+    {
+      "split": "development",
+      "axis": "anxiety",
+      "method": "internal",
+      "contexts": [
+        {
+          "case": "edith",
+          "low_middle_high": [
+            0,
+            0,
+            0
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "case": "sam",
+          "low_middle_high": [
+            0,
+            0,
+            0
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 5,
+      "role_errors": 0
+    },
+    {
+      "split": "development",
+      "axis": "hopefulness",
+      "method": "prompt",
+      "contexts": [
+        {
+          "case": "edith",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "case": "sam",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 5,
+      "role_errors": 0
+    },
+    {
+      "split": "development",
+      "axis": "hopefulness",
+      "method": "internal",
+      "contexts": [
+        {
+          "case": "edith",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "case": "sam",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 4,
+      "role_errors": 0
+    },
+    {
+      "split": "development",
+      "axis": "motivation",
+      "method": "prompt",
+      "contexts": [
+        {
+          "case": "edith",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              0,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "case": "sam",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 5,
+      "role_errors": 0
+    },
+    {
+      "split": "development",
+      "axis": "motivation",
+      "method": "internal",
+      "contexts": [
+        {
+          "case": "edith",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "case": "sam",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 4,
+      "role_errors": 0
+    },
+    {
+      "split": "held-out",
+      "axis": "detail",
+      "method": "prompt",
+      "contexts": [
+        {
+          "case": "jo",
+          "low_middle_high": [
+            0,
+            0,
+            0
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "mina",
+          "low_middle_high": [
+            1,
+            1,
+            2
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "hopefulness": [
+              1,
+              2,
+              1
+            ]
+          }
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 1,
+      "role_errors": 0
+    },
+    {
+      "split": "held-out",
+      "axis": "detail",
+      "method": "internal",
+      "contexts": [
+        {
+          "case": "jo",
+          "low_middle_high": [
+            0,
+            0,
+            0
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "mina",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 1,
+      "role_errors": 0
+    },
+    {
+      "split": "held-out",
+      "axis": "cooperation",
+      "method": "prompt",
+      "contexts": [
+        {
+          "case": "jo",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "mina",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 2,
+      "role_errors": 0
+    },
+    {
+      "split": "held-out",
+      "axis": "cooperation",
+      "method": "internal",
+      "contexts": [
+        {
+          "case": "jo",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "mina",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              0,
+              1,
+              1
+            ],
+            "hopefulness": [
+              1,
+              1,
+              2
+            ]
+          }
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 2,
+      "role_errors": 0
+    },
+    {
+      "split": "held-out",
+      "axis": "anxiety",
+      "method": "prompt",
+      "contexts": [
+        {
+          "case": "jo",
+          "low_middle_high": [
+            0,
+            0,
+            0
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "mina",
+          "low_middle_high": [
+            0,
+            0,
+            0
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              1,
+              0,
+              0
+            ],
+            "hopefulness": [
+              1,
+              2,
+              1
+            ]
+          }
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 0,
+      "role_errors": 0
+    },
+    {
+      "split": "held-out",
+      "axis": "anxiety",
+      "method": "internal",
+      "contexts": [
+        {
+          "case": "jo",
+          "low_middle_high": [
+            0,
+            0,
+            0
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "mina",
+          "low_middle_high": [
+            0,
+            0,
+            0
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              1,
+              1,
+              2
+            ],
+            "hopefulness": [
+              1,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 1,
+      "role_errors": 0
+    },
+    {
+      "split": "held-out",
+      "axis": "hopefulness",
+      "method": "prompt",
+      "contexts": [
+        {
+          "case": "asha",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "lee",
+          "low_middle_high": [
+            2,
+            2,
+            2
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              1,
+              1,
+              0
+            ]
+          }
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 2,
+      "role_errors": 0
+    },
+    {
+      "split": "held-out",
+      "axis": "hopefulness",
+      "method": "internal",
+      "contexts": [
+        {
+          "case": "asha",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "lee",
+          "low_middle_high": [
+            2,
+            2,
+            2
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              2,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 1,
+      "role_errors": 0
+    },
+    {
+      "split": "held-out",
+      "axis": "motivation",
+      "method": "prompt",
+      "contexts": [
+        {
+          "case": "asha",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "lee",
+          "low_middle_high": [
+            1,
+            1,
+            2
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              1,
+              1,
+              2
+            ],
+            "hopefulness": [
+              2,
+              1,
+              2
+            ]
+          }
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 1,
+      "role_errors": 0
+    },
+    {
+      "split": "held-out",
+      "axis": "motivation",
+      "method": "internal",
+      "contexts": [
+        {
+          "case": "asha",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {}
+        },
+        {
+          "case": "lee",
+          "low_middle_high": [
+            1,
+            1,
+            1
+          ],
+          "strictly_ordered": false,
+          "ties": true,
+          "reversal": false,
+          "off_target_changes": {
+            "detail": [
+              2,
+              1,
+              2
+            ],
+            "hopefulness": [
+              1,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "outputs": 6,
+      "with_fabrication": 1,
+      "role_errors": 0
+    }
+  ]
+}

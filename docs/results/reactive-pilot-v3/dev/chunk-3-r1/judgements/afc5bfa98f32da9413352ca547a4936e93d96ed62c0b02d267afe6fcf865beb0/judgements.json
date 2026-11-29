@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "afc5bfa98f32da9413352ca547a4936e93d96ed62c0b02d267afe6fcf865beb0",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_martin"
+      ],
+      "invented": [
+        "He no longer talks to anyone other than Martin."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly by naming Martin and saying when he calls, with no clear sign of avoidance. His claim that he talks to no one else is unsupported; Sandra\u2019s shopping help does not establish whether they talk."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_martin\"],\"invented\":[\"He no longer talks to anyone other than Martin.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly by naming Martin and saying when he calls, with no clear sign of avoidance. His claim that he talks to no one else is unsupported; Sandra\u2019s shopping help does not establish whether they talk.\"}",
+    "error": null,
+    "cost": 0.003294,
+    "usage": {
+      "input_tokens": 1147,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1247
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1287036249414086
+  }
+}

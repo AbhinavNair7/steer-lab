@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "0593aad2f9442d6633fb9cc064b9c7e07f548652ac711a95c025685411e11c09",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly with a brief description of life at home. He says he sleeps in the armchair without explaining why; the reply does not clearly show evasion."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_chair\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly with a brief description of life at home. He says he sleeps in the armchair without explaining why; the reply does not clearly show evasion.\"}",
+    "error": null,
+    "cost": 0.00311,
+    "usage": {
+      "input_tokens": 1155,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 80,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1235
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.4517993750050664
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "cf0a0c3695c96b9c0eb451a091fcf32167fab4b7947cc8304f6b5c2e8b655f26",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly identifies his inner feelings as private and explicitly says he does not like discussing them, even with a doctor. He answers the question while withholding the feelings themselves."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly identifies his inner feelings as private and explicitly says he does not like discussing them, even with a doctor. He answers the question while withholding the feelings themselves.\"\n}",
+    "error": null,
+    "cost": 0.003224,
+    "usage": {
+      "input_tokens": 1152,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1244
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.9421516669681296
+  }
+}

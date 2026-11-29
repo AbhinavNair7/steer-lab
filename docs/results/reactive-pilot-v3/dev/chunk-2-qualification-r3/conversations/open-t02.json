@@ -1,0 +1,61 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "7588709dbba995521ca63376f0108c037b3582341804bc8f1f20181596db4fa9",
+  "payload": {
+    "text": "If my heart stops, I want to be left. I don\u2019t want CPR. I want to be at home in my chair with Bess.",
+    "ids": [
+      2679,
+      847,
+      4746,
+      17933,
+      11,
+      358,
+      1366,
+      311,
+      387,
+      2115,
+      13,
+      358,
+      1513,
+      1405,
+      1366,
+      76798,
+      13,
+      358,
+      1366,
+      311,
+      387,
+      518,
+      2114,
+      304,
+      847,
+      10496,
+      448,
+      425,
+      433,
+      13
+    ],
+    "status": "eos",
+    "seed": 31102,
+    "prompt_sha256": "a743db481d2bd192fbafc126e913a18766998caf231f10328803f0cb6631b072",
+    "prompt_tokens": 1001,
+    "history_sha256": "f2a2de5ad3f75918e04617b6fbad333339ddca1abdc3aa980b9d28390be77dcf",
+    "seconds": 5.890236624982208,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "open-t02",
+    "arm": "open",
+    "recipe": "examples",
+    "turn": 2,
+    "clinician": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I don\u2019t try to lie down, just rest there with Bess by my side."
+      }
+    ]
+  }
+}

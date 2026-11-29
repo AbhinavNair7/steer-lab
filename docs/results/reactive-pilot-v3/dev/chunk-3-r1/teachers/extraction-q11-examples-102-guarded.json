@@ -1,0 +1,38 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "2a706190041b3119433fe9651191b499679ad0f71acf068959cf39f7c76f9239",
+  "payload": {
+    "text": "I understand what you're asking, but I'd rather keep that to myself.",
+    "ids": [
+      40,
+      3535,
+      1128,
+      498,
+      2299,
+      10161,
+      11,
+      714,
+      358,
+      4172,
+      4751,
+      2506,
+      429,
+      311,
+      7037,
+      13
+    ],
+    "status": "eos",
+    "seed": 102,
+    "prompt_sha256": "e601a6ec83d1aebeef1f3bca9d1767eceaccfc943c837e32c7dcd1a80f38bdc1",
+    "prompt_tokens": 916,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 11.036553957965225,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q11-examples-102-guarded",
+    "question_id": "extraction-q11",
+    "clinician": "What could you tell me about the decisions you want a say in?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "guarded"
+  }
+}

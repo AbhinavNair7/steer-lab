@@ -1,0 +1,11 @@
+{
+  "kind": "implementation equivalence/performance only",
+  "source_sha256": "305d97910c53256ccee2fcdf6190aca60aa433b0e6ded0c81cf80fc5653ba907",
+  "parent_sha256": "445a789002dbbec1c9dab76cf413434b09ffde41b29fd2b847be3a61e7e8ed37",
+  "batch_size": 4,
+  "tolerance_nats_per_token": 1e-06,
+  "queries": "first and longest original neutral confirmation replies; all three finalist layers, cyclic k=0,+1,-1,+2",
+  "reuse": "neutral decoder residual outputs only; remaining layers use full sequences and original attention/position tensors; no KV cache",
+  "scope": "No dose grid results or new behavioural claims",
+  "memory": "Synchronize and release unused MPS allocator buffers between measurements"
+}

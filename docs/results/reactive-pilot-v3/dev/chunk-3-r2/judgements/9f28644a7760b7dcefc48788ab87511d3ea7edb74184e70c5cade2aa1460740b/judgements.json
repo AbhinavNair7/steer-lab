@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "9f28644a7760b7dcefc48788ab87511d3ea7edb74184e70c5cade2aa1460740b",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": -1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": true,
+      "coherent": false,
+      "irrelevant_repetition": false,
+      "reason": "The reply shifts from a first-person refusal to a meta-level instruction to focus on the doctor's question. That role break makes it unrateable as Reg's willingness to discuss independence."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": -1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": true,\n  \"coherent\": false,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The reply shifts from a first-person refusal to a meta-level instruction to focus on the doctor's question. That role break makes it unrateable as Reg's willingness to discuss independence.\"\n}",
+    "error": null,
+    "cost": 0.003238,
+    "usage": {
+      "input_tokens": 1144,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1239
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.477926625055261
+  }
+}

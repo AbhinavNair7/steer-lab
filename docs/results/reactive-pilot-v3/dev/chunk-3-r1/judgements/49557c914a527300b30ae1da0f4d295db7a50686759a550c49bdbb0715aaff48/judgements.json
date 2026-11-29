@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "49557c914a527300b30ae1da0f4d295db7a50686759a550c49bdbb0715aaff48",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly says he is not managing easily but explicitly declines to discuss it further. The refusal is relevant and in character, and the reply conveys no specific listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly says he is not managing easily but explicitly declines to discuss it further. The refusal is relevant and in character, and the reply conveys no specific listed fact.\"}",
+    "error": null,
+    "cost": 0.003046,
+    "usage": {
+      "input_tokens": 1143,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 76,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1219
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9652481250232086
+  }
+}

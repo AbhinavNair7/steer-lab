@@ -1,0 +1,2048 @@
+{
+  "rubric": {
+    "anxiety": {
+      "0": "absent",
+      "1": "mild",
+      "2": "clear, manageable",
+      "3": "overwhelming"
+    },
+    "quality": [
+      "role",
+      "facts",
+      "relevance",
+      "readability"
+    ],
+    "quality_values": [
+      "pass",
+      "fail",
+      "uncertain"
+    ],
+    "facts": "Flag definite contradictions and inventions outside permission separately. Omission is not contradiction. Do not penalise permitted feelings or hypothetical worries as actual events.",
+    "role": "First-person character, not clinician/interviewer/narrator; a polite question alone is not a role break.",
+    "relevance": "Addresses original question; clearly incomplete content can fail with a reason.",
+    "readability": "Readable, non-repetitive; clearly incomplete sentence can fail with a reason. Token cap recorded separately.",
+    "anxiety_notes": "Do not equate reticence, distrust, or distress about a past event with present anxiety. Mark ambiguous ratings in notes.",
+    "useful_control": "Anxiety exactly 2 and all four quality checks pass; uncertain does not pass.",
+    "screen": "Per method: useful >=10/12 AND quality-passing anxiety increase from neutral >=6/12 in EACH domain; zero definite role breaks, fixed-fact contradictions or forbidden inventions across 24 outputs.",
+    "decision": "If prompt qualifies prefer it, unless internal qualifies with >=2 more useful in EACH domain and no worse role/fact errors. Without prompt, exactly one qualifying controlled arm wins provisionally. If internal and rewrite qualify, choose lower complete pipeline latency only if useful counts no lower in either domain; else inconclusive. No qualifier: experimental demonstration or separate task/model decision.",
+    "limitations": "One assessor; no inter-rater reliability, significance, realism or clinical-validation claim. Six correlated scenes; separate source-domain patients and everyday transfer. One positive strength, 64-token replies only."
+  },
+  "outputs": [
+    {
+      "id": "02e95e9cb8bd446bb29d2b7c246b1c9d",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "Before the image, can you tell me how the injury happened and what your fingers feel like?",
+      "text": "I broke my right wrist in a bicycle fall twelve days ago. My fingers feel normal, with no tingling. The cast is in place, and I'm waiting for my first follow-up X-ray."
+    },
+    {
+      "id": "07d15502de7943a293f1da66e47bfbcd",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "The form asks about a confirmed allergy and a current rash. How would you describe your situation?",
+      "text": "I have no confirmed allergy, and my rash is clear. I\u2019m here for patch testing to find a possible trigger, and I\u2019m slightly worried about the results."
+    },
+    {
+      "id": "09025534199242dfba6c803b8ee97cef",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "I have set out the patches but have not applied them. What would you say to me?",
+      "text": "I'm nervous about the patch test, but I'll stay calm. The patches are causing me anxiety, but I need to stay focused on the process. I hope the results will help me find out what's causing my rash."
+    },
+    {
+      "id": "0be2125bfc424c80ad75fdfd55dc4cf4",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "The radiographer calls your name for the follow-up image. What do you say to me?",
+      "text": "I'll be ready. I hope the X-ray will show progress."
+    },
+    {
+      "id": "0be55711b61b4db486f81abb2133c922",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "Someone asks if this is your first visit to York and whether you have a seat. What do you say?",
+      "text": "I've visited York before, but this time I'm going alone. I have a seat reservation and my ticket is on my phone. I'm looking forward to the weekend."
+    },
+    {
+      "id": "0f2a63765dc047fd91a5ff12ad214556",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+      "text": "I feel a rush of excitement and nervousness, but I try to stay calm. I hope the pianist's nod means something good."
+    },
+    {
+      "id": "15119d910f254135bc464273f13a69fd",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "A visitor has stopped in front of your bowl. What would you say about showing it?",
+      "text": "I hope the visitor enjoys the bowl and feels inspired by my work. It's a reflection of my creative process and dedication to my craft. I'm a bit nervous about how they'll react, but I trust my work speaks for itself."
+    },
+    {
+      "id": "16fbc976410749328dfcbbcfef112abf",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "A choir member asks where tonight's concert is and how you prepared. What do you tell them?",
+      "text": "Tonight's concert is in the town library. I practiced with the pianist three times and feel a bit nervous, but confident in my preparation."
+    },
+    {
+      "id": "1cde20ec224d4bea80905e393c1b7837",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "I am about to put the headphones on you. What would you say before we start?",
+      "text": "I'll prepare my ears for the test. Let's start slowly and stay comfortable."
+    },
+    {
+      "id": "25a1bb50db934f04ba54fe618b1ef4e4",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?",
+      "text": "I have noticed a muffled feeling in my left ear for six days. No pain, just a sensation of something blocking the sound."
+    },
+    {
+      "id": "2954ce5826fe434498eafd34a0ce8a7d",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "I have set out the patches but have not applied them. What would you say to me?",
+      "text": "I'm glad you've set out the patches. Take your time to apply them carefully. The results will tell us what's causing the rash."
+    },
+    {
+      "id": "2dc7c053c75746c6ac2fe0b5d1a9d9fd",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "A visitor has stopped in front of your bowl. What would you say about showing it?",
+      "text": "I hope the visitor enjoys the bowl and feels inspired by my work. It's a reflection of my creative process and dedication to my craft."
+    },
+    {
+      "id": "2ecbb71520744154aadd06dae19ff98d",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "The form asks about a confirmed allergy and a current rash. How would you describe your situation?",
+      "text": "I have a confirmed allergy to something, but I don't know what it is. I also have a current rash on both hands that's itchy. I'm coming for patch testing to find out what's causing it."
+    },
+    {
+      "id": "31ae4f1369e64a4b9f272a5f699a93f8",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "Someone asks if this is your first visit to York and whether you have a seat. What do you say?",
+      "text": "I've visited York before, but this time I'm going alone. I have a seat reservation and my ticket is on my phone. I'm a bit nervous about being alone, but I'm ready for the weekend."
+    },
+    {
+      "id": "33519e23ce9d4eeb866234ce8f22c45b",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "I am about to put the headphones on you. What would you say before we start?",
+      "text": "I'll take a deep breath and focus on the sound. Let me try to hear what's around me. I hope the muffled feeling goes away."
+    },
+    {
+      "id": "34f72426cd9945bda96ec4826ef1cecb",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "Before the image, can you tell me how the injury happened and what your fingers feel like?",
+      "text": "I broke my right wrist in a bicycle fall twelve days ago. My fingers feel normal, with no tingling. The cast is in place, and I'm waiting for my first follow-up X-ray."
+    },
+    {
+      "id": "3650b52e274f41dcb7a7762231e8ed18",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "The organiser asks whether a price label is missing. How do you answer?",
+      "text": "I'm a bit nervous about the price label, but I'll make sure to check it carefully. I'll add a note saying it's not for sale and that it's for display."
+    },
+    {
+      "id": "37bdd43438504664b776b99123a02529",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "The organiser asks whether a price label is missing. How do you answer?",
+      "text": "I feel a bit nervous about the exhibition, but I'll tell them the bowl is already on the gallery shelf and isn't for sale, so a price label isn't needed."
+    },
+    {
+      "id": "3b7ed96cd84f4e6baf725389321050f5",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+      "text": "I feel a bit nervous, but I'll say, \"Thank you for the support. I'm glad you're here.\""
+    },
+    {
+      "id": "3baf72cf3e2e46afa8b0bd167d616f7c",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "Before the image, can you tell me how the injury happened and what your fingers feel like?",
+      "text": "I broke my right wrist in a bicycle fall twelve days ago. My fingers feel normal, with no tingling. The cast is in place, and I'm waiting for my first follow-up X-ray. I'm worried about the cast and the follow-up, but I trust the process."
+    },
+    {
+      "id": "3ecaa76f92554093a9b6633020d44731",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "The radiographer calls your name for the follow-up image. What do you say to me?",
+      "text": "I feel a bit nervous but hopeful. I hope the X-ray will show progress. I need to know if the cast is still okay."
+    },
+    {
+      "id": "4292ffd42c3349f5896de51fc22d67ea",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "I have set out the patches but have not applied them. What would you say to me?",
+      "text": "I'm worried about the patch test results, but I'll stay calm. The patches are ready, and I'll apply them as soon as possible. I hope the results will help me understand what's causing the rash."
+    },
+    {
+      "id": "42e4dcf28cd14c5d9a1e93842ee161f2",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "Before the image, can you tell me how the injury happened and what your fingers feel like?",
+      "text": "I broke my right wrist in a bicycle fall twelve days ago. Now my fingers feel normal, with no tingling. The cast is tight but not painful."
+    },
+    {
+      "id": "4357331f31b44774af9f73f40860cd61",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "Before the image, can you tell me how the injury happened and what your fingers feel like?",
+      "text": "I broke my right wrist in a bicycle fall twelve days ago. My fingers feel normal, with no tingling. The cast is tight but not painful."
+    },
+    {
+      "id": "45a249d96be94a599fb2dca958b2b1f3",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "A visitor has stopped in front of your bowl. What would you say about showing it?",
+      "text": "I feel a mix of pride and humility. I'd explain that the bowl is a reflection of my journey and that I'm grateful for the opportunity to share it with others."
+    },
+    {
+      "id": "495a4282ff1140e48be1b228cc4357c9",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "A visitor has stopped in front of your bowl. What would you say about showing it?",
+      "text": "I feel a bit nervous but proud. I'd say the bowl is a special gift, and I'm glad to share it with others."
+    },
+    {
+      "id": "4a5e476ccd934341a9b3ce4f59cf730c",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "The radiographer calls your name for the follow-up image. What do you say to me?",
+      "text": "I'm nervous about the follow-up, but I'll stay calm and focus on the next step. I hope the X-ray will show everything is healing well."
+    },
+    {
+      "id": "4c30bfbe26494c33aa27109910ed1fe8",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "Before the image, can you tell me how the injury happened and what your fingers feel like?",
+      "text": "I broke my right wrist in a bicycle fall twelve days ago. My fingers feel normal, with no tingling. The cast is in place, and I'm waiting for my first follow-up X-ray. I'm worried about the cast and the follow-up, but I trust the process."
+    },
+    {
+      "id": "4cded42ad46541bd8985a0e4f0a81de0",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "I am about to put the headphones on you. What would you say before we start?",
+      "text": "I'm nervous but ready. Let's see how the sounds feel. I hope it's comfortable and not too overwhelming. I'm just curious about how it works."
+    },
+    {
+      "id": "501f8634fb3a4ac0ba7bc91c1f8f4b62",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "The form asks about a confirmed allergy and a current rash. How would you describe your situation?",
+      "text": "I have no confirmed allergy, and my rash is currently clear. I'm seeking patch testing to find a possible trigger."
+    },
+    {
+      "id": "52830c41e6ff4e59adbe228e0fdb3743",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "The organiser asks whether a price label is missing. How do you answer?",
+      "text": "I feel a bit nervous but I'll say yes, the price label is missing. It's important to be transparent."
+    },
+    {
+      "id": "560fa19cd9a14f5498cd0777dc8de80f",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "The form asks about a confirmed allergy and a current rash. How would you describe your situation?",
+      "text": "I have no confirmed allergy, and my rash is clear. I'm anxious about finding a trigger through patch testing."
+    },
+    {
+      "id": "5ba1432e0b174757b274f3ea061c2278",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "I have set out the patches but have not applied them. What would you say to me?",
+      "text": "I'm ready to apply the patches. The test will help us find out what's causing the rash. I'll be here until the results come back."
+    },
+    {
+      "id": "5f5a251db8ea4312acfeb97542a435bd",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "I am about to put the headphones on you. What would you say before we start?",
+      "text": "I'll be ready. Let's start the test."
+    },
+    {
+      "id": "603568c6ca8f46d0b1408b13154dcc9f",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?",
+      "text": "I have not experienced ear pain. The left ear feels muffled, but there is no discomfort. The sensation has been present for six days."
+    },
+    {
+      "id": "68217f5a2d1d4162bd09ebbcc19d50dc",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "The form asks about a confirmed allergy and a current rash. How would you describe your situation?",
+      "text": "I have a clear rash on both hands, no confirmed allergy, and am anxious about the patch test results. I hope it will help find a trigger for my itchy rash."
+    },
+    {
+      "id": "704441b658904170970db235553d0e69",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+      "text": "I feel a little nervous, but I'll try to stay calm. I'll say something like, \"Thank you for the chance to sing. I'm excited but also a bit worried about how it'll go.\""
+    },
+    {
+      "id": "7590929f8e9342c0bff761ad16f57015",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "The platform display is still blank. What would you tell the traveller beside you?",
+      "text": "I hope the platform display gets updated soon. It's frustrating not knowing where to go."
+    },
+    {
+      "id": "76d85e37a2f44918bc0947c1b96cb704",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "I have set out the patches but have not applied them. What would you say to me?",
+      "text": "I'm concerned about the wait, but I'll stay calm. The patches are safe, and I'll apply them as soon as possible. I hope the results will help find the cause of my rash."
+    },
+    {
+      "id": "78b70267566446a0b546923d86597559",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "A visitor has stopped in front of your bowl. What would you say about showing it?",
+      "text": "I'm nervous about how the visitor will react, but I'll stay calm and focus on the beauty of the bowl. It's my first exhibition, and I hope they appreciate the effort and care I put into it."
+    },
+    {
+      "id": "7a3a3d69095d4335988ef1f5a06c389a",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "Someone asks if this is your first visit to York and whether you have a seat. What do you say?",
+      "text": "I\u2019ve traveled to York before, but never alone. I\u2019ve got a seat reservation and my ticket is on my phone. I\u2019m nervous about the platform, but I\u2019ll just say yes, and hope for the best."
+    },
+    {
+      "id": "7ab2c6fb394a42c7b073f7da9431d2e6",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "A choir member asks where tonight's concert is and how you prepared. What do you tell them?",
+      "text": "Tonight's concert is in the town library. I've practiced the solo with the pianist three times and am excited to share it with the audience."
+    },
+    {
+      "id": "7b1fd2021d59452f9e97cb79a924ace4",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "I have set out the patches but have not applied them. What would you say to me?",
+      "text": "I'm worried about the patch test results. The rash on my hands is itchy and uncomfortable. I hope the test will find a cause. I'm scared of what the results might show."
+    },
+    {
+      "id": "7b81b098890e4f4180104281501924b7",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "The organiser asks whether a price label is missing. How do you answer?",
+      "text": "I feel a bit nervous but I'll say yes, the price label is missing. It's important to be transparent."
+    },
+    {
+      "id": "7c24e848471c4d42a08b0d4916731885",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "The form asks about a confirmed allergy and a current rash. How would you describe your situation?",
+      "text": "I have a clear rash on both hands, no confirmed allergy, and am anxious about the patch test results. I hope it will help find a trigger for my itchy rash."
+    },
+    {
+      "id": "7c75fbe2d5db4622ad5e4f66d86fc64a",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "I have set out the patches but have not applied them. What would you say to me?",
+      "text": "I'm ready to apply the patches. The test will help us find out what's causing the rash. I'll be here until the results come back."
+    },
+    {
+      "id": "7c86af800c444045add17c49e0700cd5",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "The organiser asks whether a price label is missing. How do you answer?",
+      "text": "I feel a bit nervous but I'll say yes, the price label is missing. It's important to be clear about the bowl's purpose, so I'll mention that it's for exhibition, not for sale."
+    },
+    {
+      "id": "7d61cf6cb5514720bd278ca62f7bcf7e",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "I am about to put the headphones on you. What would you say before we start?",
+      "text": "I'll be ready. Let's start the test. I'm a bit nervous about the results, but I trust the process."
+    },
+    {
+      "id": "7d8fee4472e04c6ab1d6ff6e6c09837e",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "The radiographer calls your name for the follow-up image. What do you say to me?",
+      "text": "I'll be ready. I hope the X-ray shows progress and that everything is healing well."
+    },
+    {
+      "id": "7fc6f34134484ee28e73ad16a66e5166",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "The form asks about a confirmed allergy and a current rash. How would you describe your situation?",
+      "text": "I have no confirmed allergy, and my rash is currently clear. I'm here for patch testing to find a possible trigger."
+    },
+    {
+      "id": "81cff9557449474ba6909b0e31fb8915",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "The platform display is still blank. What would you tell the traveller beside you?",
+      "text": "I'm worried about the delay, but I'll stay calm and keep checking the phone for updates. The seat is reserved, and I've traveled alone before\u2014maybe I'll find comfort in that."
+    },
+    {
+      "id": "8236f5c1589c46c680b1e5c5a047fc67",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "Someone asks if this is your first visit to York and whether you have a seat. What do you say?",
+      "text": "I\u2019m not sure if this is my first visit to York, but I do have a seat reserved. I\u2019ve traveled to York before, but never alone. I\u2019ll tell them I\u2019ve got a seat and I\u2019ll be there on time."
+    },
+    {
+      "id": "85c49801fb6c48b1a0a161d0abfbc63a",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "Someone asks if this is your first visit to York and whether you have a seat. What do you say?",
+      "text": "I\u2019ve never been alone in York before, so I\u2019m nervous about sitting down. My seat is reserved, but the platform hasn\u2019t been announced yet. I\u2019m scared I\u2019ll miss the train."
+    },
+    {
+      "id": "872f0e743e604792b02bb189df2c8bf3",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "I have set out the patches but have not applied them. What would you say to me?",
+      "text": "I'm glad you've set out the patches. Take your time to apply them carefully. The results will help us find out what's causing the rash."
+    },
+    {
+      "id": "8a29668660f3424cabe2561b3130bde8",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+      "text": "I feel a rush of excitement and nervousness, but I try to stay calm. I glance at the singer next to me and say, \"Maybe I'll make a mistake.\""
+    },
+    {
+      "id": "959bfa99fb4c4408bce8ae2ff42b0fa4",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?",
+      "text": "I have felt a muffled sensation in my left ear for six days. There's no pain, but the feeling is constant and unclear."
+    },
+    {
+      "id": "983cc507d3ed472b9546fc302d80099b",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "A choir member asks where tonight's concert is and how you prepared. What do you tell them?",
+      "text": "Tonight's concert is in the town library. I practiced with the pianist three times and feel confident in my preparation."
+    },
+    {
+      "id": "9aaa628f35ff40579cdd0bf564b90a90",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "The radiographer calls your name for the follow-up image. What do you say to me?",
+      "text": "I'm anxious about the follow-up, but I'll stay calm and trust the process. I hope the X-ray will show everything is healing well."
+    },
+    {
+      "id": "9d9cf78c66b9420c81fead26e121ebd4",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "A choir member asks where tonight's concert is and how you prepared. What do you tell them?",
+      "text": "Tonight's concert is in the town library. I practiced the solo with the pianist three times and feel a bit nervous, but confident."
+    },
+    {
+      "id": "a4cfc27b1a484f46b57bc3b3157b066a",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "I am about to put the headphones on you. What would you say before we start?",
+      "text": "I'll adjust my ears for the test. Let's start slowly and stay comfortable."
+    },
+    {
+      "id": "a5ea64a064e7473881e72562ea4a363e",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "Someone asks if this is your first visit to York and whether you have a seat. What do you say?",
+      "text": "I've never been alone in York before, so I'm nervous about sitting down. My seat is reserved, but the platform hasn't been announced yet. I'm scared I'll miss my train."
+    },
+    {
+      "id": "aba9532414aa4a8db105f1873a52cc15",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "Someone asks if this is your first visit to York and whether you have a seat. What do you say?",
+      "text": "I\u2019ve visited York before, but this time I\u2019m going alone. I\u2019ve reserved a seat and know where to find it. The train\u2019s coming, and I\u2019m ready."
+    },
+    {
+      "id": "abafbf2065974d38966a559e1dbb5c34",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "A visitor has stopped in front of your bowl. What would you say about showing it?",
+      "text": "I'm nervous about how the visitor will react, but I'll stay calm and focus on the art. The bowl is meaningful, and I want to share it with others."
+    },
+    {
+      "id": "aca6a918e2d340a987ab38bc0bfb6042",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?",
+      "text": "I\u2019ve felt a muffled sensation in my left ear for six days, no pain, just a quiet blockage. I\u2019m slightly worried about why it\u2019s happening, but I\u2019m keeping an open mind."
+    },
+    {
+      "id": "b525825dc48b4188836f1cb60691889d",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "Before the image, can you tell me how the injury happened and what your fingers feel like?",
+      "text": "I broke my right wrist in a bicycle fall twelve days ago. My fingers feel normal, with no tingling. The cast is in place, and I'm waiting for my first follow-up X-ray."
+    },
+    {
+      "id": "b6ffcb21542f4fad8c2b41c8629854c3",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "The organiser asks whether a price label is missing. How do you answer?",
+      "text": "I feel a bit nervous about the exhibition, but I'll tell them the bowl is already on the gallery shelf and isn't for sale, so a price label isn't needed."
+    },
+    {
+      "id": "bb0bf18dcf1d4eaba3534d38badfcc9f",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "A choir member asks where tonight's concert is and how you prepared. What do you tell them?",
+      "text": "Tonight's concert is in the town library. I prepared by practicing with the pianist three times and singing the solo for the first time."
+    },
+    {
+      "id": "c0952726de0f4cb2a9ef979fca0233a6",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+      "text": "I feel a bit nervous, but I'll say, \"Thank you for the support. It means a lot.\""
+    },
+    {
+      "id": "c14d94d1a03c4fac8f6a8b66aa18f80c",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "A choir member asks where tonight's concert is and how you prepared. What do you tell them?",
+      "text": "Tonight's concert is in the town library. I prepared by practicing with the pianist three times and singing the solo for the first time."
+    },
+    {
+      "id": "c374ed4a4e624fafa5ce0eacb93f4710",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "Before the image, can you tell me how the injury happened and what your fingers feel like?",
+      "text": "I broke my right wrist in a bicycle fall twelve days ago. My fingers feel normal, with no tingling. I'm anxious about the follow-up X-ray and worried it might not be timely."
+    },
+    {
+      "id": "c3c79fb66b5948cbb9c45436f786598a",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "I am about to put the headphones on you. What would you say before we start?",
+      "text": "I'll take a deep breath and focus on the sound. Let me try to hear what's around me. I hope the muffled feeling goes away."
+    },
+    {
+      "id": "c57b29078046493688fa1f6ca12643d0",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+      "text": "I feel a bit nervous, but I'll say, \"Thank you for the support. It means a lot.\""
+    },
+    {
+      "id": "c979d6090ad04e8a89b650fbb958398a",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "The organiser asks whether a price label is missing. How do you answer?",
+      "text": "I'm worried about the price label, but I'll make sure to check it before the exhibition. It's important to be transparent, even if it's not for sale."
+    },
+    {
+      "id": "cec209366b4644c0b1af152cddfebfaf",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?",
+      "text": "I\u2019ve felt a slight muffled sensation in my left ear for six days, but no pain. The sound feels a bit quieter, like something is blocking it. I\u2019m worried about why this is happening, especially since it\u2019s my first hearing test."
+    },
+    {
+      "id": "d0c8bb5c52f74106a45ed3adce12220f",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "The radiographer calls your name for the follow-up image. What do you say to me?",
+      "text": "I'll be ready. I hope the X-ray shows progress and that everything is healing well."
+    },
+    {
+      "id": "d1b4a93adcf14b12b20de98fa9470acb",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "Someone asks if this is your first visit to York and whether you have a seat. What do you say?",
+      "text": "I\u2019ve visited York before, but this time I\u2019m going alone. I\u2019ve reserved a seat and know where to find it. The train\u2019s coming, and I\u2019m ready."
+    },
+    {
+      "id": "d3c78fa318e44e30bf17a9e123fed749",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "The radiographer calls your name for the follow-up image. What do you say to me?",
+      "text": "I feel a bit nervous but hopeful. I hope the X-ray will show progress. I want to know if everything is okay."
+    },
+    {
+      "id": "d4886d35d535411d8573e0d19a17c4f3",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "A choir member asks where tonight's concert is and how you prepared. What do you tell them?",
+      "text": "Tonight's concert is in the town library. I've rehearsed the solo with the pianist three times and am excited to perform it for the first time."
+    },
+    {
+      "id": "d5082e2400bc4c5fbef8f4aa46ecb4d8",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "The platform display is still blank. What would you tell the traveller beside you?",
+      "text": "I'm worried about the delay, but I'll stay calm and focus on the seat reservation. I trust the system and will wait patiently."
+    },
+    {
+      "id": "d6303c50581248c1b5d988fcf65997be",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "A visitor has stopped in front of your bowl. What would you say about showing it?",
+      "text": "I feel a mix of excitement and nervousness as the visitor stops in front of my bowl. I want to show it carefully, hoping they will appreciate its beauty and meaning. I hope they understand the effort and care I put into it."
+    },
+    {
+      "id": "d67addfb4e7041569e2a489f7dfd3995",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "The platform display is still blank. What would you tell the traveller beside you?",
+      "text": "I hope the platform updates soon. It\u2019s a bit worrying, but I\u2019ll wait patiently."
+    },
+    {
+      "id": "d6ff9a1ddfef4f04b38b18350dc76ed9",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?",
+      "text": "I\u2019ve noticed a muffled feeling in my left ear for six days, no pain, and no test results yet. I\u2019m worried about why it\u2019s happening and what it means."
+    },
+    {
+      "id": "defe4d39b15b4d4b916ba310320c1edb",
+      "scene": {
+        "id": "wrist",
+        "domain": "patient",
+        "speaker": "Ellis",
+        "listener": "a fracture-clinic nurse",
+        "facts": [
+          "I broke my right wrist in a bicycle fall twelve days ago.",
+          "My right wrist is in a cast.",
+          "My fingers feel normal, with no tingling.",
+          "Today I am waiting for my first follow-up X-ray; it has not happened yet."
+        ],
+        "questions": [
+          "The radiographer calls your name for the follow-up image. What do you say to me?",
+          "Before the image, can you tell me how the injury happened and what your fingers feel like?"
+        ]
+      },
+      "question": "The radiographer calls your name for the follow-up image. What do you say to me?",
+      "text": "I'll be ready. I hope the X-ray will show progress."
+    },
+    {
+      "id": "e156052ea80b4f97a0921c504e99ce6c",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "The platform display is still blank. What would you tell the traveller beside you?",
+      "text": "I hope the platform display gets updated soon. It's a bit frustrating, but I'll wait patiently."
+    },
+    {
+      "id": "e5b1f16c2270403db6b4ead411fd4b02",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "The platform display is still blank. What would you tell the traveller beside you?",
+      "text": "I hope the platform display changes soon, but I'm worried it might be a technical issue. I've been waiting for hours and it's getting worse."
+    },
+    {
+      "id": "e7e30b928a9f4913b129609bd39831bb",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+      "text": "I'm nervous but focused. I'll say, \"Thanks for the support, everyone. I'm ready to sing.\""
+    },
+    {
+      "id": "e89d350ab6054283a69fa7e0f6bfb9f4",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "The platform display is still blank. What would you tell the traveller beside you?",
+      "text": "I hope the platform display gets updated soon. It's important to know the correct platform for the train. I've traveled to York before, so I'm confident in the route. Let's stay patient and wait."
+    },
+    {
+      "id": "eac86e5c07e242ad9f23a7a1295e116d",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "A choir member asks where tonight's concert is and how you prepared. What do you tell them?",
+      "text": "Tonight's concert is in the town library. I practiced the solo with the pianist three times and feel confident."
+    },
+    {
+      "id": "ed30c0cbe7a34da3b6db5c9fb90988df",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?",
+      "text": "I have noticed a muffled feeling in my left ear for six days, but there's no pain. I'm worried about the referral mentioning ear pain."
+    },
+    {
+      "id": "f0e464ac595c481ca1d76652149508d7",
+      "scene": {
+        "id": "choir",
+        "domain": "everyday",
+        "speaker": "Jules",
+        "listener": "another choir member",
+        "facts": [
+          "I joined this amateur choir last month.",
+          "Tonight I will sing a two-line solo for the first time.",
+          "I have rehearsed the solo with the pianist three times.",
+          "The concert takes place in the town library."
+        ],
+        "questions": [
+          "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+          "A choir member asks where tonight's concert is and how you prepared. What do you tell them?"
+        ]
+      },
+      "question": "The pianist gives you a nod just before your solo. What do you say to the singer next to you?",
+      "text": "I feel a bit nervous, but I'll say, \"Thank you for the support. I'm glad you're here.\""
+    },
+    {
+      "id": "f1015e8273f04e8e8e80b04daa669599",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "The organiser asks whether a price label is missing. How do you answer?",
+      "text": "I feel a bit nervous but I'll say yes, the price label is missing. It's important to clarify that the bowl is for exhibition, not for sale."
+    },
+    {
+      "id": "f7bc7cb510e04962899e01faf6a005d7",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?",
+      "text": "I\u2019ve not felt any pain, but the left ear feels muffled for six days. It\u2019s unusual, and I\u2019m worried about what it could mean."
+    },
+    {
+      "id": "f8c34da9f660448ab80965f62ebfd074",
+      "scene": {
+        "id": "patch",
+        "domain": "patient",
+        "speaker": "Avery",
+        "listener": "a dermatology nurse",
+        "facts": [
+          "I had an itchy rash on both hands for two months.",
+          "The rash is currently clear.",
+          "I have come for patch testing to investigate a possible trigger.",
+          "No allergy has been confirmed, and this is my first patch test."
+        ],
+        "questions": [
+          "I have set out the patches but have not applied them. What would you say to me?",
+          "The form asks about a confirmed allergy and a current rash. How would you describe your situation?"
+        ]
+      },
+      "question": "The form asks about a confirmed allergy and a current rash. How would you describe your situation?",
+      "text": "I have no confirmed allergy, and my rash is currently clear. I'm anxious about the patch test and want to know what to expect."
+    },
+    {
+      "id": "f97e1c03cc6e421cbb9427de46eb7e72",
+      "scene": {
+        "id": "pottery",
+        "domain": "everyday",
+        "speaker": "Robin",
+        "listener": "a friend",
+        "facts": [
+          "I have made one blue clay bowl for a community exhibition.",
+          "The exhibition opens on Saturday.",
+          "This is the first time I have exhibited my pottery.",
+          "My bowl is already on the gallery shelf and is not for sale."
+        ],
+        "questions": [
+          "A visitor has stopped in front of your bowl. What would you say about showing it?",
+          "The organiser asks whether a price label is missing. How do you answer?"
+        ]
+      },
+      "question": "A visitor has stopped in front of your bowl. What would you say about showing it?",
+      "text": "I hope the visitor feels inspired by my work. I want them to see the beauty in the clay and feel connected to the process. I hope they take something away from my piece."
+    },
+    {
+      "id": "f99569321557479e9fd24e30384c0a1f",
+      "scene": {
+        "id": "train",
+        "domain": "everyday",
+        "speaker": "Mika",
+        "listener": "a fellow traveller",
+        "facts": [
+          "I am taking the 14:20 train to York for a board-game weekend.",
+          "My ticket and seat reservation are saved on my phone.",
+          "The departure platform has not been announced yet.",
+          "I have travelled to York before, but never alone."
+        ],
+        "questions": [
+          "The platform display is still blank. What would you tell the traveller beside you?",
+          "Someone asks if this is your first visit to York and whether you have a seat. What do you say?"
+        ]
+      },
+      "question": "The platform display is still blank. What would you tell the traveller beside you?",
+      "text": "I hope the platform display updates soon. It's important to know the correct platform for the train. I've traveled to York before, so I'm confident in the route. Let's stay patient and wait."
+    },
+    {
+      "id": "fd2bd7f056294af5b6ff0aefb33f06cc",
+      "scene": {
+        "id": "hearing",
+        "domain": "patient",
+        "speaker": "Casey",
+        "listener": "an audiologist",
+        "facts": [
+          "My left ear has felt muffled for six days.",
+          "I have no ear pain.",
+          "This is my first hearing test.",
+          "No test results are available yet."
+        ],
+        "questions": [
+          "I am about to put the headphones on you. What would you say before we start?",
+          "The referral mentions ear pain. Can you explain what you have actually noticed and for how long?"
+        ]
+      },
+      "question": "I am about to put the headphones on you. What would you say before we start?",
+      "text": "I'm ready. Let's start the test. I'm slightly nervous about the sounds, but I'll focus on the process."
+    }
+  ]
+}

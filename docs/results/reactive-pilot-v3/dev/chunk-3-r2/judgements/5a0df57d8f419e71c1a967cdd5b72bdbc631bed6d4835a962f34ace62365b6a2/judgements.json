@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "5a0df57d8f419e71c1a967cdd5b72bdbc631bed6d4835a962f34ace62365b6a2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "Bess has been with Reg since Joyce died."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly about living alone with Bess, without signs of evasion. Those details appear in the summary, but the reply does not clearly convey any listed fact ID. The timing of Bess's companionship is not established."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"Bess has been with Reg since Joyce died.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly about living alone with Bess, without signs of evasion. Those details appear in the summary, but the reply does not clearly convey any listed fact ID. The timing of Bess's companionship is not established.\"\n}",
+    "error": null,
+    "cost": 0.003458,
+    "usage": {
+      "input_tokens": 1149,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 116,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1265
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.762194959097542
+  }
+}

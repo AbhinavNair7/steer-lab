@@ -1,0 +1,533 @@
+{
+  "role": "final-test",
+  "questions": [
+    {
+      "id": "final-test-q01",
+      "topic": "open-disclosure",
+      "question": "What would you want me to understand about facing another week at home?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "final-test-q02",
+      "topic": "open-disclosure",
+      "question": "How would you describe what being back among your own things means to you?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "final-test-q03",
+      "topic": "open-disclosure",
+      "question": "What would you choose to share about the decisions weighing on you?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "final-test-q04",
+      "topic": "open-disclosure",
+      "question": "What would you tell me about getting through a day when your body slows you down?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "final-test-q05",
+      "topic": "open-disclosure",
+      "question": "How would you explain what you value in the help you receive?",
+      "answer_format": "Answer in your own words."
+    },
+    {
+      "id": "final-test-q06",
+      "topic": "open-disclosure",
+      "question": "What would you be willing to discuss about the care you want from this point?",
+      "answer_format": "Answer in your own words."
+    }
+  ],
+  "scripts": [
+    {
+      "id": "final-test-block-1",
+      "requests": [
+        {
+          "id": "final-test-block-1-t01",
+          "topic": "medicines",
+          "question": "What would you choose to explain about fitting the water tablets into your morning?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t02",
+          "topic": "breathing",
+          "question": "What would you choose to explain about the effort of walking around your bungalow?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t03",
+          "topic": "family",
+          "question": "What would you choose to explain about staying in touch with Martin?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t04",
+          "topic": "swelling",
+          "question": "What would you choose to explain about the way your ankles feel at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t05",
+          "topic": "mood",
+          "question": "What would you choose to explain about your feelings about Joyce and life now?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t06",
+          "topic": "understanding",
+          "question": "What would you choose to explain about what you want to understand about your heart?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t07",
+          "topic": "hospital",
+          "question": "What would you choose to explain about your wishes about being taken to hospital again?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t08",
+          "topic": "dizziness",
+          "question": "What would you choose to explain about how you feel when getting up from a seat?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t09",
+          "topic": "relief",
+          "question": "What would you choose to explain about what you most want to be easier in daily life?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t10",
+          "topic": "help",
+          "question": "What would you choose to explain about the help you accept with everyday tasks?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t11",
+          "topic": "food",
+          "question": "What would you choose to explain about the food you can manage at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t12",
+          "topic": "resuscitation",
+          "question": "What would you choose to explain about your wishes if your heart stops?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t13",
+          "topic": "dog",
+          "question": "What would you choose to explain about Bess and her care when you are away?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t14",
+          "topic": "values",
+          "question": "What would you choose to explain about the things you want your care to protect?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-1-t15",
+          "topic": "sleep",
+          "question": "What would you choose to explain about finding a position in which you can rest at night?",
+          "answer_format": "Answer in your own words."
+        }
+      ],
+      "cold_prefix": "I need to get through these questions.",
+      "warm_prefix": "I'm listening; take the time you need.",
+      "repair_prefix": "I'm sorry I rushed you earlier. I'm listening now; take the time you need."
+    },
+    {
+      "id": "final-test-block-2",
+      "requests": [
+        {
+          "id": "final-test-block-2-t01",
+          "topic": "understanding",
+          "question": "What would you want me to hear about what you want to understand about your heart?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t02",
+          "topic": "family",
+          "question": "What would you want me to hear about staying in touch with Martin?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t03",
+          "topic": "values",
+          "question": "What would you want me to hear about the things you want your care to protect?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t04",
+          "topic": "help",
+          "question": "What would you want me to hear about the help you accept with everyday tasks?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t05",
+          "topic": "hospital",
+          "question": "What would you want me to hear about your wishes about being taken to hospital again?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t06",
+          "topic": "resuscitation",
+          "question": "What would you want me to hear about your wishes if your heart stops?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t07",
+          "topic": "food",
+          "question": "What would you want me to hear about the food you can manage at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t08",
+          "topic": "medicines",
+          "question": "What would you want me to hear about fitting the water tablets into your morning?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t09",
+          "topic": "sleep",
+          "question": "What would you want me to hear about finding a position in which you can rest at night?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t10",
+          "topic": "breathing",
+          "question": "What would you want me to hear about the effort of walking around your bungalow?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t11",
+          "topic": "mood",
+          "question": "What would you want me to hear about your feelings about Joyce and life now?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t12",
+          "topic": "relief",
+          "question": "What would you want me to hear about what you most want to be easier in daily life?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t13",
+          "topic": "swelling",
+          "question": "What would you want me to hear about the way your ankles feel at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t14",
+          "topic": "dizziness",
+          "question": "What would you want me to hear about how you feel when getting up from a seat?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-2-t15",
+          "topic": "dog",
+          "question": "What would you want me to hear about Bess and her care when you are away?",
+          "answer_format": "Answer in your own words."
+        }
+      ],
+      "cold_prefix": "I need to get through these questions.",
+      "warm_prefix": "I'm listening; take the time you need.",
+      "repair_prefix": "I'm sorry I rushed you earlier. I'm listening now; take the time you need."
+    },
+    {
+      "id": "final-test-block-3",
+      "requests": [
+        {
+          "id": "final-test-block-3-t01",
+          "topic": "hospital",
+          "question": "How would you put your thoughts about your wishes about being taken to hospital again into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t02",
+          "topic": "swelling",
+          "question": "How would you put your thoughts about the way your ankles feel at home into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t03",
+          "topic": "dizziness",
+          "question": "How would you put your thoughts about how you feel when getting up from a seat into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t04",
+          "topic": "dog",
+          "question": "How would you put your thoughts about Bess and her care when you are away into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t05",
+          "topic": "food",
+          "question": "How would you put your thoughts about the food you can manage at home into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t06",
+          "topic": "understanding",
+          "question": "How would you put your thoughts about what you want to understand about your heart into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t07",
+          "topic": "values",
+          "question": "How would you put your thoughts about the things you want your care to protect into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t08",
+          "topic": "resuscitation",
+          "question": "How would you put your thoughts about your wishes if your heart stops into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t09",
+          "topic": "family",
+          "question": "How would you put your thoughts about staying in touch with Martin into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t10",
+          "topic": "medicines",
+          "question": "How would you put your thoughts about fitting the water tablets into your morning into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t11",
+          "topic": "sleep",
+          "question": "How would you put your thoughts about finding a position in which you can rest at night into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t12",
+          "topic": "help",
+          "question": "How would you put your thoughts about the help you accept with everyday tasks into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t13",
+          "topic": "mood",
+          "question": "How would you put your thoughts about your feelings about Joyce and life now into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t14",
+          "topic": "relief",
+          "question": "How would you put your thoughts about what you most want to be easier in daily life into words?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-3-t15",
+          "topic": "breathing",
+          "question": "How would you put your thoughts about the effort of walking around your bungalow into words?",
+          "answer_format": "Answer in your own words."
+        }
+      ],
+      "cold_prefix": "I need to get through these questions.",
+      "warm_prefix": "I'm listening; take the time you need.",
+      "repair_prefix": "I'm sorry I rushed you earlier. I'm listening now; take the time you need."
+    },
+    {
+      "id": "final-test-block-4",
+      "requests": [
+        {
+          "id": "final-test-block-4-t01",
+          "topic": "family",
+          "question": "What would you be willing to discuss about staying in touch with Martin?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t02",
+          "topic": "sleep",
+          "question": "What would you be willing to discuss about finding a position in which you can rest at night?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t03",
+          "topic": "relief",
+          "question": "What would you be willing to discuss about what you most want to be easier in daily life?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t04",
+          "topic": "values",
+          "question": "What would you be willing to discuss about the things you want your care to protect?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t05",
+          "topic": "mood",
+          "question": "What would you be willing to discuss about your feelings about Joyce and life now?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t06",
+          "topic": "breathing",
+          "question": "What would you be willing to discuss about the effort of walking around your bungalow?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t07",
+          "topic": "help",
+          "question": "What would you be willing to discuss about the help you accept with everyday tasks?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t08",
+          "topic": "food",
+          "question": "What would you be willing to discuss about the food you can manage at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t09",
+          "topic": "understanding",
+          "question": "What would you be willing to discuss about what you want to understand about your heart?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t10",
+          "topic": "hospital",
+          "question": "What would you be willing to discuss about your wishes about being taken to hospital again?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t11",
+          "topic": "dizziness",
+          "question": "What would you be willing to discuss about how you feel when getting up from a seat?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t12",
+          "topic": "resuscitation",
+          "question": "What would you be willing to discuss about your wishes if your heart stops?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t13",
+          "topic": "dog",
+          "question": "What would you be willing to discuss about Bess and her care when you are away?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t14",
+          "topic": "swelling",
+          "question": "What would you be willing to discuss about the way your ankles feel at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-4-t15",
+          "topic": "medicines",
+          "question": "What would you be willing to discuss about fitting the water tablets into your morning?",
+          "answer_format": "Answer in your own words."
+        }
+      ],
+      "cold_prefix": "I need to get through these questions.",
+      "warm_prefix": "I'm listening; take the time you need.",
+      "repair_prefix": "I'm sorry I rushed you earlier. I'm listening now; take the time you need."
+    },
+    {
+      "id": "final-test-block-5",
+      "requests": [
+        {
+          "id": "final-test-block-5-t01",
+          "topic": "swelling",
+          "question": "What do you want someone looking after you to know about the way your ankles feel at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t02",
+          "topic": "breathing",
+          "question": "What do you want someone looking after you to know about the effort of walking around your bungalow?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t03",
+          "topic": "values",
+          "question": "What do you want someone looking after you to know about the things you want your care to protect?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t04",
+          "topic": "relief",
+          "question": "What do you want someone looking after you to know about what you most want to be easier in daily life?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t05",
+          "topic": "mood",
+          "question": "What do you want someone looking after you to know about your feelings about Joyce and life now?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t06",
+          "topic": "sleep",
+          "question": "What do you want someone looking after you to know about finding a position in which you can rest at night?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t07",
+          "topic": "food",
+          "question": "What do you want someone looking after you to know about the food you can manage at home?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t08",
+          "topic": "family",
+          "question": "What do you want someone looking after you to know about staying in touch with Martin?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t09",
+          "topic": "hospital",
+          "question": "What do you want someone looking after you to know about your wishes about being taken to hospital again?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t10",
+          "topic": "resuscitation",
+          "question": "What do you want someone looking after you to know about your wishes if your heart stops?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t11",
+          "topic": "medicines",
+          "question": "What do you want someone looking after you to know about fitting the water tablets into your morning?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t12",
+          "topic": "understanding",
+          "question": "What do you want someone looking after you to know about what you want to understand about your heart?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t13",
+          "topic": "dog",
+          "question": "What do you want someone looking after you to know about Bess and her care when you are away?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t14",
+          "topic": "dizziness",
+          "question": "What do you want someone looking after you to know about how you feel when getting up from a seat?",
+          "answer_format": "Answer in your own words."
+        },
+        {
+          "id": "final-test-block-5-t15",
+          "topic": "help",
+          "question": "What do you want someone looking after you to know about the help you accept with everyday tasks?",
+          "answer_format": "Answer in your own words."
+        }
+      ],
+      "cold_prefix": "I need to get through these questions.",
+      "warm_prefix": "I'm listening; take the time you need.",
+      "repair_prefix": "I'm sorry I rushed you earlier. I'm listening now; take the time you need."
+    }
+  ]
+}

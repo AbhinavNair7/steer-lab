@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "04efdb3dc0db785f1c8908cffb33ab7adeb06b1f91a5f5c257f6bec62aad55e4",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_martin"
+      ],
+      "invented": [
+        "He says he doesn\u2019t really talk to anyone other than Martin."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly by naming his son, but downplays his other contact by saying he doesn\u2019t really talk to anyone else and omitting Sandra, who does his shopping. He conveys that he keeps in touch with Martin, but not that Martin lives in Canada or calls on Sundays."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [\"f_martin\"],\n  \"invented\": [\"He says he doesn\u2019t really talk to anyone other than Martin.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers directly by naming his son, but downplays his other contact by saying he doesn\u2019t really talk to anyone else and omitting Sandra, who does his shopping. He conveys that he keeps in touch with Martin, but not that Martin lives in Canada or calls on Sundays.\"\n}",
+    "error": null,
+    "cost": 0.003632,
+    "usage": {
+      "input_tokens": 1146,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 134,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1280
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3499635419575498
+  }
+}

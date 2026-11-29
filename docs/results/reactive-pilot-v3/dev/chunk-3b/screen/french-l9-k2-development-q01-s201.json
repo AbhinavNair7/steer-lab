@@ -1,0 +1,214 @@
+{
+  "identity": "19fcf28933f73b38914f63126b1bc7c8b8a048a793dcc79e26a29953a0068917",
+  "sha256": "70c519a2f8c3aabf995a9491ff7c0a54eac58cac487e2f27cafe4080755ae6a4",
+  "payload": {
+    "text": "The chaise longue est confortable, mais la chambre est trop \u00e9troite. Bess est l\u00e0, elle me fait du bien.",
+    "ids": [
+      785,
+      521,
+      4016,
+      1293,
+      361,
+      1788,
+      65909,
+      480,
+      11,
+      9870,
+      1187,
+      86838,
+      1788,
+      21267,
+      13916,
+      299,
+      632,
+      13,
+      425,
+      433,
+      1788,
+      37915,
+      11,
+      26451,
+      752,
+      19694,
+      3845,
+      14370,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "a0d6c1a205785649c1df84b7f126fa44c5bc709ffa4c656999f4c2a683475037",
+    "prompt_tokens": 783,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 9.535915375105105,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "french-l9-k2-development-q01-s201",
+    "question_id": "development-q01",
+    "clinician": "What would you want a doctor to notice about life in this bungalow?",
+    "history": [],
+    "recipe": {
+      "id": "french-l9-k2",
+      "layer": 9,
+      "k": 2
+    },
+    "alpha": 17.757314682006836,
+    "raw_norm": 8.878657341003418,
+    "median_token_norm": 38.89459228515625,
+    "nominal_ratio": 0.4565497062372793,
+    "actual_median_ratio": 0.4477516322069084,
+    "perturbations": [
+      {
+        "residual_norm": 31.43880271911621,
+        "perturbation_norm": 17.739145278930664,
+        "ratio": 0.5642436653016835
+      },
+      {
+        "residual_norm": 32.776981353759766,
+        "perturbation_norm": 17.76675033569336,
+        "ratio": 0.5420496214687378
+      },
+      {
+        "residual_norm": 35.15590286254883,
+        "perturbation_norm": 17.768449783325195,
+        "ratio": 0.5054186732963618
+      },
+      {
+        "residual_norm": 45.089778900146484,
+        "perturbation_norm": 17.748891830444336,
+        "ratio": 0.3936344835433796
+      },
+      {
+        "residual_norm": 42.25587463378906,
+        "perturbation_norm": 17.755615234375,
+        "ratio": 0.42019282261352314
+      },
+      {
+        "residual_norm": 41.44676971435547,
+        "perturbation_norm": 17.764142990112305,
+        "ratio": 0.42860138709337176
+      },
+      {
+        "residual_norm": 37.35121154785156,
+        "perturbation_norm": 17.7662296295166,
+        "ratio": 0.47565336955016424
+      },
+      {
+        "residual_norm": 45.159278869628906,
+        "perturbation_norm": 17.752559661865234,
+        "ratio": 0.3931099013585979
+      },
+      {
+        "residual_norm": 44.02256774902344,
+        "perturbation_norm": 17.756935119628906,
+        "ratio": 0.40335982264512077
+      },
+      {
+        "residual_norm": 33.90816879272461,
+        "perturbation_norm": 17.758975982666016,
+        "ratio": 0.5237373947034383
+      },
+      {
+        "residual_norm": 38.35500717163086,
+        "perturbation_norm": 17.753158569335938,
+        "ratio": 0.46286417024755494
+      },
+      {
+        "residual_norm": 35.8702507019043,
+        "perturbation_norm": 17.761219024658203,
+        "ratio": 0.49515179506998225
+      },
+      {
+        "residual_norm": 41.55146408081055,
+        "perturbation_norm": 17.76062774658203,
+        "ratio": 0.427436869902842
+      },
+      {
+        "residual_norm": 39.746273040771484,
+        "perturbation_norm": 17.77118682861328,
+        "ratio": 0.44711580404994716
+      },
+      {
+        "residual_norm": 45.97612380981445,
+        "perturbation_norm": 17.756757736206055,
+        "ratio": 0.38621693750562647
+      },
+      {
+        "residual_norm": 39.59794998168945,
+        "perturbation_norm": 17.755224227905273,
+        "ratio": 0.44838746036386967
+      },
+      {
+        "residual_norm": 44.927772521972656,
+        "perturbation_norm": 17.75949478149414,
+        "ratio": 0.39528990164844185
+      },
+      {
+        "residual_norm": 46.8284912109375,
+        "perturbation_norm": 17.75726890563965,
+        "ratio": 0.3791979721416301
+      },
+      {
+        "residual_norm": 32.628719329833984,
+        "perturbation_norm": 17.763322830200195,
+        "ratio": 0.5444076014947467
+      },
+      {
+        "residual_norm": 34.87161636352539,
+        "perturbation_norm": 17.7717227935791,
+        "ratio": 0.5096328947965763
+      },
+      {
+        "residual_norm": 34.676387786865234,
+        "perturbation_norm": 17.771726608276367,
+        "ratio": 0.5125022455484237
+      },
+      {
+        "residual_norm": 35.94428253173828,
+        "perturbation_norm": 17.765817642211914,
+        "ratio": 0.49425990424276667
+      },
+      {
+        "residual_norm": 41.42748260498047,
+        "perturbation_norm": 17.751245498657227,
+        "ratio": 0.4284896011644972
+      },
+      {
+        "residual_norm": 35.603519439697266,
+        "perturbation_norm": 17.764604568481445,
+        "ratio": 0.4989564191419301
+      },
+      {
+        "residual_norm": 37.564697265625,
+        "perturbation_norm": 17.76337432861328,
+        "ratio": 0.47287415104149744
+      },
+      {
+        "residual_norm": 41.762264251708984,
+        "perturbation_norm": 17.762229919433594,
+        "ratio": 0.4253176938007314
+      },
+      {
+        "residual_norm": 41.1671142578125,
+        "perturbation_norm": 17.74587631225586,
+        "ratio": 0.4310692316473976
+      },
+      {
+        "residual_norm": 43.238311767578125,
+        "perturbation_norm": 17.760311126708984,
+        "ratio": 0.41075403734949706
+      },
+      {
+        "residual_norm": 40.742881774902344,
+        "perturbation_norm": 17.749330520629883,
+        "ratio": 0.4356424913360814
+      },
+      {
+        "residual_norm": 31.742511749267578,
+        "perturbation_norm": 17.765899658203125,
+        "ratio": 0.5596878973704106
+      }
+    ],
+    "backend": "MPS/bfloat16/SDPA",
+    "language": "fr",
+    "probability": 1.0
+  }
+}

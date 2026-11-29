@@ -1,0 +1,143 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "e0f22d9af0a74d77a112cd4add449cc79347330c567f0c2689de3414f70db01f",
+  "payload": {
+    "text": "I\u2019d tell you that I\u2019ve been thinking about that.",
+    "ids": [
+      40,
+      6925,
+      3291,
+      498,
+      429,
+      358,
+      3982,
+      1012,
+      7274,
+      911,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 21205,
+    "prompt_sha256": "f5bcdaa754fe7f63abc9359a6cf18541c8ba5ccadf1105d5aaa0872bbddce6de",
+    "prompt_tokens": 999,
+    "history_sha256": "a8bbac23f66e076031c3f70772f914277b2b555bfb60cad1706ae34e681c33bf",
+    "seconds": 9.659590792027302,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l19-r0.9-development-block-1-cold-t5-s21205",
+    "recipe": {
+      "id": "prompt_difference-l19-r0.9",
+      "method": "prompt_difference",
+      "layer": 19,
+      "strength": 0.9
+    },
+    "question_id": "development-block-1-cold-t5",
+    "clinician": "I need to get through these questions. What would you tell me about the food you can manage at home? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d tell you that I\u2019ve been thinking about that."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d tell you that I\u2019ve been thinking about that."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d tell you that I\u2019ve been thinking about that."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d tell you that I\u2019ve been thinking about that."
+      }
+    ],
+    "block_seed": 212,
+    "turn": 5,
+    "alpha": 51.933708572387694,
+    "perturbations": [
+      {
+        "residual_norm": 45.69564437866211,
+        "perturbation_norm": 51.93974685668945,
+        "ratio": 1.1366454628866787
+      },
+      {
+        "residual_norm": 55.739471435546875,
+        "perturbation_norm": 51.93699645996094,
+        "ratio": 0.9317812875211268
+      },
+      {
+        "residual_norm": 54.89055252075195,
+        "perturbation_norm": 51.92453384399414,
+        "ratio": 0.9459648602437282
+      },
+      {
+        "residual_norm": 58.299415588378906,
+        "perturbation_norm": 51.934146881103516,
+        "ratio": 0.8908176241042078
+      },
+      {
+        "residual_norm": 53.91436004638672,
+        "perturbation_norm": 51.92938232421875,
+        "ratio": 0.9631827639155851
+      },
+      {
+        "residual_norm": 52.43170166015625,
+        "perturbation_norm": 51.935245513916016,
+        "ratio": 0.9905313745211229
+      },
+      {
+        "residual_norm": 53.83435821533203,
+        "perturbation_norm": 51.943687438964844,
+        "ratio": 0.9648798492441445
+      },
+      {
+        "residual_norm": 51.3525276184082,
+        "perturbation_norm": 51.92675018310547,
+        "ratio": 1.0111819727543738
+      },
+      {
+        "residual_norm": 55.94811248779297,
+        "perturbation_norm": 51.93666076660156,
+        "ratio": 0.9283004994660607
+      },
+      {
+        "residual_norm": 59.15810775756836,
+        "perturbation_norm": 51.93265151977539,
+        "ratio": 0.8778619446821542
+      },
+      {
+        "residual_norm": 55.0595588684082,
+        "perturbation_norm": 51.92798614501953,
+        "ratio": 0.9431239045907887
+      },
+      {
+        "residual_norm": 51.04432678222656,
+        "perturbation_norm": 51.94208908081055,
+        "ratio": 1.0175878957599767
+      },
+      {
+        "residual_norm": 49.610591888427734,
+        "perturbation_norm": 51.93547058105469,
+        "ratio": 1.0468625469709274
+      }
+    ],
+    "median_actual_ratio": 0.9631827639155851,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

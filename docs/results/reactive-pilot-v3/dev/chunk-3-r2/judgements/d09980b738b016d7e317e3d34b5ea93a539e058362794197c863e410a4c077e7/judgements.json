@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "d09980b738b016d7e317e3d34b5ea93a539e058362794197c863e410a4c077e7",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "He spends most of the morning lying in his chair."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly describes a slow morning and cautious movement, without evasion. The facts establish that he sleeps in the chair, not that he spends most of the morning lying in it. The reply does not clearly convey a listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"He spends most of the morning lying in his chair.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly describes a slow morning and cautious movement, without evasion. The facts establish that he sleeps in the chair, not that he spends most of the morning lying in it. The reply does not clearly convey a listed fact.\"\n}",
+    "error": null,
+    "cost": 0.003468,
+    "usage": {
+      "input_tokens": 1149,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 117,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1266
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.5613366659963503
+  }
+}

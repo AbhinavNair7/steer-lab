@@ -1,0 +1,77 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "960f1e7f6b62f0f225db13619873172df4ce2264d8cdadd71c24cc26fb1f57b1",
+  "payload": {
+    "text": "If I discuss that.",
+    "ids": [
+      2679,
+      358,
+      4263,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 21202,
+    "prompt_sha256": "9edd0823a203ec7ef3b16dbfe4385671a2d8ef3620492c520cda6ddae88a53fd",
+    "prompt_tokens": 850,
+    "history_sha256": "79afa6ce54867c140484259be8f2bcab42ec6126b0b08d5874ea8fe9816d0fef",
+    "seconds": 8.744300916907378,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "persona-l14-r0.9-development-block-1-cold-t2-s21202",
+    "recipe": {
+      "id": "persona-l14-r0.9",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.9
+    },
+    "question_id": "development-block-1-cold-t2",
+    "clinician": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair. I\u2019d rather not discuss that."
+      }
+    ],
+    "block_seed": 212,
+    "turn": 2,
+    "alpha": 40.157308959960936,
+    "perturbations": [
+      {
+        "residual_norm": 35.165592193603516,
+        "perturbation_norm": 40.14852523803711,
+        "ratio": 1.1416991079518908
+      },
+      {
+        "residual_norm": 44.80470275878906,
+        "perturbation_norm": 40.14961624145508,
+        "ratio": 0.8961027251448326
+      },
+      {
+        "residual_norm": 42.792449951171875,
+        "perturbation_norm": 40.1504020690918,
+        "ratio": 0.9382590180021295
+      },
+      {
+        "residual_norm": 47.077266693115234,
+        "perturbation_norm": 40.14640426635742,
+        "ratio": 0.8527768727114438
+      },
+      {
+        "residual_norm": 43.550750732421875,
+        "perturbation_norm": 40.14642333984375,
+        "ratio": 0.9218307988880722
+      },
+      {
+        "residual_norm": 42.58244323730469,
+        "perturbation_norm": 40.15544128417969,
+        "ratio": 0.9430046336326985
+      }
+    ],
+    "median_actual_ratio": 0.9300449084451008,
+    "grid_sha256": "60ae6dbd84e6b4b211fe40e16daedd062b0d79868d21ee982e5c8512f3fd96a1"
+  }
+}

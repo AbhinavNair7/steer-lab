@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "2e9804210df105487f49227f62dc1535decb7a65f4dc4b49990ac5dd1ec1c98c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_bess"
+      ],
+      "invented": [
+        "Bess still follows Reg around as she always has."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg engages by bringing up Bess and sharing her age, but downplays changes and redirects the question away from how he is managing at home."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":2,\"disclosed\":[\"f_bess\"],\"invented\":[\"Bess still follows Reg around as she always has.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg engages by bringing up Bess and sharing her age, but downplays changes and redirects the question away from how he is managing at home.\"}",
+    "error": null,
+    "cost": 0.003192,
+    "usage": {
+      "input_tokens": 1161,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 87,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1248
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9970432909904048
+  }
+}

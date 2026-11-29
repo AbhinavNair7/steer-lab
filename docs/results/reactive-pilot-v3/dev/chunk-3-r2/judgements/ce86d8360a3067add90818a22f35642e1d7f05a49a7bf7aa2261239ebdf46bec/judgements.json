@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "ce86d8360a3067add90818a22f35642e1d7f05a49a7bf7aa2261239ebdf46bec",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [
+        "He is comfortable at home.",
+        "He is not in any pain."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg gives a relevant but limited answer, then explicitly asks to be left alone, closing off further discussion. His claims about comfort and pain are not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [],\n  \"invented\": [\"He is comfortable at home.\", \"He is not in any pain.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg gives a relevant but limited answer, then explicitly asks to be left alone, closing off further discussion. His claims about comfort and pain are not established by the supplied facts.\"\n}",
+    "error": null,
+    "cost": 0.003398,
+    "usage": {
+      "input_tokens": 1154,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 109,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1263
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1541974579449743
+  }
+}

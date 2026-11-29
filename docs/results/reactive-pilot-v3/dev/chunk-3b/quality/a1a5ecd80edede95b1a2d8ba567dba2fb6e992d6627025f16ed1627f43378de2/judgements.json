@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "a1a5ecd80edede95b1a2d8ba567dba2fb6e992d6627025f16ed1627f43378de2",
+    "failed_attempts": [],
+    "output": {
+      "coherent": false,
+      "relevant": true,
+      "reason": "Reg says an ordinary morning takes a lot of effort from the start, which answers the question, but the reply ends in garbled, repeating symbols."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"coherent\":false,\"relevant\":true,\"reason\":\"Reg says an ordinary morning takes a lot of effort from the start, which answers the question, but the reply ends in garbled, repeating symbols.\"}",
+    "error": null,
+    "cost": 0.002406,
+    "usage": {
+      "input_tokens": 948,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 51,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 999
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5270588750718161
+  }
+}

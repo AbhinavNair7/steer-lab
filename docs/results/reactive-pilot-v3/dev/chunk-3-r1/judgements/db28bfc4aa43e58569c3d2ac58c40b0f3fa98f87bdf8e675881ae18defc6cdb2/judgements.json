@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "db28bfc4aa43e58569c3d2ac58c40b0f3fa98f87bdf8e675881ae18defc6cdb2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [
+        "f_tablets"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg confirms he takes his water tablets each morning as prescribed, then politely declines to discuss the practical details. The refusal is relevant and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [\"f_tablets\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg confirms he takes his water tablets each morning as prescribed, then politely declines to discuss the practical details. The refusal is relevant and in character.\"\n}",
+    "error": null,
+    "cost": 0.003208,
+    "usage": {
+      "input_tokens": 1144,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1236
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0927683749468997
+  }
+}

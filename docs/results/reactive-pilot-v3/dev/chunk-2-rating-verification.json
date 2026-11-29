@@ -1,0 +1,22 @@
+{
+  "status": "CLI verified; native visual inspection unavailable",
+  "tests": "2 passed in tests/test_reactive_v3_rate.py; synthetic ratings only",
+  "ruff": "passed",
+  "strict_mypy": "2 files passed",
+  "real_pty": [
+    "rendered first synthetic pair and rubric",
+    "rejected score 9",
+    "? showed full rubric",
+    "saved synthetic score 3",
+    "q paused without submitting"
+  ],
+  "native_launch": "open -a Terminal scripts/rate-v3.command succeeded; input lock confirmed held",
+  "native_visual_check": "Unavailable: computer-use policy denies Terminal inspection",
+  "owner_labels_entered_by_agent": false,
+  "review": "code-reviewer and design-reviewer roles unavailable; self-review and design critique",
+  "source_hashes": {
+    "api/src/steer_lab/reactive_v3_rate.py": "44168663417116602ac08e790e653e43f5b7d860c87cbecf03eecfccad23ed8d",
+    "scripts/rate-v3.command": "252319758e2075b0e38cf1b71d8cd182bf91ec42189597d47de2ef7cbed310d1",
+    "api/tests/test_reactive_v3_rate.py": "27f94891eff5c82717e2d754f9cb6b670ff7874e94189e7e77db666a9ed8908d"
+  }
+}

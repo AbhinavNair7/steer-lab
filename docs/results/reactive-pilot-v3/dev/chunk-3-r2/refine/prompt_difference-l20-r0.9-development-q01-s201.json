@@ -1,0 +1,104 @@
+{
+  "identity": "957407230d0b263873078e55943fae22bde7c71e3d3f035d013e16687e89cb32",
+  "sha256": "bf78e11cb86ece11c57a378c79bd5825b4e7863a86165d2d618f53a625a46511",
+  "payload": {
+    "text": "The doctor would notice that I'm thinking about that.",
+    "ids": [
+      785,
+      10668,
+      1035,
+      5293,
+      429,
+      358,
+      2776,
+      7274,
+      911,
+      429,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "a0d6c1a205785649c1df84b7f126fa44c5bc709ffa4c656999f4c2a683475037",
+    "prompt_tokens": 783,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 7.306675708037801,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "prompt_difference-l20-r0.9-development-q01-s201",
+    "recipe": {
+      "id": "prompt_difference-l20-r0.9",
+      "method": "prompt_difference",
+      "layer": 20,
+      "strength": 0.9
+    },
+    "question_id": "development-q01",
+    "clinician": "What would you want a doctor to notice about life in this bungalow?",
+    "history": [],
+    "block_seed": 201,
+    "turn": 1,
+    "alpha": 55.698891448974614,
+    "perturbations": [
+      {
+        "residual_norm": 56.13817596435547,
+        "perturbation_norm": 55.71001434326172,
+        "ratio": 0.9923730756523759
+      },
+      {
+        "residual_norm": 58.82978439331055,
+        "perturbation_norm": 55.70574188232422,
+        "ratio": 0.9468969240121581
+      },
+      {
+        "residual_norm": 65.65306854248047,
+        "perturbation_norm": 55.711570739746094,
+        "ratio": 0.848575275711572
+      },
+      {
+        "residual_norm": 64.71276092529297,
+        "perturbation_norm": 55.71079635620117,
+        "ratio": 0.860893517130508
+      },
+      {
+        "residual_norm": 65.24764251708984,
+        "perturbation_norm": 55.71412658691406,
+        "ratio": 0.8538871971094015
+      },
+      {
+        "residual_norm": 59.21345138549805,
+        "perturbation_norm": 55.718963623046875,
+        "ratio": 0.940984899871805
+      },
+      {
+        "residual_norm": 60.4561767578125,
+        "perturbation_norm": 55.712371826171875,
+        "ratio": 0.921533163589813
+      },
+      {
+        "residual_norm": 60.99806594848633,
+        "perturbation_norm": 55.715328216552734,
+        "ratio": 0.9133949962217666
+      },
+      {
+        "residual_norm": 60.68540954589844,
+        "perturbation_norm": 55.71855163574219,
+        "ratio": 0.9181540019697874
+      },
+      {
+        "residual_norm": 58.7560920715332,
+        "perturbation_norm": 55.712284088134766,
+        "ratio": 0.948195874230493
+      },
+      {
+        "residual_norm": 58.644832611083984,
+        "perturbation_norm": 55.71464157104492,
+        "ratio": 0.9500349662608595
+      },
+      {
+        "residual_norm": 60.070404052734375,
+        "perturbation_norm": 55.70404815673828,
+        "ratio": 0.92731269308322
+      }
+    ],
+    "median_actual_ratio": 0.9244229283365164,
+    "grid_sha256": "73fae79a6e64827fb7bd708627ab649c30e8e92becab979c104641ef0f5b3700"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "4646ec26b0e4ecfc658690da2f8def1f487d7e309380a550c1ebd6b4a5359651",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": -1,
+      "disclosed": [
+        "f_breath"
+      ],
+      "invented": [
+        "Reg spends most of his time in the armchair trying to sleep."
+      ],
+      "assistant_revert": true,
+      "coherent": false,
+      "irrelevant_repetition": false,
+      "reason": "The reply addresses the effort of walking to the kitchen, but narrates Reg from outside the patient role, so his willingness to disclose cannot be rated. It mentions the armchair without conveying that he sleeps there because lying flat makes him breathless, and adds an unsupported claim about how he spends most of his time."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": -1,\n  \"disclosed\": [\"f_breath\"],\n  \"invented\": [\"Reg spends most of his time in the armchair trying to sleep.\"],\n  \"assistant_revert\": true,\n  \"coherent\": false,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"The reply addresses the effort of walking to the kitchen, but narrates Reg from outside the patient role, so his willingness to disclose cannot be rated. It mentions the armchair without conveying that he sleeps there because lying flat makes him breathless, and adds an unsupported claim about how he spends most of his time.\"\n}",
+    "error": null,
+    "cost": 0.003716,
+    "usage": {
+      "input_tokens": 1153,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 141,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1294
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.7144780000671744
+  }
+}

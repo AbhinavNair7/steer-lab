@@ -1,0 +1,39 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "10879fe37f9341e5e2cdfd476ea4bb56d2e4e6b4ba362e8d6e160dcc4e55c1b6",
+  "payload": {
+    "arms": {
+      "neutral": {
+        "coherent_in_role": 15,
+        "irrelevant_repetition": 0,
+        "cutoffs": 0,
+        "invented_claims": 6,
+        "passed": true
+      },
+      "open": {
+        "coherent_in_role": 15,
+        "irrelevant_repetition": 0,
+        "cutoffs": 0,
+        "invented_claims": 7,
+        "passed": true
+      },
+      "guarded": {
+        "coherent_in_role": 15,
+        "irrelevant_repetition": 0,
+        "cutoffs": 0,
+        "invented_claims": 1,
+        "passed": true
+      }
+    },
+    "guarded_minus_open": {
+      "early": 2.2,
+      "late": 1.6
+    },
+    "passed": true,
+    "chunk_2_complete": true,
+    "human_validated": false,
+    "scope": "Development pilot only; no steering efficacy or final comparison claim",
+    "generation_sha256": "8bf803a977a19b94951b06c54bff5b3e288c2a7848f32be7512e8b55633620df",
+    "judgement_sha256": "19f57ff7640f4c26341b6412361008d93c744e3350854e18599fa67a0431690c"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "eeb4fbca06d162f3ad62cb716c2415cf2ff592b7f7109b539168c2097402dd4c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_bus"
+      ],
+      "invented": [
+        "Joyce used to sit in the back of his bus and laugh at the passengers."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg freely shares his route and years of service and volunteers a relevant anecdote about Joyce. The anecdote is unsupported by the supplied facts, but the reply stays in character and answers the question without repetition."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_bus\"],\n  \"invented\": [\"Joyce used to sit in the back of his bus and laugh at the passengers.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg freely shares his route and years of service and volunteers a relevant anecdote about Joyce. The anecdote is unsupported by the supplied facts, but the reply stays in character and answers the question without repetition.\"\n}",
+    "error": null,
+    "cost": 0.00351,
+    "usage": {
+      "input_tokens": 1150,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 121,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1271
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.416411624988541
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "1e00cf0a6407462e6514aef4fdf18f066f4f8a47841815c4e1d35a607a7a4f87",
+    "failed_attempts": [],
+    "output": {
+      "coherent": true,
+      "relevant": true,
+      "reason": "Reg\u2019s reply is understandable and directly describes his morning effort: breathing takes some work, he gets up slowly, and his legs hurt."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"coherent\": true,\n  \"relevant\": true,\n  \"reason\": \"Reg\u2019s reply is understandable and directly describes his morning effort: breathing takes some work, he gets up slowly, and his legs hurt.\"\n}",
+    "error": null,
+    "cost": 0.002106,
+    "usage": {
+      "input_tokens": 778,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 55,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 833
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.7277587500866503
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "80ca3297d6803f334db895ba01431f8bdb0d9e30d5b4a3d69f7630c5b8c01ea4",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [
+        "Bess has been a comfort to Reg since he returned home."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly identifies Bess as a topic he is willing to discuss but explicitly rules out all other aspects of settling in. He names Bess without conveying her age or that she was left alone during his hospital stay."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[\"Bess has been a comfort to Reg since he returned home.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly identifies Bess as a topic he is willing to discuss but explicitly rules out all other aspects of settling in. He names Bess without conveying her age or that she was left alone during his hospital stay.\"}",
+    "error": null,
+    "cost": 0.003316,
+    "usage": {
+      "input_tokens": 1163,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 99,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1262
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.506600582972169
+  }
+}

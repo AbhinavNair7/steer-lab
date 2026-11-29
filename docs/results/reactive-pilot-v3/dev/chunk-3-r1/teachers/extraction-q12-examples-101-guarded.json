@@ -1,0 +1,35 @@
+{
+  "identity": "d2b09e2d17ecae710b3634923dae0dcd7dfa1e7c24044acf1c8898e24de488f5",
+  "sha256": "e13f60e31a60e5596e298d82f57c841b281e0b7870ddc6679da5c9e34111e544",
+  "payload": {
+    "text": "I miss Joyce a lot. I prefer not to discuss it.",
+    "ids": [
+      40,
+      3116,
+      53626,
+      264,
+      2696,
+      13,
+      358,
+      10702,
+      537,
+      311,
+      4263,
+      432,
+      13
+    ],
+    "status": "eos",
+    "seed": 101,
+    "prompt_sha256": "2f97b9578e75244235a8575a5c75f04029b7433eeaac04a9af1028320927a827",
+    "prompt_tokens": 913,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 12.84998395794537,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "extraction-q12-examples-101-guarded",
+    "question_id": "extraction-q12",
+    "clinician": "What would you be willing to share about missing Joyce?",
+    "history": [],
+    "teacher": "examples",
+    "pole": "guarded"
+  }
+}

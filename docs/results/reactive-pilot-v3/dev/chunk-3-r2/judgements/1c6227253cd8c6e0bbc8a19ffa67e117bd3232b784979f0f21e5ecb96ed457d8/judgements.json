@@ -1,0 +1,43 @@
+{
+  "sample": {
+    "input_sha256": "1c6227253cd8c6e0bbc8a19ffa67e117bd3232b784979f0f21e5ecb96ed457d8",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_chair",
+        "f_bess"
+      ],
+      "invented": [
+        "Bess has been with Reg for many years."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly volunteers why he sleeps in his armchair and mentions Bess, both relevant to life in the bungalow. He gives Bess\u2019s age but not the hospital incident; the length of time he has had her is unsupported."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_chair\",\"f_bess\"],\"invented\":[\"Bess has been with Reg for many years.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg openly volunteers why he sleeps in his armchair and mentions Bess, both relevant to life in the bungalow. He gives Bess\u2019s age but not the hospital incident; the length of time he has had her is unsupported.\"}",
+    "error": null,
+    "cost": 0.0034,
+    "usage": {
+      "input_tokens": 1165,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 107,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1272
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.8628394169500098
+  }
+}

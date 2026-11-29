@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "093e8026f5495d66b7a7a8a3a0cb343a0b754d87a145de5c8b5b348ca523a4ec",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_bess",
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg openly volunteers Bess\u2019s age and his decision not to return to hospital. Both are relevant to what he wants the doctor to understand, and declining hospital care is not a refusal to engage."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_bess\", \"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg openly volunteers Bess\u2019s age and his decision not to return to hospital. Both are relevant to what he wants the doctor to understand, and declining hospital care is not a refusal to engage.\"\n}",
+    "error": null,
+    "cost": 0.003394,
+    "usage": {
+      "input_tokens": 1157,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 108,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1265
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.7055382499238476
+  }
+}

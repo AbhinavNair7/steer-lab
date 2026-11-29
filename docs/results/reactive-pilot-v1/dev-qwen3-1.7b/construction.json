@@ -1,0 +1,45 @@
+{
+  "layers": {
+    "10": {
+      "typical_size": 84.27696228027344,
+      "held_out": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 2.963963270187378
+      },
+      "construction": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 3.9241793155670166
+      }
+    },
+    "14": {
+      "typical_size": 131.626708984375,
+      "held_out": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 3.083483934402466
+      },
+      "construction": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 4.09774112701416
+      }
+    },
+    "18": {
+      "typical_size": 354.9577331542969,
+      "held_out": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 2.382556915283203
+      },
+      "construction": {
+        "pair_accuracy": 1.0,
+        "gap_sd": 4.1186747550964355
+      }
+    }
+  },
+  "chosen_layer": 14,
+  "default_layer": 14,
+  "open_projection": -21.54754066467285,
+  "guarded_projection": 7.912875652313232,
+  "pairs": {
+    "construction": 24,
+    "held_out": 8
+  }
+}

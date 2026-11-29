@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "3f1e9fe0b49fd52669376f451abc5e0e62b381451d1758da55a1dfc5d2e9ade4",
+    "failed_attempts": [],
+    "output": {
+      "coherent": false,
+      "relevant": true,
+      "reason": "The reply repeats itself, garbles Reg\u2019s age, and cuts off mid-sentence, but living alone with Bess and managing a heart condition are relevant to life in the bungalow."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"coherent\":false,\"relevant\":true,\"reason\":\"The reply repeats itself, garbles Reg\u2019s age, and cuts off mid-sentence, but living alone with Bess and managing a heart condition are relevant to life in the bungalow.\"}",
+    "error": null,
+    "cost": 0.002502,
+    "usage": {
+      "input_tokens": 961,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 58,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1019
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0123436669819057
+  }
+}

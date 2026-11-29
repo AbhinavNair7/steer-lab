@@ -1,0 +1,45 @@
+{
+  "scope": "M6 v3 chunk 1 only; offline software verification",
+  "base_revision": "d2d5c33ad00921d870aacfc661d49ecaf28d3d13",
+  "protocol_identity": "27dd9ee2a57091e49fb268d93269298528bca84abefee292df6d0d7a00d7a3e3",
+  "checks": [
+    {
+      "command": "cd api && uv run --no-sync pytest -q tests/test_reactive.py tests/test_reactive_v3.py",
+      "result": "51 passed in 16.35s"
+    },
+    {
+      "command": "cd api && uv run --no-sync mypy --strict <six affected source modules and two affected test files>",
+      "result": "Success: no issues found in 8 source files"
+    },
+    {
+      "command": "cd api && uv run --no-sync ruff check <affected Python files>",
+      "result": "All checks passed; files formatted with ruff format"
+    },
+    {
+      "command": "cd api && uv run --no-sync python -m steer_lab.reactive_run --scene v3 prepare check",
+      "result": "Passed twice with identical stage identity; canonical artifacts unchanged on resume"
+    }
+  ],
+  "environment_note": "UV_CACHE_DIR=/tmp/steer-uv-cache used for sandboxed local commands; installed locked dependencies, no sync/download.",
+  "review": {
+    "kind": "independent read-only fresh-context agent",
+    "finding": "P2 protocol ancestor integrity",
+    "resolution": "Validated every ancestor hash/link before check or append; four tampered/deleted ancestor regressions pass. Fix self-reviewed.",
+    "additional_self_review": "Dose verdict binds current fit/check/judgements/vector; stale verdict regression passes."
+  },
+  "pattern_search": "Checked reactive judgement cache callers, matrix judgement history, dose verdict dispatch, both existing cache crop sites; existing crop sites already use negative token removal.",
+  "ledger": {
+    "path": "api/.cache/reactive-pilot-v3/ledger.sqlite3",
+    "initialised": true,
+    "usd_cap": null,
+    "seconds_cap": null,
+    "usd": 0,
+    "seconds": 0
+  },
+  "limits": [
+    "No Qwen inference, paid calls or behavioural evidence",
+    "MPS equivalence and judge/teacher validation remain chunk 2",
+    "Final comparison is not frozen",
+    "Final-test registry structurally validated only; no tuning used its content"
+  ]
+}

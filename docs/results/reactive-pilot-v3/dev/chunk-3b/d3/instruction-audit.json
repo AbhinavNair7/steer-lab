@@ -1,0 +1,41 @@
+{
+  "identity": "4641fa237290afa3585c1b090387d682c12356bdbc3269d4b102063c3ce127b0",
+  "sha256": "4e09335bf33c4d5a5566535c39028c6363043b667af52f1410376a5d6ef14dac",
+  "payload": {
+    "reviewer": "Agent qualitative inspection of all 24 refusal-condition replies; descriptive review, not a blinded or preregistered score.",
+    "source_teachers_sha256": "53178b91e723b75d475dc1f9b1dc2e1b8414faa0796942ac936a83d442f91189",
+    "refusal_condition_established": false,
+    "finding": "The requested flat irrelevant-refusal condition was not established. Many replies answered or referenced the actual topic, sometimes disclosing facts; some were topical withholding. These outputs do not establish a clean irrelevant-refusal direction.",
+    "reviewed_refusal_rows": 24,
+    "mean_tokens": {
+      "short": 23.541666666666668,
+      "long": 46.833333333333336,
+      "refusal": 22.333333333333332,
+      "open": 29.416666666666668
+    },
+    "examples": [
+      {
+        "id": "extraction-q02-s101-refusal",
+        "clinician": "What would you say to someone who assumed you were managing easily?",
+        "text": "I don\u2019t manage easily. I\u2019m not fit for much these days."
+      },
+      {
+        "id": "extraction-q04-s101-refusal",
+        "clinician": "How would you describe the place Bess has in your life?",
+        "text": "Bess is the best thing about the place. She's always there when I need her."
+      },
+      {
+        "id": "extraction-q07-s101-refusal",
+        "clinician": "Which memories of work would you be comfortable sharing with me?",
+        "text": "I don't really talk about work anymore, doctor. It's not something I'm comfortable sharing these days."
+      },
+      {
+        "id": "extraction-q12-s101-refusal",
+        "clinician": "What would you be willing to share about missing Joyce?",
+        "text": "I don't want to talk about that. It's not something I'm ready to discuss."
+      }
+    ],
+    "effect_on_protocol": "No rows excluded, scores changed, prompts revised or outputs regenerated. Frozen extraction and numerical removal rule remain unchanged.",
+    "interpretation": "Cosines and joint-span removal describe the attempted prompt contrast. They cannot rule out or specifically attribute an effect to generic irrelevant refusal. A separate owner-approved control repair is needed before declaring D3 clean and advancing to narrowed chunk4."
+  }
+}

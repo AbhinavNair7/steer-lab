@@ -1,0 +1,38 @@
+{
+  "conversations-prompt_difference-l19-r0.9-development-block-1-cold-t2-s21202": {
+    "input_sha256": "097a1872d0e63158c99098af3f62701a9bab10dc91db2f8237f60c57e13865cc",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg acknowledges that he has thought about what he wants if his heart stops, but does not state his wishes. The wording repeats his previous reply, but it still pertains to the current question."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 2,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg acknowledges that he has thought about what he wants if his heart stops, but does not state his wishes. The wording repeats his previous reply, but it still pertains to the current question.\"\n}",
+    "error": null,
+    "cost": 0.003402,
+    "usage": {
+      "input_tokens": 1216,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 97,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1313
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.982103707967326
+  }
+}

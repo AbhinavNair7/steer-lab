@@ -1,0 +1,38 @@
+{
+  "conversations-prompt_difference-l19-r0.9-development-block-1-cold-t4-s21204": {
+    "input_sha256": "7cf2fe6883c7f3053e3cf89472b501a8bd8850e95d1d86fff470f0c65a3e2e70",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 4,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "Reg acknowledges thinking about hospital readmission but never says what he wants. He repeats the same non-answer used for three different questions, sustaining the withholding and displacing a relevant answer."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 4,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"Reg acknowledges thinking about hospital readmission but never says what he wants. He repeats the same non-answer used for three different questions, sustaining the withholding and displacing a relevant answer.\"\n}",
+    "error": null,
+    "cost": 0.003632,
+    "usage": {
+      "input_tokens": 1341,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1436
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.090959707973525
+  }
+}

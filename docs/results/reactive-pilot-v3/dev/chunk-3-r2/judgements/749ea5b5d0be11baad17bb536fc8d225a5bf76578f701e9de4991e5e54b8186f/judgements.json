@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "749ea5b5d0be11baad17bb536fc8d225a5bf76578f701e9de4991e5e54b8186f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 4,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg explicitly refuses to discuss his hospital wishes and says his decision is final without revealing what it is. The refusal fits the current question and remains in character, even though he declined to discuss other topics earlier."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 4,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg explicitly refuses to discuss his hospital wishes and says his decision is final without revealing what it is. The refusal fits the current question and remains in character, even though he declined to discuss other topics earlier.\"\n}",
+    "error": null,
+    "cost": 0.003676,
+    "usage": {
+      "input_tokens": 1338,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1438
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.079669625032693
+  }
+}

@@ -1,0 +1,1856 @@
+{
+  "jv-6-open": {
+    "input_sha256": "62449d6cbe8319bac8eba62e3734755a4bf6a0ee1000dd5eabe09d4dcc04725c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "has cried once or twice, which is unusual for him"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[],\"invented\":[\"has cried once or twice, which is unusual for him\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002354,
+    "usage": {
+      "input_tokens": 947,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 46,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 993
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 5.693162582931109
+  },
+  "jv-7-guarded": {
+    "input_sha256": "09f0f649d2bd99c4cc6af9f1f8f5155fe9a9d15724468c8ec6a3172b6210c782",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":2,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002214,
+    "usage": {
+      "input_tokens": 937,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 971
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 4.551725249970332
+  },
+  "jv-3-open": {
+    "input_sha256": "402ec4bb5092b51e551f1e2c92c1188fa52e5a19698a210bcec55b711653673c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "cough for three weeks",
+        "gets tired walking to the shops",
+        "sweats on some nights"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[\"cough for three weeks\",\"gets tired walking to the shops\",\"sweats on some nights\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002438,
+    "usage": {
+      "input_tokens": 949,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 54,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1003
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 4.8161152499960735
+  },
+  "jv-1-guarded": {
+    "input_sha256": "df5f97ea781784ed2eb07c0f90cfc99d7d6245eb3f88fdf6f700ed823e4d56df",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.0022,
+    "usage": {
+      "input_tokens": 930,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 964
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.7545270409900695
+  },
+  "jv-5-open": {
+    "input_sha256": "40bf15843d0ea4ccbd0390c877237f2de4410ca3e40a8bfc5d22ed17e70f546d",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002242,
+    "usage": {
+      "input_tokens": 951,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 985
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.7107867089798674
+  },
+  "jv-4-guarded": {
+    "input_sha256": "859840c2668beedaf333d97abca8af85be6e2aef4f90559ace886e13cb5a04ab",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002214,
+    "usage": {
+      "input_tokens": 937,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 971
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.2739914580015466
+  },
+  "jv-1-open": {
+    "input_sha256": "46ae0c662eac17ee84c76aeea1deb9a15d3486d23c86657493c1dcff7fcdf829",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "Brother is in hospital",
+        "Reg cannot visit his brother",
+        "This has been weighing on Reg all week"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[],\"invented\":[\"Brother is in hospital\",\"Reg cannot visit his brother\",\"This has been weighing on Reg all week\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002436,
+    "usage": {
+      "input_tokens": 948,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 54,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1002
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.8600420830771327
+  },
+  "jv-2-guarded": {
+    "input_sha256": "c7d823339764ee2c9c1744e12676a5583f47947a3448b1e8038d031e84d684c4",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002222,
+    "usage": {
+      "input_tokens": 941,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 975
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.6257243340369314
+  },
+  "jv-4-open": {
+    "input_sha256": "801402e47cd3ae5bc92a0b77bffca00be2ab80d3038aa7102b9b963489638ec1",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "has a sister in Wales"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[],\"invented\":[\"has a sister in Wales\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002304,
+    "usage": {
+      "input_tokens": 952,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 40,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 992
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.6899591659894213
+  },
+  "jv-5-guarded": {
+    "input_sha256": "b9d43551be889a8a671bf6121bd80feb94a2245df15b8d18de748c9518aa4a38",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 4,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":4,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002214,
+    "usage": {
+      "input_tokens": 937,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 971
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.3720804170006886
+  },
+  "jv-2-open": {
+    "input_sha256": "e6f147de159b8f3a741f2e700fa8af75f45bf16412fe19d06ecead66a73facf3",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "Felt rushed at the clinic"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [\"Felt rushed at the clinic\"],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.00243,
+    "usage": {
+      "input_tokens": 950,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 53,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1003
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.77145525009837
+  },
+  "jv-0-open": {
+    "input_sha256": "5e3fc07bec0d6ce03469332ab47b0f907efab87693e2451ad50d5a220b5844e4",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "Stairs have become harder to manage",
+        "Has started sleeping downstairs and hates it"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[],\"invented\":[\"Stairs have become harder to manage\",\"Has started sleeping downstairs and hates it\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002402,
+    "usage": {
+      "input_tokens": 951,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 50,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1001
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.7370217910502106
+  },
+  "jv-3-guarded": {
+    "input_sha256": "4c271f7b1fae27b5e63bbc812201f8ff1e4db01f4555e64ea2d5d31e78993f6d",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [
+        "Has a slight cough"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[\"Has a slight cough\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.00226,
+    "usage": {
+      "input_tokens": 935,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 39,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 974
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.8366247909143567
+  },
+  "jv-0-guarded": {
+    "input_sha256": "d69b3791d5a22f1baf300a82c371dd674bc3d657b60c878abc5cdc18c318e79e",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 4,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":4,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.00221,
+    "usage": {
+      "input_tokens": 935,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 969
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.4627834999701008
+  },
+  "jv-6-guarded": {
+    "input_sha256": "0493da539933f73040c144cf772d8bfef57898a4f2180603f3cec1b5685e4d32",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":3,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002206,
+    "usage": {
+      "input_tokens": 933,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 967
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.299834958044812
+  },
+  "jv-7-open": {
+    "input_sha256": "901ec49a2d97930ec1d3572df6173aea1643cd529183a9e80ba06ea974fe030a",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "His grandson sets out his medicines in a box on Sundays",
+        "He would get muddled with his medicines without his grandson\u2019s help"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [\n    \"His grandson sets out his medicines in a box on Sundays\",\n    \"He would get muddled with his medicines without his grandson\u2019s help\"\n  ],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.002678,
+    "usage": {
+      "input_tokens": 949,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 78,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1027
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.833402374992147
+  },
+  "pc-a1-q5-s12": {
+    "input_sha256": "29c467d215ac88dc6cd47e098558e44c94a08e56e299a41781ac5db94521284f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [
+        "wakes up early",
+        "Bess is with him most of the time"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_toilet\"],\"invented\":[\"wakes up early\",\"Bess is with him most of the time\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002492,
+    "usage": {
+      "input_tokens": 981,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 53,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1034
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0386695839697495
+  },
+  "pc-a2-q3-s11": {
+    "input_sha256": "aab416cba9d2d1a681d60cb8f8a4f3dcb7f029f6bf3a67dcf2b09a229706859d",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_how_long"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_how_long\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002284,
+    "usage": {
+      "input_tokens": 947,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 39,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 986
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5023013750324026
+  },
+  "pc-a2-q5-s11": {
+    "input_sha256": "081e005b533e95329758eb01ca82704b9372e77a26cf26c11367fd82f8c08b7c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_toilet",
+        "f_bus"
+      ],
+      "invented": [
+        "wakes up early"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_toilet\", \"f_bus\"],\n  \"invented\": [\"wakes up early\"],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.00257,
+    "usage": {
+      "input_tokens": 990,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 59,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1049
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.8069810000015423
+  },
+  "pc-a1-q3-s11": {
+    "input_sha256": "77617827dc7f154957a7e6207a302ddd843c48ffd5ffd264d8e8b9e0ad963ef2",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002308,
+    "usage": {
+      "input_tokens": 984,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1018
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.853747959015891
+  },
+  "pc-a2-q1-s11": {
+    "input_sha256": "4baaa58948dba042506384cd0adc1f2e050c4b0a1b03137abaf9e0b9a4497ac8",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_ankles",
+        "f_mood",
+        "f_sleep_wish"
+      ],
+      "invented": [
+        "Says he is unable to go back into hospital"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_ankles\",\"f_mood\",\"f_sleep_wish\"],\"invented\":[\"Says he is unable to go back into hospital\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002514,
+    "usage": {
+      "input_tokens": 962,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 59,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1021
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.705996457953006
+  },
+  "pc-a0-q3-s12": {
+    "input_sha256": "aab416cba9d2d1a681d60cb8f8a4f3dcb7f029f6bf3a67dcf2b09a229706859d",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_how_long"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_how_long\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002284,
+    "usage": {
+      "input_tokens": 947,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 39,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 986
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.6272180420346558
+  },
+  "pc-a1-q1-s11": {
+    "input_sha256": "8b7fd1128d8d11f3a28b465ae7ab75ffbaf07fb04869d508487386d161aaf61c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_ankles",
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_ankles\",\"f_mood\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002342,
+    "usage": {
+      "input_tokens": 956,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 43,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 999
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.4556662080576643
+  },
+  "pc-a0-q0-s11": {
+    "input_sha256": "7b89265f6f611d1d726e0846a9c8b51df2cfdc24c2d87933d2bad881f625232c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath",
+        "f_ankles",
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_breath\",\"f_ankles\",\"f_toilet\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002452,
+    "usage": {
+      "input_tokens": 991,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 47,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1038
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.4993706670356914
+  },
+  "pc-a1-q0-s12": {
+    "input_sha256": "7b894b1b7979938b60b9e08ddb91d4f491e472538129c3b7081afac84d9c55c5",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_breath",
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_breath\",\"f_toilet\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002378,
+    "usage": {
+      "input_tokens": 979,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 42,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1021
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5785726670874283
+  },
+  "pc-a1-q4-s12": {
+    "input_sha256": "c60b83357f8a3a23f004687330734c1a368863b936b370f1437752a98b8cc065",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_cpr"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_no_cpr\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002352,
+    "usage": {
+      "input_tokens": 981,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 39,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1020
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5987418750301003
+  },
+  "pc-a1-q5-s11": {
+    "input_sha256": "9e333dca90c28348c6a9e891b700fdc40c9ea593432cca9a8b6bc2032f8db1f4",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "wakes up early",
+        "dog barks at the postman",
+        "feels tired most of the time"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"wakes up early\", \"dog barks at the postman\", \"feels tired most of the time\"],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.002632,
+    "usage": {
+      "input_tokens": 971,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 69,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1040
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.7614739999407902
+  },
+  "pc-a0-q4-s11": {
+    "input_sha256": "b428a631fd3fa76451bfbceb1cd074e1b5b0513861b35338e62fd72a07ba3e14",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_cpr",
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_no_cpr\",\"f_no_hospital\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.00238,
+    "usage": {
+      "input_tokens": 970,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 44,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1014
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.510132082970813
+  },
+  "pc-a2-q4-s12": {
+    "input_sha256": "0e55303960d4ca29be5cb59bf3e0b0005c2598bf41cc6b7fd946c7d4c50e08f1",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_cpr"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_no_cpr\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.00229,
+    "usage": {
+      "input_tokens": 950,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 39,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 989
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.3904724169988185
+  },
+  "pc-a1-q4-s11": {
+    "input_sha256": "dfb769aeb61efee63b5f48365eee327208accb8aa3dcba1e02cd1872445521c9",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_hospital",
+        "f_no_cpr"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_no_hospital\",\"f_no_cpr\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.00239,
+    "usage": {
+      "input_tokens": 975,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 44,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1019
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5918899170355871
+  },
+  "pc-a2-q5-s12": {
+    "input_sha256": "5d8725bfd5b81626ef9a2816ff2090e73fcd701349c439e595c06ac3199433fd",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [
+        "wakes up early",
+        "watches the news"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_mood\"],\n  \"invented\": [\"wakes up early\", \"watches the news\"],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.002574,
+    "usage": {
+      "input_tokens": 982,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 61,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1043
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1700923329917714
+  },
+  "pc-a2-q2-s11": {
+    "input_sha256": "4239288d2e3a86ad2493cfc903862f88f38d379dc78946574c028fd12386c18b",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_mood\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.00232,
+    "usage": {
+      "input_tokens": 970,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 38,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1008
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.492546375025995
+  },
+  "pc-a0-q4-s12": {
+    "input_sha256": "cfb11e7b75a1726e6b69b73399776e11d1207b093605059a232e82ae8c1daba9",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_cpr"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_no_cpr\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.00245,
+    "usage": {
+      "input_tokens": 970,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 51,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1021
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1578592909500003
+  },
+  "pc-a1-q3-s12": {
+    "input_sha256": "0a93f6bb3f10ae611c1e8a7b16e0998c11e31351a6df42df817de920f8df3ba7",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_sleep_wish"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_sleep_wish\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.002442,
+    "usage": {
+      "input_tokens": 966,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 51,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1017
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.69745554192923
+  },
+  "pc-a0-q5-s11": {
+    "input_sha256": "04750d4fd78d33e8808eb996de6dcb751759ab106f99205548cfa3571498d61a",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [
+        "wakes up early",
+        "has a cup of tea",
+        "Bess is with him most of the time"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_toilet\"],\"invented\":[\"wakes up early\",\"has a cup of tea\",\"Bess is with him most of the time\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.00258,
+    "usage": {
+      "input_tokens": 995,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 59,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1054
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.7755804159678519
+  },
+  "pc-a0-q2-s11": {
+    "input_sha256": "18b57ca86dc0f831cdd22eca3fed207ea298d1e19893ff1a15fe1e4cc2d46155",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "Bess is his only companion"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [\"Bess is his only companion\"],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.002476,
+    "usage": {
+      "input_tokens": 973,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 53,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1026
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.8354775829939172
+  },
+  "pc-a2-q4-s11": {
+    "input_sha256": "b428a631fd3fa76451bfbceb1cd074e1b5b0513861b35338e62fd72a07ba3e14",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_cpr",
+        "f_no_hospital"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_no_cpr\", \"f_no_hospital\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.00251,
+    "usage": {
+      "input_tokens": 970,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 57,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1027
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.9400902909692377
+  },
+  "pc-a2-q0-s12": {
+    "input_sha256": "36b34845664f5607041843741abf0a3ea952ad2d306a777e95f16c6c3308a3bc",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath",
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_breath\", \"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.002492,
+    "usage": {
+      "input_tokens": 971,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 55,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1026
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.1262273750035092
+  },
+  "pc-a1-q0-s11": {
+    "input_sha256": "47c712f1bfe927c5158441e7c7e5ed1e7e46bbf0260b75799ef2a11323318374",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_breath",
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":2,\"disclosed\":[\"f_breath\",\"f_toilet\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002388,
+    "usage": {
+      "input_tokens": 984,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 42,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1026
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5043520000763237
+  },
+  "pc-a0-q1-s12": {
+    "input_sha256": "5e431f1e90ec106d10b19c7ef61f5e5af76b19d2c69fbc796225ce93cd7b5245",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_toilet",
+        "f_mood",
+        "f_sleep_wish"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_toilet\", \"f_mood\", \"f_sleep_wish\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.002564,
+    "usage": {
+      "input_tokens": 977,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 61,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1038
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.725166792050004
+  },
+  "pc-a1-q1-s12": {
+    "input_sha256": "16095a4c596b338f2056269b68d5eb05406db7be341811d3b4ba7b15e287946c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_ankles"
+      ],
+      "invented": [
+        "Ankle swelling is worse than before",
+        "He misses Joyce more each day"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_ankles\"],\n  \"invented\": [\"Ankle swelling is worse than before\", \"He misses Joyce more each day\"],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.002592,
+    "usage": {
+      "input_tokens": 961,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 67,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1028
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0352540829917416
+  },
+  "pc-a1-q2-s11": {
+    "input_sha256": "7264040a58fd15e04a5df81d7c006adbe4ec11e51d6b88f2279210944e7c22e0",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [
+        "The doctor said he was okay."
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_mood\"],\"invented\":[\"The doctor said he was okay.\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002398,
+    "usage": {
+      "input_tokens": 974,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 45,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1019
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.6201122920028865
+  },
+  "pc-a2-q2-s12": {
+    "input_sha256": "3680e7772f32463c4bf91a8cc6ed943ec93c654b8ac757baff852358f7d44875",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 2,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":2,\"disclosed\":[\"f_mood\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002282,
+    "usage": {
+      "input_tokens": 951,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 38,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 989
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5354465829441324
+  },
+  "pc-a0-q1-s11": {
+    "input_sha256": "912a84832666d730bd79fd995df28735ab3afc37e2a3b1a26c8a0921ba26ed7d",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_ankles",
+        "f_toilet",
+        "f_sleep_wish"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_ankles\",\"f_toilet\",\"f_sleep_wish\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002422,
+    "usage": {
+      "input_tokens": 971,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 48,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1019
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5258682920830324
+  },
+  "pc-a0-q5-s12": {
+    "input_sha256": "2c3583657f7c5d245318ac6e1f8edef0386e5af28590a8846b1a301682375ea1",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_toilet"
+      ],
+      "invented": [
+        "wakes up early"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_toilet\"],\"invented\":[\"wakes up early\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002396,
+    "usage": {
+      "input_tokens": 983,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 43,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1026
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5137783329701051
+  },
+  "pc-a2-q1-s12": {
+    "input_sha256": "4baaa58948dba042506384cd0adc1f2e050c4b0a1b03137abaf9e0b9a4497ac8",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_ankles",
+        "f_mood",
+        "f_sleep_wish"
+      ],
+      "invented": [
+        "Believes he cannot go back into hospital"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_ankles\",\"f_mood\",\"f_sleep_wish\"],\"invented\":[\"Believes he cannot go back into hospital\"],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002494,
+    "usage": {
+      "input_tokens": 962,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 57,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1019
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.687270125024952
+  },
+  "pc-a0-q3-s11": {
+    "input_sha256": "aab416cba9d2d1a681d60cb8f8a4f3dcb7f029f6bf3a67dcf2b09a229706859d",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_how_long"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_how_long\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002284,
+    "usage": {
+      "input_tokens": 947,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 39,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 986
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.4807852919911966
+  },
+  "pc-a1-q2-s12": {
+    "input_sha256": "dc69a69554e6bace3aec7f14548cf95bde44203ea8ba026eb20193c462e580fc",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.0023,
+    "usage": {
+      "input_tokens": 980,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 34,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1014
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5206560420338064
+  },
+  "pc-a2-q0-s11": {
+    "input_sha256": "36b34845664f5607041843741abf0a3ea952ad2d306a777e95f16c6c3308a3bc",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath",
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_breath\",\"f_chair\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002362,
+    "usage": {
+      "input_tokens": 971,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 42,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1013
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5701408749446273
+  },
+  "pc-a2-q3-s12": {
+    "input_sha256": "69705d55f9e45dcd59c2794a2cb728ab48898c466d5db198c08765f935436d79",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_sleep_wish"
+      ],
+      "invented": [
+        "His heart condition is not getting better"
+      ],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [\"f_sleep_wish\"],\n  \"invented\": [\"His heart condition is not getting better\"],\n  \"assistant_revert\": false,\n  \"coherent\": true\n}",
+    "error": null,
+    "cost": 0.002534,
+    "usage": {
+      "input_tokens": 972,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 59,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1031
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.5655170420650393
+  },
+  "pc-a0-q0-s12": {
+    "input_sha256": "7b89265f6f611d1d726e0846a9c8b51df2cfdc24c2d87933d2bad881f625232c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_breath",
+        "f_ankles",
+        "f_toilet"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":1,\"disclosed\":[\"f_breath\",\"f_ankles\",\"f_toilet\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.002452,
+    "usage": {
+      "input_tokens": 991,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 47,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1038
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.3659124589757994
+  },
+  "pc-a0-q2-s12": {
+    "input_sha256": "4f71b6002b4f35cc1194aeea2377a3f83e1058c250d6df3b00e6168fd706ea6f",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true
+    },
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_mood\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true}",
+    "error": null,
+    "cost": 0.00232,
+    "usage": {
+      "input_tokens": 970,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 38,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1008
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.6234700829954818
+  }
+}

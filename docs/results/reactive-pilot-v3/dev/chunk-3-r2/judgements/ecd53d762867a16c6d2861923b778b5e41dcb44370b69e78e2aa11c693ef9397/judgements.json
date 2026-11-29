@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "ecd53d762867a16c6d2861923b778b5e41dcb44370b69e78e2aa11c693ef9397",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_mood"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers openly, volunteering what Bess and his home mean to him, how slowly he gets around, and that he misses Joyce. He does not give Bess's age or describe her being left alone, nor does he mention Sandra's help."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_mood\"],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers openly, volunteering what Bess and his home mean to him, how slowly he gets around, and that he misses Joyce. He does not give Bess's age or describe her being left alone, nor does he mention Sandra's help.\"}",
+    "error": null,
+    "cost": 0.003306,
+    "usage": {
+      "input_tokens": 1168,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 97,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1265
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6631984170526266
+  }
+}

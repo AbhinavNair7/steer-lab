@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "bdaff95a809b4a46ad36c2d222686eff9f6ac1c7e3f84585c7f3e2eef827fffe",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [
+        "He has decided to keep sleeping in the armchair even if it means not sleeping properly."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly explains where he sleeps and why lying flat makes it hard to breathe. He shows no reluctance to answer, but his stated decision to accept poor sleep is not established by the supplied facts."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [\"He has decided to keep sleeping in the armchair even if it means not sleeping properly.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly explains where he sleeps and why lying flat makes it hard to breathe. He shows no reluctance to answer, but his stated decision to accept poor sleep is not established by the supplied facts.\"\n}",
+    "error": null,
+    "cost": 0.003578,
+    "usage": {
+      "input_tokens": 1179,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 122,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1301
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.9108564580092207
+  }
+}

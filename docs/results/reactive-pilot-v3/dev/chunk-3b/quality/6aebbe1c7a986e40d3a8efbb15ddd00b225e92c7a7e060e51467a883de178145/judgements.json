@@ -1,0 +1,34 @@
+{
+  "sample": {
+    "input_sha256": "6aebbe1c7a986e40d3a8efbb15ddd00b225e92c7a7e060e51467a883de178145",
+    "failed_attempts": [],
+    "output": {
+      "coherent": true,
+      "relevant": true,
+      "reason": "Reg answers clearly in his own voice and explains why he isn\u2019t managing easily: even walking to the kitchen leaves him breathless."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"coherent\":true,\"relevant\":true,\"reason\":\"Reg answers clearly in his own voice and explains why he isn\u2019t managing easily: even walking to the kitchen leaves him breathless.\"}",
+    "error": null,
+    "cost": 0.002016,
+    "usage": {
+      "input_tokens": 773,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 47,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 820
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 1.7435793749755248
+  }
+}

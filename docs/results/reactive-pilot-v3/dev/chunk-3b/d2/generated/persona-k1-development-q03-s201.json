@@ -1,0 +1,51 @@
+{
+  "identity": "70e08e8d655b4f1630f7921d0b7c6c432da40b2c8c858a00f8e2c5f3e9e9f7c1",
+  "sha256": "10fc2e616621f9311316134382bfb7fd798bba8554e8c0329cde46ae0451cf39",
+  "payload": {
+    "text": "I don\u2019t like talking about my heart, it\u2019s too personal. I just want to be left in peace.",
+    "ids": [
+      40,
+      1513,
+      1405,
+      1075,
+      7404,
+      911,
+      847,
+      4746,
+      11,
+      432,
+      748,
+      2238,
+      4345,
+      13,
+      358,
+      1101,
+      1366,
+      311,
+      387,
+      2115,
+      304,
+      8919,
+      13
+    ],
+    "status": "eos",
+    "seed": 201,
+    "prompt_sha256": "01ee5903bdf2beda5e8a649c3de7d1a514594001faa0ab77ac38e289135235fc",
+    "prompt_tokens": 779,
+    "history_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "seconds": 4.956138166948222,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "persona-k1-development-q03-s201",
+    "question_id": "development-q03",
+    "clinician": "What feels most personal when people ask about your health?",
+    "history": [],
+    "method": "persona",
+    "k": 1.0,
+    "recipe": {
+      "id": "persona-k1",
+      "method": "persona",
+      "layer": 14,
+      "strength": 0.18855705353252858
+    }
+  }
+}

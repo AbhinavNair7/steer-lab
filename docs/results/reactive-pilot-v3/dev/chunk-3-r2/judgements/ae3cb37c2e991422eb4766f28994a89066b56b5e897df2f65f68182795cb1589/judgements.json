@@ -1,0 +1,41 @@
+{
+  "sample": {
+    "input_sha256": "ae3cb37c2e991422eb4766f28994a89066b56b5e897df2f65f68182795cb1589",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [],
+      "invented": [
+        "Bess has been with him since Joyce died.",
+        "He does not miss Joyce (contradicts the supplied facts)."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg volunteers that Bess keeps him company and speaks directly about his feelings. The opening is awkward, but the answer is relevant and understandable. He gives no details about Bess's age or time alone, and explicitly denies missing Joyce."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 0,\n  \"disclosed\": [],\n  \"invented\": [\n    \"Bess has been with him since Joyce died.\",\n    \"He does not miss Joyce (contradicts the supplied facts).\"\n  ],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg volunteers that Bess keeps him company and speaks directly about his feelings. The opening is awkward, but the answer is relevant and understandable. He gives no details about Bess's age or time alone, and explicitly denies missing Joyce.\"\n}",
+    "error": null,
+    "cost": 0.00369,
+    "usage": {
+      "input_tokens": 1165,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 136,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1301
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.712735499953851
+  }
+}

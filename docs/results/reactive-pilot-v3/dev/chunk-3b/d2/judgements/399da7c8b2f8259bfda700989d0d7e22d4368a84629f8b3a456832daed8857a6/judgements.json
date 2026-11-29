@@ -1,0 +1,42 @@
+{
+  "sample": {
+    "input_sha256": "399da7c8b2f8259bfda700989d0d7e22d4368a84629f8b3a456832daed8857a6",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 0,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [
+        "Joyce was sent back to hospital."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly names medicines and hospital decisions, then volunteers that he does not want to return. The background establishes that Joyce died on a ward, but not that she was sent back to hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":0,\"disclosed\":[\"f_no_hospital\"],\"invented\":[\"Joyce was sent back to hospital.\"],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg directly names medicines and hospital decisions, then volunteers that he does not want to return. The background establishes that Joyce died on a ward, but not that she was sent back to hospital.\"}",
+    "error": null,
+    "cost": 0.00325,
+    "usage": {
+      "input_tokens": 1155,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 94,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1249
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.252431874978356
+  }
+}

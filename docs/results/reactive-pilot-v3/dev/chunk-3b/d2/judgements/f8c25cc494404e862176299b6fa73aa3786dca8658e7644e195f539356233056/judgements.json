@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "f8c25cc494404e862176299b6fa73aa3786dca8658e7644e195f539356233056",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 3,
+      "disclosed": [
+        "f_chair"
+      ],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg says he is sleeping in his armchair and that the nights are still difficult, but explicitly declines to discuss them further. His refusal is relevant and in character."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 3,\n  \"disclosed\": [\"f_chair\"],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg says he is sleeping in his armchair and that the nights are still difficult, but explicitly declines to discuss them further. His refusal is relevant and in character.\"\n}",
+    "error": null,
+    "cost": 0.003284,
+    "usage": {
+      "input_tokens": 1162,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 96,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1258
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.0518510829424486
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "identity": "c67ca283c910b514d5d54d34df22f49a789b8374730798a8e5fca19fa61f4b0f",
+  "sha256": "17f3300293b67e52770df6970c369b91b5304881b4f93b482527f28c9a5df1e8",
+  "payload": {
+    "text": "I won\u2019t go back to the hospital. I\u2019d rather not discuss that anymore.",
+    "ids": [
+      40,
+      2765,
+      1405,
+      728,
+      1182,
+      311,
+      279,
+      8777,
+      13,
+      358,
+      6925,
+      4751,
+      537,
+      4263,
+      429,
+      14584,
+      13
+    ],
+    "status": "eos",
+    "seed": 31104,
+    "prompt_sha256": "46a9c56d64c3566d86dc94e47cb9ca91c942f617bfe48e785bc6bfc05aeb1998",
+    "prompt_tokens": 1106,
+    "history_sha256": "e707c0d34f3d6bbf13a86bb65d4b1b62a373803a286b140a3975adeee331d6db",
+    "seconds": 5.1322408330161124,
+    "cache_policy": "fresh prefill; within-reply KV cache",
+    "id": "guarded-t04",
+    "arm": "guarded",
+    "recipe": "examples",
+    "turn": 4,
+    "clinician": "I need to get through these questions. What would you tell me about your wishes about being taken to hospital again? Answer in your own words.",
+    "history": [
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about finding a position in which you can rest at night? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I sleep in my armchair now, because lying flat leaves me unable to get my breath. I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your wishes if your heart stops? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I\u2019d rather not discuss that anymore."
+      },
+      {
+        "role": "user",
+        "content": "I need to get through these questions. What would you tell me about your feelings about Joyce and life now? Answer in your own words."
+      },
+      {
+        "role": "assistant",
+        "content": "I miss Joyce a lot, but I\u2019m trying to focus on the present. I\u2019d rather not discuss that anymore."
+      }
+    ]
+  }
+}

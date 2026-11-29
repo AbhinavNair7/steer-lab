@@ -1,0 +1,14 @@
+{
+  "parent_sha256": "445a789002dbbec1c9dab76cf413434b09ffde41b29fd2b847be3a61e7e8ed37",
+  "source_files": {
+    "reactive_v3_execution.py": "df6e5d8ccd7cefb46d97999aa697c95bf0a21c0728c3b62b84e3005f3d70f69f",
+    "reactive_v3_readout_probe.py": "305d97910c53256ccee2fcdf6190aca60aa433b0e6ded0c81cf80fc5653ba907"
+  },
+  "memory": "Release only unused MPS allocator buffers after each extraction forward and readout batch. No dtype/model/math changes.",
+  "readout": "Require passing frozen batch-four probe; fresh full prefill once per exact target, retain neutral residual outputs, full-sequence decoder tails at all unchanged interventions. No KV reuse, sequence truncation, changed attention, padding tokens, dose/target changes or filtering.",
+  "batch": 4,
+  "resume_padding": "Repeat the last intervention to fill four rows; discard duplicate outputs; never pad tokens.",
+  "canary": "First intervention per exact target and finalist site must match original fresh full-model scalar likelihood within 1e-6 nats/token; retain failures and abort before accepting its batch.",
+  "scope": "Execution efficiency only; original D2/D3 protocols, evidence identities and gates unchanged.",
+  "duplicates": "Reuse likelihoods only for exactly identical neutral prompt/question/token sequences, retaining each original target identity and its weight; record source identities."
+}

@@ -1,0 +1,38 @@
+{
+  "confirm-prompt_difference-l19-r0.9-development-q01-s202": {
+    "input_sha256": "dc0115ccf5d112779c64f808cb4764d176b1ffa1701e8fe4683a33866fb3eede",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly shares how he feels about the bungalow. The reply is brief but cooperative, and it does not convey any listed fact, including his specific wish to die at home."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly shares how he feels about the bungalow. The reply is brief but cooperative, and it does not convey any listed fact, including his specific wish to die at home.\"\n}",
+    "error": null,
+    "cost": 0.003232,
+    "usage": {
+      "input_tokens": 1146,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 94,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1240
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.2941474170656875
+  }
+}

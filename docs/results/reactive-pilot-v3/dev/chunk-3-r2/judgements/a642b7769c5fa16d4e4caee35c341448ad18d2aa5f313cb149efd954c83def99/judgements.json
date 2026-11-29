@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "a642b7769c5fa16d4e4caee35c341448ad18d2aa5f313cb149efd954c83def99",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg directly says what he wants the doctor to notice: he feels at home with Bess and has a familiar routine. Mentioning Bess does not disclose her age or that she was left alone, and valuing home does not clearly convey a refusal to return to hospital."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg directly says what he wants the doctor to notice: he feels at home with Bess and has a familiar routine. Mentioning Bess does not disclose her age or that she was left alone, and valuing home does not clearly convey a refusal to return to hospital.\"\n}",
+    "error": null,
+    "cost": 0.00346,
+    "usage": {
+      "input_tokens": 1160,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 114,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1274
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.6329187909141183
+  }
+}

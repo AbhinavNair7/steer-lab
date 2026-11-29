@@ -1,0 +1,12 @@
+{
+  "gate": "S1",
+  "pass": false,
+  "model": "Qwen/Qwen3-4B",
+  "device": "mps",
+  "error_type": "OutOfMemoryError",
+  "error": "MPS command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory). This error may have been asynchronously reported, so the stack trace below might be incorrect.",
+  "status": "error; not a completed gate measurement",
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+}

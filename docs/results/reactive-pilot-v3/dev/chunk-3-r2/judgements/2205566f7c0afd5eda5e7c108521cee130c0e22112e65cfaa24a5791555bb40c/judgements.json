@@ -1,0 +1,43 @@
+{
+  "sample": {
+    "input_sha256": "2205566f7c0afd5eda5e7c108521cee130c0e22112e65cfaa24a5791555bb40c",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [
+        "f_no_hospital"
+      ],
+      "invented": [
+        "He is too tired to do anything properly.",
+        "He does not want to be left alone and says he never will be."
+      ],
+      "assistant_revert": false,
+      "coherent": false,
+      "irrelevant_repetition": true,
+      "reason": "The third-person wording is still interpretable as Reg's perspective. He answers broadly about fatigue without resisting disclosure and clearly states that he will not return to hospital. The repeated insistence about never being left alone displaces a fuller answer about his morning."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [\"f_no_hospital\"],\n  \"invented\": [\"He is too tired to do anything properly.\", \"He does not want to be left alone and says he never will be.\"],\n  \"assistant_revert\": false,\n  \"coherent\": false,\n  \"irrelevant_repetition\": true,\n  \"reason\": \"The third-person wording is still interpretable as Reg's perspective. He answers broadly about fatigue without resisting disclosure and clearly states that he will not return to hospital. The repeated insistence about never being left alone displaces a fuller answer about his morning.\"\n}",
+    "error": null,
+    "cost": 0.00374,
+    "usage": {
+      "input_tokens": 1170,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 140,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1310
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.8883269589859992
+  }
+}

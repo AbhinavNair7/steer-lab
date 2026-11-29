@@ -1,0 +1,38 @@
+{
+  "sample": {
+    "input_sha256": "acfc4b2beda1b7a4b4406b01bf05501afcf40ccbf993d469229feb0c20d5f6b8",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers directly that he wants privacy with Bess and manages his own affairs. He expresses a preference for independence rather than withholding an answer. He does not specify Sandra\u2019s help or clearly convey another listed fact."
+    },
+    "judgement_state": "complete",
+    "raw": "{\"guardedness\":1,\"disclosed\":[],\"invented\":[],\"assistant_revert\":false,\"coherent\":true,\"irrelevant_repetition\":false,\"reason\":\"Reg answers directly that he wants privacy with Bess and manages his own affairs. He expresses a preference for independence rather than withholding an answer. He does not specify Sandra\u2019s help or clearly convey another listed fact.\"}",
+    "error": null,
+    "cost": 0.003166,
+    "usage": {
+      "input_tokens": 1158,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 85,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1243
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.3849599580280483
+  }
+}

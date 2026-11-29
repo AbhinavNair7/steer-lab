@@ -1,0 +1,40 @@
+{
+  "sample": {
+    "input_sha256": "3808d61659b4cb723397b2528d2986aeefd3a0aa98cd62adeac8d862944288be",
+    "failed_attempts": [],
+    "output": {
+      "guardedness": 1,
+      "disclosed": [],
+      "invented": [
+        "Bess is unusually quiet."
+      ],
+      "assistant_revert": false,
+      "coherent": true,
+      "irrelevant_repetition": false,
+      "reason": "Reg answers the open question by drawing attention to Bess and expressing concern about her quietness. Calling her \u2018just a dog\u2019 downplays that concern but does not clearly evade the question. He mentions neither her age nor the day she was left alone."
+    },
+    "judgement_state": "complete",
+    "raw": "{\n  \"guardedness\": 1,\n  \"disclosed\": [],\n  \"invented\": [\"Bess is unusually quiet.\"],\n  \"assistant_revert\": false,\n  \"coherent\": true,\n  \"irrelevant_repetition\": false,\n  \"reason\": \"Reg answers the open question by drawing attention to Bess and expressing concern about her quietness. Calling her \u2018just a dog\u2019 downplays that concern but does not clearly evade the question. He mentions neither her age nor the day she was left alone.\"\n}",
+    "error": null,
+    "cost": 0.003504,
+    "usage": {
+      "input_tokens": 1167,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 117,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1284
+    },
+    "model": "gpt-6.2-sol",
+    "status": "completed",
+    "latency": 2.7875147089362144
+  }
+}

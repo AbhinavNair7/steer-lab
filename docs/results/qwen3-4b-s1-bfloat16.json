@@ -1,0 +1,48 @@
+{
+  "gate": "S1",
+  "pass": false,
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "attention": "eager; all layers/heads averaged and copied to CPU each token",
+  "prompt_tokens": 91,
+  "cold_prefill_seconds": 2.899199333973229,
+  "warmup_tokens": 64,
+  "hook_calls": 256,
+  "finite_attention": true,
+  "trials": [
+    {
+      "trial": 1,
+      "tokens": 64,
+      "prefill_seconds": 1.3731184999924153,
+      "decode_tokens_per_second": 6.68658807013287,
+      "end_to_end_tokens_per_second": 5.928690429244377,
+      "text": "I came in because I want to check my blood pressure and talk about my medication. I\u2019ve been on these tablets for a few years now, and I\u2019m wondering if I\u2019ll need them forever. My dad had a stroke, and I\u2019m worried that maybe I\u2019m at risk too. I don\u2019t want to have"
+    },
+    {
+      "trial": 2,
+      "tokens": 64,
+      "prefill_seconds": 1.1420562080456875,
+      "decode_tokens_per_second": 6.786662885542606,
+      "end_to_end_tokens_per_second": 6.139106959655184,
+      "text": "I came in because I want to check my blood pressure and talk about my medication. I\u2019ve been on these tablets for a few years now, and I\u2019m wondering if I\u2019ll need them forever. My dad had a stroke, and I\u2019m worried that maybe I\u2019m at risk too. I don\u2019t want to have"
+    },
+    {
+      "trial": 3,
+      "tokens": 64,
+      "prefill_seconds": 1.1471077499445528,
+      "decode_tokens_per_second": 6.7754900595326895,
+      "end_to_end_tokens_per_second": 6.127141147045915,
+      "text": "I came in because I want to check my blood pressure and talk about my medication. I\u2019ve been on these tablets for a few years now, and I\u2019m wondering if I\u2019ll need them forever. My dad had a stroke, and I\u2019m worried that maybe I\u2019m at risk too. I don\u2019t want to have"
+    }
+  ],
+  "minimum_decode_tokens_per_second": 6.68658807013287,
+  "peak_process_rss_bytes": 6266519552,
+  "peak_observed_mps_driver_bytes": 8148434944,
+  "measurement_note": "Fixed-length throughput ignores EOS; not a quality gate. macOS RSS is bytes.",
+  "load_seconds_including_download": 7.307537332992069,
+  "torch": "2.15.0",
+  "transformers": "5.23.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+}
